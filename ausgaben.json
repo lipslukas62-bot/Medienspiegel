@@ -1,8 +1,128 @@
 [
  {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T14:45:00Z",
+  "generatedAt": "2026-12-19T22:10:00Z",
   "items": [
+   {
+    "motiv": "protest",
+    "region": "Europa",
+    "title": "Frankreich: Zehnter Protestsamstag gegen hohe Preise und Sozialabbau",
+    "summary": "In Frankreich sind erneut Zehntausende gegen hohe Lebenshaltungskosten, soziale Ungleichheit und Sozialabbau auf die Straße gegangen. Das Innenministerium zählte rund 73.000 Teilnehmende, die Studentenvereinigung mehr als 100.000. 70.000 Sicherheitskräfte waren im Einsatz, laut Innenminister Nuñez wurden 662 Menschen festgenommen. Viele Kundgebungen waren verboten worden.",
+    "sources": [
+     {
+      "name": "tagesschau",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+     }
+    ],
+    "einordnung": "Aus linker Sicht ist bemerkenswert, wie der Staat auf eine soziale Bewegung antwortet: mit Demonstrationsverboten und einem Polizeiaufgebot fast so groß wie die Zahl der Protestierenden. Die Wut über Preise und Sozialabbau ist kein französisches Sonderthema, sondern ein europäisches. Wer nur über Ausschreitungen berichtet, verfehlt die Frage, warum Monat für Monat so viele Menschen auf die Straße gehen.",
+    "dreh": "Warum gibt es so etwas in Deutschland kaum, obwohl Mieten und Preise auch hier drücken? Gespräch mit Gewerkschaften und Sozialverbänden im Ruhrgebiet."
+   },
+   {
+    "motiv": "klima",
+    "region": "Klima",
+    "title": "Neue Klimaklage aus Peru gegen RWE",
+    "summary": "Vier Menschen aus der Andenstadt Huaraz verklagen den Essener Energiekonzern RWE. Der Gletschersee Palcacocha oberhalb der Stadt ist durch die Erwärmung stark angewachsen und könnte bei einem Eis- oder Felsabbruch eine Flutkatastrophe auslösen. Die Klagenden fordern, dass RWE entsprechend seines Anteils an den weltweiten Emissionen für Schutzmaßnahmen zahlt.",
+    "sources": [
+     {
+      "name": "tagesschau",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html"
+     }
+    ],
+    "einordnung": "Eine linke Lesart: Hier treffen globale Klimagerechtigkeit und die Frage nach Konzernverantwortung direkt aufeinander. Diejenigen, die am wenigsten zur Erwärmung beigetragen haben, tragen das größte Risiko, während die Gewinne aus fossiler Energie anderswo verbucht wurden. Die Klage zeigt, dass Verursacherprinzip nicht nur ein Schlagwort sein muss.",
+    "dreh": "RWE sitzt in Essen: Was sagen Beschäftigte, Klimagruppen und die Stadt zur Klage aus Peru? Ein Lokalstück mit globaler Dimension."
+   },
+   {
+    "motiv": "hitze",
+    "region": "Klima",
+    "title": "Erstmals ein Monat über zwei Grad, stärkster El Niño seit Messbeginn",
+    "summary": "Laut EU-Klimadienst Copernicus lag die globale Durchschnittstemperatur im November 2,05 Grad über dem vorindustriellen Niveau, zum ersten Mal in einem Monatsschnitt. Grund ist neben dem menschengemachten Klimawandel ein extrem starker El Niño. Die Weltwetterorganisation WMO nennt ihn den stärksten seit Beginn der Aufzeichnungen und erwartet Auswirkungen bis ins Frühjahr, mit Dürren, Ernteausfällen und Wassermangel vor allem in Asien und Ozeanien.",
+    "sources": [
+     {
+      "name": "tagesschau (Copernicus)",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html"
+     },
+     {
+      "name": "tagesschau (WMO)",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html"
+     }
+    ],
+    "einordnung": "Aus linker Sicht ist das der eigentliche Hintergrund vieler Tagesmeldungen: Ernteausfälle, steigende Preise und Flucht hängen mit der Klimakrise zusammen. Während das EU-Parlament gleichzeitig das Verbrenner-Aus aufweichen will, rückt das 1,5-Grad-Ziel in immer weitere Ferne. Die Folgen treffen zuerst die Armen, global wie lokal.",
+    "dreh": "Was bedeutet ein Zwei-Grad-Monat ganz konkret? Ein Erklärstück, das globale Zahlen mit Hitzesommern und Starkregen im Ruhrgebiet verbindet."
+   },
+   {
+    "motiv": "wohnen",
+    "region": "Gesellschaft",
+    "title": "Wohnkosten machen jeden Fünften arm",
+    "summary": "Der Paritätische Wohlfahrtsverband hat ausgerechnet, wie viele Menschen nach Abzug der Wohnkosten unter der Armutsgrenze leben. Ergebnis: 18,2 statt 13,3 Millionen Menschen, also rund 22 Prozent der Bevölkerung. Wohnungslose sind darin noch nicht enthalten. Die Wohnarmut habe sich auf hohem Niveau verfestigt.",
+    "sources": [
+     {
+      "name": "taz",
+      "lean": "links",
+      "url": "https://taz.de/Bericht-des-Paritaetischen-zu-Wohnarmut/!6238311/"
+     }
+    ],
+    "einordnung": "Eine linke Einordnung kann hier ansetzen: Die offizielle Armutsstatistik blendet aus, was am meisten drückt. Wer eine neue Wohnung braucht, zahlt den Marktpreis, wer einen alten Vertrag hat, nicht. Damit wird Wohnen zur Klassenfrage zwischen Mietern mit Glück und Mietern ohne. Mietendeckel, Gemeinwohl-Wohnungsbau und Vergesellschaftung wären die passenden Stichworte.",
+    "dreh": "Wie hoch ist die Wohnarmut in Duisburg und Moers? Mit Mieterverein und Sozialamt nachrechnen, was nach der Miete übrig bleibt."
+   },
+   {
+    "motiv": "flucht",
+    "region": "Welt",
+    "title": "Sudan: Größte Vertreibungskrise der Welt, Geflüchtete verdursten in Südsudan",
+    "summary": "Der Krieg zwischen zwei Generälen in Sudan hat seit 2023 mehr als 11 Millionen Menschen entwurzelt. Rund 1,4 Millionen sind ins Nachbarland Südsudan geflohen, eines der ärmsten Länder der Welt, wo mehr als 80 Prozent in extremer Armut leben. Viele finden dort weder Wasser noch Nahrung, berichtet die taz aus dem Grenzgebiet.",
+    "sources": [
+     {
+      "name": "taz",
+      "lean": "links",
+      "url": "https://taz.de/Fluechtlingskrise-in-Suedsudan/!6236925/"
+     }
+    ],
+    "einordnung": "Von links lässt sich fragen, warum die größte Vertreibungskrise der Welt in den Nachrichten kaum vorkommt, während über Grenzzäune und Abschiebungen in Europa täglich gestritten wird. Die meisten Geflüchteten bleiben in der Nachbarschaft, in Ländern, die selbst kaum etwas haben. Kürzungen bei der Entwicklungs- und Nothilfe verschärfen genau diese Lage.",
+    "dreh": "Wie viel Geld gibt Deutschland für Nothilfe in Sudan aus, und wie hat sich das verändert? Ein Faktencheck zur Weihnachtszeit."
+   },
+   {
+    "motiv": "daten",
+    "region": "Technik",
+    "title": "Pleite von Character.AI: Intime KI-Chats werden versteigert",
+    "summary": "Millionen Menschen, viele davon Jugendliche, haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nach der Insolvenz des Anbieters sollen Daten von mehr als 21 Millionen US-Profilen versteigert werden, ein Gebot über rund 25 Millionen Dollar liegt vor. Ein Gericht in Delaware muss zustimmen, die Mehrheit der US-Bundesstaaten hat Einspruch eingelegt.",
+    "sources": [
+     {
+      "name": "tagesschau",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html"
+     }
+    ],
+    "einordnung": "Eine linke Lesart: Der Fall zeigt das Geschäftsmodell hinter vielen KI-Angeboten. Was als Trost oder Freundschaft verkauft wird, ist am Ende ein Datenbestand, der in der Insolvenzmasse landet. Intime Gedanken werden zur Ware. Das ist ein Argument für strenge Regeln und für öffentliche statt rein privater digitaler Infrastruktur.",
+    "dreh": "Wie viele Jugendliche in NRW nutzen KI-Chatbots als Gesprächspartner? Gespräch mit Schulsozialarbeit und Datenschützern."
+   },
+   {
+    "motiv": "frieden",
+    "region": "Welt",
+    "title": "Ukraine: Selenskyj bietet Rücktritt für ein Kriegsende an",
+    "summary": "Der ukrainische Präsident Selenskyj hat sich bereit erklärt, zurückzutreten und nicht erneut zu kandidieren, falls das den Krieg beendet. Putin bezeichnet die Regierung in Kiew als illegitim, weil Selenskyjs Amtszeit regulär 2024 ablief. Wahlen sind unter Kriegsrecht verboten, laut Selenskyj bräuchte es dafür eine Waffenruhe von 60 bis 90 Tagen. Für die Feiertage ist eine Feuerpause angekündigt.",
+    "sources": [
+     {
+      "name": "tagesschau",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+     },
+     {
+      "name": "taz (Kommentar)",
+      "lean": "links",
+      "url": "https://taz.de/Ukraines-Praesident/!6236269/"
+     },
+     {
+      "name": "taz (Reportage)",
+      "lean": "links",
+      "url": "https://taz.de/Unterwegs-mit-einem-Evakuierungsteam/!6236329/"
+     }
+    ],
+    "einordnung": "Aus linker, friedenspolitischer Sicht ist das Angebot ein Test, ob Moskaus Legitimitätsargument nur ein Vorwand ist. Eine Linke, die Frieden fordert, sollte zugleich klar benennen, wer den Krieg begonnen hat und wer ihn beenden könnte. Für die Menschen an der Front, wie die taz-Reportage zeigt, zählt vor allem, ob die Waffen wirklich schweigen.",
+    "dreh": "Wie erleben Ukrainerinnen und Ukrainer im Ruhrgebiet das vierte Kriegsweihnachten? Porträts aus Duisburg oder Moers."
+   },
    {
     "region": "Deutschland",
     "title": "Bundesrat will AfD-Verbot prüfen lassen, Dobrindt bremst",
@@ -25,7 +145,8 @@
      }
     ],
     "einordnung": "Aus linker Sicht zeigt sich hier ein Muster: Die Länder handeln, der Bund verzögert. Dobrindts Richtergremium klingt rechtsstaatlich, verschiebt aber die Entscheidung auf unbestimmte Zeit, während eine als gesichert rechtsextrem eingestufte Partei bereits ein Land regiert. Die Frage ist nicht mehr nur juristisch, sondern ob die Demokratie ihre eigenen Instrumente rechtzeitig nutzt.",
-    "dreh": "Was würde ein Verbotsverfahren konkret für Kommunen in NRW bedeuten? Lokale Stimmen einholen: Bündnisse gegen Rechts, Ratsfraktionen, Verfassungsrechtler aus Duisburg-Essen."
+    "dreh": "Was würde ein Verbotsverfahren konkret für Kommunen in NRW bedeuten? Lokale Stimmen einholen: Bündnisse gegen Rechts, Ratsfraktionen, Verfassungsrechtler aus Duisburg-Essen.",
+    "motiv": "demokratie"
    },
    {
     "region": "Deutschland",
@@ -44,7 +165,8 @@
      }
     ],
     "einordnung": "Von links lässt sich das als weiterer Baustein eines Sicherheitsstaats lesen, der anlasslos alle erfasst, um wenige zu finden. Die Begründung mit Kinderpornografie und Cyberbetrug ist emotional schwer angreifbar, die Erfahrung zeigt aber, dass einmal geschaffene Datenbestände später für weitere Zwecke geöffnet werden. Bemerkenswert: Die SPD trägt mit, was sie früher bekämpft hat.",
-    "dreh": "Wen trifft das im Alltag? Ein Erklärstück, was drei Monate IP-Speicherung für Journalisten, Quellenschutz und Aktivistinnen bedeutet."
+    "dreh": "Wen trifft das im Alltag? Ein Erklärstück, was drei Monate IP-Speicherung für Journalisten, Quellenschutz und Aktivistinnen bedeutet.",
+    "motiv": "daten"
    },
    {
     "region": "Wirtschaft",
@@ -63,7 +185,8 @@
      }
     ],
     "einordnung": "Für die Waffenindustrie gibt es plötzlich Staatsbeteiligung, die man der Stahl-, Auto- oder Chemiebranche lange verweigert hat. Eine linke Lesart: Der Staat ist bereit, Industriepolitik zu machen, aber nur dort, wo Aufrüstung das Ziel ist. Gleichzeitig ließe sich fordern, dass öffentliches Eigentum dann auch öffentliche Kontrolle über Exporte und Gewinne bedeutet.",
-    "dreh": "Warum Rüstung ja, Duisburger Stahl nein? Ein Vergleich, welche Industrien der Bund rettet und welche nicht."
+    "dreh": "Warum Rüstung ja, Duisburger Stahl nein? Ein Vergleich, welche Industrien der Bund rettet und welche nicht.",
+    "motiv": "ruestung"
    },
    {
     "region": "Deutschland",
@@ -77,7 +200,8 @@
      }
     ],
     "einordnung": "Der kritische Punkt aus linker Sicht steckt im Kleingedruckten: Höhere Schwellen für Pflegegrade heißen, dass künftig weniger Menschen Leistungen bekommen. Gespart wird damit bei denen, die Pflege brauchen, und bei Angehörigen, meist Frauen, die die Lücke unbezahlt füllen. Rekordkredite gibt es, aber offenbar nicht für die Pflege.",
-    "dreh": "Was bedeuten die neuen Pflegegrad-Schwellen für eine Familie in Moers oder Duisburg? Mit einer Pflegeberatungsstelle durchrechnen."
+    "dreh": "Was bedeuten die neuen Pflegegrad-Schwellen für eine Familie in Moers oder Duisburg? Mit einer Pflegeberatungsstelle durchrechnen.",
+    "motiv": "pflege"
    },
    {
     "region": "Wirtschaft",
@@ -91,7 +215,8 @@
      }
     ],
     "einordnung": "Eine linke Einordnung muss hier zwei Dinge zusammenbringen: Klimaschutz braucht günstige E-Autos, Beschäftigte in der deutschen Autoindustrie brauchen sichere Jobs. Eine Prämie ohne soziale und industriepolitische Bedingungen fördert am Ende vor allem den Kauf, nicht die Arbeit. Dazu passt die Frage, warum gefördert wird, wer sich ohnehin ein Neuwagen leisten kann.",
-    "dreh": "Ex-VW-Beschäftigte werden Busfahrer (tagesschau berichtet): Wie sieht der Strukturwandel bei Zulieferern im Ruhrgebiet aus?"
+    "dreh": "Ex-VW-Beschäftigte werden Busfahrer (tagesschau berichtet): Wie sieht der Strukturwandel bei Zulieferern im Ruhrgebiet aus?",
+    "motiv": "wirtschaft"
    },
    {
     "region": "Deutschland",
@@ -110,7 +235,8 @@
      }
     ],
     "einordnung": "Die Zeit nennt es einen Aufbruch mit dem Altbekannten. Von links betrachtet steht die neue Doppelspitze für Kontinuität statt Kurswechsel: Wer schon vor der Wahl die Koalitionstreue betont, gibt Verhandlungsmacht ab. Spannend wird, ob die Basis eine sozialdemokratische Handschrift bei Pflege, Mieten und Löhnen einfordert.",
-    "dreh": "Was erwarten SPD-Ortsvereine im Ruhrgebiet von der neuen Spitze? Stimmen von der Basis sammeln."
+    "dreh": "Was erwarten SPD-Ortsvereine im Ruhrgebiet von der neuen Spitze? Stimmen von der Basis sammeln.",
+    "motiv": "demokratie"
    },
    {
     "region": "Europa",
@@ -129,7 +255,8 @@
      }
     ],
     "einordnung": "Solche Meldungen sind zur Routine geworden, und genau das ist der Punkt einer linken Kritik: Die Toten sind keine Naturkatastrophe, sondern Folge politischer Entscheidungen, etwa fehlender staatlicher Seenotrettung und fehlender sicherer Fluchtwege. Die Abschottung der EU verschiebt das Sterben an ihre Ränder, wo es weniger sichtbar ist.",
-    "dreh": "Seenotrettung kurz vor Weihnachten: Ein Porträt von Menschen aus der Region, die bei zivilen Rettungsorganisationen mitfahren."
+    "dreh": "Seenotrettung kurz vor Weihnachten: Ein Porträt von Menschen aus der Region, die bei zivilen Rettungsorganisationen mitfahren.",
+    "motiv": "flucht"
    },
    {
     "region": "Nahost",
@@ -143,7 +270,8 @@
      }
     ],
     "einordnung": "Eine linke Lesart kann den Fall als Lehrstück über Rechtspopulismus nach der Abwahl sehen: Wahlergebnis nicht anerkennen, Presse angreifen, Minderheiten zum Feindbild machen. Zugleich lohnt Vorsicht vor zu viel Hoffnung: Ein anderer Ton der neuen Regierung ist noch keine andere Politik gegenüber den Palästinensern, wie die Abriegelungen im Westjordanland zeigen.",
-    "dreh": "Was bedeutet es, dass erstmals arabische Parteien eine israelische Regierung mittragen? Hintergrundstück mit Nahost-Expertinnen."
+    "dreh": "Was bedeutet es, dass erstmals arabische Parteien eine israelische Regierung mittragen? Hintergrundstück mit Nahost-Expertinnen.",
+    "motiv": "protest"
    },
    {
     "region": "Welt",
@@ -157,8 +285,10 @@
      }
     ],
     "einordnung": "Von links lässt sich fragen, wie glaubwürdig Deutschland als Vermittler auftreten kann, wenn der Kanzler militärische Angriffe zuvor ausdrücklich begrüßt hat. Diplomatie wird erst gefordert, wenn die Folgen beim Ölpreis und im Welthandel ankommen. Eine friedenspolitische Position würde konsequent auf Deeskalation setzen, unabhängig davon, wer angreift.",
-    "dreh": "Wie die Krise am Golf über Energiepreise bei Haushalten im Ruhrgebiet ankommt."
+    "dreh": "Wie die Krise am Golf über Energiepreise bei Haushalten im Ruhrgebiet ankommt.",
+    "motiv": "welt"
    }
-  ]
+  ],
+  "note": "Sonderausgabe am Abend: neue Meldungen oben, die vom Nachmittag darunter."
  }
 ]
