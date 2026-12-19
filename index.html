@@ -8,18 +8,18 @@
 <meta name="theme-color" content="#c8102e">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="apple-touch-icon.png">
-<title>Medienspiegel links</title>
+<title>Medienspiegel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#e2e2e2,#2c2c2c);--red:light-dark(#c8102e,#ff5a5f);--box:light-dark(#fbeef0,#2a1517);--chip:light-dark(#f1f1f1,#222)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;margin:0}
 .band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .in{max-width:760px;margin:0 auto}
 header{background:var(--red);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2rem);padding-bottom:1.6rem}
-header h1{font-size:clamp(36px,8vw,52px);font-weight:800;line-height:1.02;margin:0}
+header h1{font-family:Fraunces,Georgia,serif;font-size:clamp(40px,9vw,56px);font-weight:700;line-height:1.02;letter-spacing:-.01em;margin:0}
 header p{margin:8px 0 0;font-size:17px;opacity:.92}
 .days{display:flex;gap:8px;overflow-x:auto;padding-block:14px;border-bottom:1px solid var(--line)}
 .days button{flex:none;font:inherit;font-size:15px;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
@@ -28,7 +28,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
 .meta{color:var(--mute);font-size:14px;margin:14px 0 0}
 article{padding-block:26px;border-bottom:1px solid var(--line)}
 .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px}
-article h2{font-size:24px;line-height:1.15;font-weight:800;margin:0 0 8px}
+article h2{font-family:Fraunces,Georgia,serif;font-size:25px;line-height:1.18;font-weight:600;margin:0 0 10px}
 article p{margin:0 0 12px}
 .src{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 14px}
 .src a{color:var(--ink);text-decoration-color:var(--line);text-underline-offset:3px}
@@ -44,7 +44,7 @@ footer{color:var(--mute);font-size:13px;padding-block:24px 40px}
 </head><body>
 
 <header class="band"><div class="in">
-  <h1>Medienspiegel links</h1>
+  <h1>Medienspiegel</h1>
   <p>Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.</p>
 </div></header>
 
@@ -84,6 +84,7 @@ const fmt=d=>{const[y,m,t]=String(d).split('-').map(Number);return new Date(y,m-
 function render(){
   if(!days.length){$('days').innerHTML='';$('meta').textContent='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Die erste kommt heute gegen 12 Uhr.</p>';return}
   if(!days.some(d=>d.date===sel))sel=days[0].date;
+  $('days').hidden=days.length<2;
   $('days').innerHTML=days.map(d=>`<button data-d="${esc(d.date)}" aria-pressed="${d.date===sel}">${esc(fmt(d.date))}</button>`).join('');
   const day=days.find(d=>d.date===sel);const items=Array.isArray(day.items)?day.items:[];
   $('meta').textContent=(day.note?day.note+' · ':'')+`${items.length} Meldungen`+(day.generatedAt?` · erstellt ${new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})} Uhr`:'');
