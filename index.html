@@ -45,14 +45,14 @@ footer{color:var(--mute);font-size:13px;padding-block:24px 40px}
 
 <header class="band"><div class="in">
   <h1>Medienspiegel links</h1>
-  <p>Die Weltlage des Tages, quer durch die Medien gelesen, mit Ideen zur linken Einordnung.</p>
+  <p>Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.</p>
 </div></header>
 
 <div class="band"><div class="in">
   <nav class="days" id="days" aria-label="Ausgaben"></nav>
   <p class="meta" id="meta"></p>
   <main id="feed"><p class="empty">Ausgabe wird geladen …</p></main>
-  <footer>Neue Ausgabe jeden Tag gegen 12 Uhr. Die Einordnungen sind Vorschläge aus linker Sicht, keine Tatsachenbehauptungen. Vor dem Schreiben bitte die verlinkten Quellen selbst prüfen.</footer>
+  <footer>Neue Ausgabe jeden Tag gegen 12 Uhr. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen.</footer>
 </div></div>
 
 <script>
@@ -88,11 +88,11 @@ function render(){
   const day=days.find(d=>d.date===sel);const items=Array.isArray(day.items)?day.items:[];
   $('meta').textContent=(day.note?day.note+' · ':'')+`${items.length} Meldungen`+(day.generatedAt?` · erstellt ${new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})} Uhr`:'');
   $('feed').innerHTML=items.map(it=>`<article>
-    ${it.region?`<span class="tag">${esc(it.region)}</span>`:''}
+    <span class="tag">${esc([it.typ,it.region].filter(Boolean).join(' · '))}</span>
     <h2>${esc(it.title)}</h2>
     <p>${esc(it.summary)}</p>
     <div class="src">${(it.sources||[]).map(s=>{const u=safeUrl(s.url);const n=esc(s.name)+(s.lean?` <span>(${esc(s.lean)})</span>`:'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`:`<b>${n}</b>`}).join('')}</div>
-    <div class="take"><h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${it.dreh?`<div class="dreh"><h3>Möglicher Dreh</h3><p>${esc(it.dreh)}</p></div>`:''}</div>
+    <div class="take"><h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${(it.pitch||it.dreh)?`<div class="dreh"><h3>${it.pitch?'Pitch-Idee':'Möglicher Dreh'}</h3><p>${esc(it.pitch||it.dreh)}</p></div>`:''}${it.redaktion?`<div class="dreh"><h3>Passt zu</h3><p>${esc(it.redaktion)}</p></div>`:''}</div>
   </article>`).join('')||'<p class="empty">Diese Ausgabe ist leer.</p>';
 }
 $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.d;render();window.scrollTo({top:0})});

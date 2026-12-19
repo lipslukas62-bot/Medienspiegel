@@ -1,10 +1,157 @@
 [
  {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T22:10:00Z",
+  "generatedAt": "2026-12-19T22:40:00Z",
   "items": [
    {
-    "motiv": "protest",
+    "typ": "Studie",
+    "region": "Ungleichheit",
+    "title": "WSI-Verteilungsbericht: Der Anteil sehr armer Haushalte ist seit 1992 um 76 Prozent gestiegen",
+    "summary": "Laut WSI-Verteilungsbericht 2026 der Hans-Böckler-Stiftung ist die Einkommensungleichheit seit 1992 stark gestiegen. Die Armutsquote wuchs um 45 Prozent, der Anteil sehr armer Haushalte um 76 Prozent, von 5,9 Prozent (1992) auf 10,4 Prozent (2024). Die Lohnungleichheit ist dank Mindestlohn gesunken, aber die Umverteilung durch den Sozialstaat hat nachgelassen und oben wachsen die Einkommen schneller.",
+    "sources": [
+     {
+      "name": "Böckler Impuls",
+      "lean": "gewerkschaftsnah",
+      "url": "https://www.boeckler.de/de/boeckler-impuls-ofter-sehr-arm-80430.htm"
+     },
+     {
+      "name": "WSI Report Nr. 117 (PDF)",
+      "lean": "Studie",
+      "url": "https://www.wsi.de/fpdf/HBS-009529/p_wsi_report_117_2026.pdf"
+     }
+    ],
+    "einordnung": "Eine linke Lesart: Der Befund widerlegt die Erzählung vom ausufernden Sozialstaat. Nicht der Sozialstaat ist zu groß geworden, sondern seine umverteilende Wirkung zu klein. Dass der Mindestlohn wirkt und die Armut trotzdem wächst, zeigt die Grenze reiner Lohnpolitik ohne Steuer- und Transferpolitik.",
+    "pitch": "„Mindestlohn rauf, Armut auch“: Ein datengestützter Essay, warum der Sozialstaat heute weniger umverteilt als 1992 und was das über die Verschiebung von Verteilungskonflikten sagt. Mit 2–3 Grafiken aus dem Report.",
+    "redaktion": "Surplus: datengetriebene Wirtschaftsanalyse ist genau deren Profil. Alternativ Jacobin für eine zugespitzte klassenpolitische Fassung."
+   },
+   {
+    "typ": "Studie",
+    "region": "Klassenpolitik",
+    "title": "WSI-Kommentar: Die AfD ist keine Arbeiterpartei",
+    "summary": "Die Soziologin Bettina Kohlrausch, wissenschaftliche Direktorin des WSI, geht in einem neuen WSI-Kommentar der Frage nach, ob die AfD die neue Vertreterin der Arbeiter*innenklasse ist. Ihr Ergebnis laut Pressemitteilung: Empirie, Programmatik und politische Praxis sprechen dagegen. Hintergrund ist das WSI-Herbstforum 2026 zum Thema „Klassenfragen: Struktur, Bewusstsein, Mobilisierung“.",
+    "sources": [
+     {
+      "name": "WSI",
+      "lean": "gewerkschaftsnah",
+      "url": "https://www.wsi.de/de/faust-detail.htm?sync_id=HBS-009576"
+     },
+     {
+      "name": "idw (Pressemitteilung)",
+      "lean": "Wissenschaft",
+      "url": "https://idw-online.de/en/news883007"
+     }
+    ],
+    "einordnung": "Aus linker Sicht ist die Debatte zweischneidig: Die Studie entkräftet das Bild der AfD als Arbeiterpartei, erklärt aber nicht, warum viele Arbeiter sie trotzdem wählen. Interessant ist die Lücke zwischen objektiver Klassenlage und politischer Repräsentation, also die alte Frage nach Klassenbewusstsein.",
+    "pitch": "„Klasse ohne Partei“: Ein theoretisch fundierter Beitrag zur Lücke zwischen Klassenlage und Klassenbewusstsein, mit der WSI-Empirie als Aufhänger. Dein Philosophie-Hintergrund ist hier ein echtes Pfund.",
+    "redaktion": "Jacobin: Klassenpolitik und sozialistische Strategie sind Kernthema. Für eine theorielastigere Version auch analyse & kritik."
+   },
+   {
+    "typ": "Studie",
+    "region": "Klima & Krieg",
+    "title": "IEA: Nie wurde mehr Kohle verbrannt als 2026, wegen des Kriegs am Golf",
+    "summary": "Laut Internationaler Energieagentur werden 2026 weltweit 8,9 Milliarden Tonnen Kohle verbrannt, 0,7 Prozent mehr als im Rekordjahr 2025. Hauptgrund: Der Krieg am Golf hat Öl und Gas so verteuert, dass Länder wie Südkorea, Japan und Deutschland wieder mehr Kohle verstromen. Ohne den Krieg wäre die Nachfrage laut IEA gesunken. Die fossilen CO₂-Emissionen könnten trotzdem leicht zurückgehen, weil weniger Öl verbraucht wurde.",
+    "sources": [
+     {
+      "name": "taz",
+      "lean": "links",
+      "url": "https://taz.de/Krieg-auch-gegens-Klima/!6239392/"
+     }
+    ],
+    "einordnung": "Eine linke Lesart verbindet hier zwei Themen, die oft getrennt verhandelt werden: Militarisierung und Klimakrise. Kriege sind nicht nur humanitäre Katastrophen, sie werfen auch die Energiewende zurück. Wer Aufrüstung als Sicherheitspolitik verkauft, verschweigt die ökologischen Kosten.",
+    "pitch": "„Der Krieg verbrennt das Klima“: Wie der Golfkrieg die Energiewende sabotiert, mit den IEA-Zahlen, der deutschen Kohlerückkehr und der Frage, wer an den hohen Gaspreisen verdient.",
+    "redaktion": "junge Welt: Antimilitarismus und Kritik an Energiekonzernen passen ins Profil. Alternativ der Freitag als Debattenbeitrag."
+   },
+   {
+    "typ": "Meldung",
+    "region": "Klimagerechtigkeit",
+    "title": "Klimaschäden-Fonds zahlt erstmals aus: 83,6 Millionen Dollar für fünf Länder",
+    "summary": "Der internationale Fonds für klimabedingte Verluste und Schäden hat erste Auszahlungen über insgesamt 83,6 Millionen Dollar bewilligt, unter anderem an Armenien, die Elfenbeinküste, Somalia, Jamaika und Vanuatu. Das Geld ist für Wiederaufbau, Infrastruktur und die Umsiedlung von Klimavertriebenen gedacht. Kritisiert werden die geringen Zusagen der reichen Staaten. Parallel klagen vier Menschen aus Peru gegen RWE auf Beteiligung an Flutschutzkosten.",
+    "sources": [
+     {
+      "name": "Deutschlandfunk",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.deutschlandfunk.de/internationaler-fonds-fuer-klima-schaeden-gibt-erste-auszahlungen-frei-100.html"
+     },
+     {
+      "name": "tagesschau (RWE-Klage)",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html"
+     }
+    ],
+    "einordnung": "Aus linker Sicht ist die Summe vor allem ein Maßstab für das Missverhältnis: Millionen gegen Schäden in Milliardenhöhe, freiwillige Zahlungen statt Haftung. Die Klage gegen RWE zeigt den anderen Weg, nämlich Verursacher direkt in die Pflicht zu nehmen.",
+    "pitch": "„Almosen statt Reparationen“: Ein Vergleich zwischen staatlichem Klimaschäden-Fonds und Klagen gegen Konzerne wie RWE. Welcher Weg bringt Klimagerechtigkeit näher?",
+    "redaktion": "der Freitag: internationale Gerechtigkeitsfragen als Debattenstück. Alternativ Blätter für deutsche und internationale Politik für eine längere Analyse."
+   },
+   {
+    "typ": "Studie",
+    "region": "Arbeit",
+    "title": "Tariflöhne 2026: plus 2,8 Prozent, real fast nichts",
+    "summary": "Laut Jahresbilanz des WSI-Tarifarchivs steigen die Tariflöhne 2026 nominal um durchschnittlich 2,8 Prozent, inflationsbereinigt bleibt ein Reallohnzuwachs von 0,2 Prozent. Rund 19 Millionen Beschäftigte profitieren. 2027 stehen Tarifverhandlungen für etwa 7,5 Millionen Beschäftigte an, unter anderem im öffentlichen Dienst und in der Chemie.",
+    "sources": [
+     {
+      "name": "WSI",
+      "lean": "gewerkschaftsnah",
+      "url": "https://www.wsi.de/de/pressemitteilungen-15991-tarifloehne-steigen-2026-nominal-81040.htm"
+     },
+     {
+      "name": "taz (Kolumne zu Mercedes)",
+      "lean": "links",
+      "url": "https://taz.de/Ende-der-35h-Woche-bei-Mercedes-Das-soll-die-Krise-der-Wirtschaft-loesen/!6236277/"
+     }
+    ],
+    "einordnung": "Eine linke Lesart: Nach den Reallohnverlusten der Inflationsjahre ist ein Plus von 0,2 Prozent kaum Aufholen, sondern Stillstand. Gleichzeitig wird, etwa bei Mercedes, wieder über längere Arbeitszeiten verhandelt. Die Frage ist, ob die Gewerkschaften 2027 in die Offensive gehen oder weiter verteidigen.",
+    "pitch": "„Das Jahr der Defensive“: Bilanz der Tarifrunden 2026 und Ausblick auf 2027, mit der Frage, warum Lohnzuwächse trotz Fachkräftemangel so mager bleiben.",
+    "redaktion": "junge Welt: Arbeitskämpfe und Tarifpolitik sind dort fester Schwerpunkt. Auch nd passt gut."
+   },
+   {
+    "typ": "Thema",
+    "region": "Digitaler Kapitalismus",
+    "title": "Intime KI-Chats als Konkursmasse: der Fall Character.AI",
+    "summary": "Nach der Insolvenz von Character.AI sollen Chatdaten von mehr als 21 Millionen US-Profilen versteigert werden, ein Gebot über rund 25 Millionen Dollar liegt vor. Viele Nutzer, darunter Jugendliche, haben den KI-Figuren ihre Sorgen anvertraut. Ein Gericht in Delaware muss zustimmen, die Mehrheit der US-Bundesstaaten hat Einspruch eingelegt.",
+    "sources": [
+     {
+      "name": "tagesschau",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html"
+     }
+    ],
+    "einordnung": "Aus linker Sicht zeigt der Fall in Reinform, wie Gefühle und Vertrauen zur Ware werden. Was als Zuwendung erscheint, ist ökonomisch ein Datenbestand mit Marktpreis. Das lässt sich als Beispiel für die Ausweitung der Warenform auf das Innenleben lesen.",
+    "pitch": "„Der Warenfetisch der Zuneigung“: Ein Essay, der mit Marx' Warenfetischismus den Fall Character.AI deutet: Was passiert, wenn Intimität zur verwertbaren Ressource wird? Passt zu deinem Hausarbeitsthema.",
+    "redaktion": "der Freitag: Gesellschafts- und Digitalessays mit Theorie-Einschlag. Alternativ Jacobin für eine zugespitztere Fassung zu Tech-Konzernen."
+   },
+   {
+    "typ": "Meldung",
+    "region": "Europa",
+    "title": "Frankreich: zehnter Protestsamstag gegen Lebenshaltungskosten und Sozialabbau",
+    "summary": "Am zehnten Protestsamstag in Folge gingen in Frankreich nach Regierungsangaben rund 73.000 Menschen auf die Straße, laut Studentenvereinigung mehr als 100.000. 70.000 Sicherheitskräfte waren im Einsatz, 662 Menschen wurden festgenommen, viele Kundgebungen waren verboten.",
+    "sources": [
+     {
+      "name": "tagesschau",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+     }
+    ],
+    "einordnung": "Eine linke Lesart fragt, warum dieselben Probleme, hohe Preise und Sozialabbau, in Frankreich Massenproteste auslösen und in Deutschland kaum. Die Antwort liegt in politischer Kultur, Gewerkschaftsstruktur und Protesttradition.",
+    "pitch": "„Warum Deutschland nicht brennt“: Ein vergleichender Essay über Protestkulturen in Frankreich und Deutschland, mit Blick auf Gewerkschaften, Streikrecht und die Rolle von Studierenden.",
+    "redaktion": "Jacobin: internationale Bewegungen und Strategiefragen. Auch analyse & kritik als bewegungsnahes Medium."
+   },
+   {
+    "typ": "Studie",
+    "region": "Wohnen",
+    "title": "Paritätischer: Nach Abzug der Miete ist jeder Fünfte arm",
+    "summary": "Rechnet man die Wohnkosten ein, gelten laut Paritätischem Wohlfahrtsverband 18,2 statt 13,3 Millionen Menschen in Deutschland als arm, rund 22 Prozent der Bevölkerung. Wohnungslose sind nicht mitgezählt. Grundlage ist eine Sonderauswertung des Mikrozensus.",
+    "sources": [
+     {
+      "name": "taz",
+      "lean": "links",
+      "url": "https://taz.de/Bericht-des-Paritaetischen-zu-Wohnarmut/!6238311/"
+     }
+    ],
+    "einordnung": "Aus linker Sicht zeigt die Studie, dass die offizielle Armutsmessung das Wichtigste übersieht. Wohnen wird zur Klassenfrage zwischen alten und neuen Mietverträgen. Stichworte: Mietendeckel, gemeinnütziger Wohnungsbau, Vergesellschaftung.",
+    "pitch": "„Die unsichtbaren Armen“: Wie die Armutsstatistik Wohnkosten ausblendet und was eine ehrliche Messung politisch verändern würde. Kombinierbar mit dem WSI-Verteilungsbericht.",
+    "redaktion": "Surplus: Kritik an Statistik und Messmethoden passt sehr gut. Alternativ nd."
+   },
+   {
     "region": "Europa",
     "title": "Frankreich: Zehnter Protestsamstag gegen hohe Preise und Sozialabbau",
     "summary": "In Frankreich sind erneut Zehntausende gegen hohe Lebenshaltungskosten, soziale Ungleichheit und Sozialabbau auf die Straße gegangen. Das Innenministerium zählte rund 73.000 Teilnehmende, die Studentenvereinigung mehr als 100.000. 70.000 Sicherheitskräfte waren im Einsatz, laut Innenminister Nuñez wurden 662 Menschen festgenommen. Viele Kundgebungen waren verboten worden.",
@@ -19,7 +166,6 @@
     "dreh": "Warum gibt es so etwas in Deutschland kaum, obwohl Mieten und Preise auch hier drücken? Gespräch mit Gewerkschaften und Sozialverbänden im Ruhrgebiet."
    },
    {
-    "motiv": "klima",
     "region": "Klima",
     "title": "Neue Klimaklage aus Peru gegen RWE",
     "summary": "Vier Menschen aus der Andenstadt Huaraz verklagen den Essener Energiekonzern RWE. Der Gletschersee Palcacocha oberhalb der Stadt ist durch die Erwärmung stark angewachsen und könnte bei einem Eis- oder Felsabbruch eine Flutkatastrophe auslösen. Die Klagenden fordern, dass RWE entsprechend seines Anteils an den weltweiten Emissionen für Schutzmaßnahmen zahlt.",
@@ -34,7 +180,6 @@
     "dreh": "RWE sitzt in Essen: Was sagen Beschäftigte, Klimagruppen und die Stadt zur Klage aus Peru? Ein Lokalstück mit globaler Dimension."
    },
    {
-    "motiv": "hitze",
     "region": "Klima",
     "title": "Erstmals ein Monat über zwei Grad, stärkster El Niño seit Messbeginn",
     "summary": "Laut EU-Klimadienst Copernicus lag die globale Durchschnittstemperatur im November 2,05 Grad über dem vorindustriellen Niveau, zum ersten Mal in einem Monatsschnitt. Grund ist neben dem menschengemachten Klimawandel ein extrem starker El Niño. Die Weltwetterorganisation WMO nennt ihn den stärksten seit Beginn der Aufzeichnungen und erwartet Auswirkungen bis ins Frühjahr, mit Dürren, Ernteausfällen und Wassermangel vor allem in Asien und Ozeanien.",
@@ -54,7 +199,6 @@
     "dreh": "Was bedeutet ein Zwei-Grad-Monat ganz konkret? Ein Erklärstück, das globale Zahlen mit Hitzesommern und Starkregen im Ruhrgebiet verbindet."
    },
    {
-    "motiv": "wohnen",
     "region": "Gesellschaft",
     "title": "Wohnkosten machen jeden Fünften arm",
     "summary": "Der Paritätische Wohlfahrtsverband hat ausgerechnet, wie viele Menschen nach Abzug der Wohnkosten unter der Armutsgrenze leben. Ergebnis: 18,2 statt 13,3 Millionen Menschen, also rund 22 Prozent der Bevölkerung. Wohnungslose sind darin noch nicht enthalten. Die Wohnarmut habe sich auf hohem Niveau verfestigt.",
@@ -69,7 +213,6 @@
     "dreh": "Wie hoch ist die Wohnarmut in Duisburg und Moers? Mit Mieterverein und Sozialamt nachrechnen, was nach der Miete übrig bleibt."
    },
    {
-    "motiv": "flucht",
     "region": "Welt",
     "title": "Sudan: Größte Vertreibungskrise der Welt, Geflüchtete verdursten in Südsudan",
     "summary": "Der Krieg zwischen zwei Generälen in Sudan hat seit 2023 mehr als 11 Millionen Menschen entwurzelt. Rund 1,4 Millionen sind ins Nachbarland Südsudan geflohen, eines der ärmsten Länder der Welt, wo mehr als 80 Prozent in extremer Armut leben. Viele finden dort weder Wasser noch Nahrung, berichtet die taz aus dem Grenzgebiet.",
@@ -84,7 +227,6 @@
     "dreh": "Wie viel Geld gibt Deutschland für Nothilfe in Sudan aus, und wie hat sich das verändert? Ein Faktencheck zur Weihnachtszeit."
    },
    {
-    "motiv": "daten",
     "region": "Technik",
     "title": "Pleite von Character.AI: Intime KI-Chats werden versteigert",
     "summary": "Millionen Menschen, viele davon Jugendliche, haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nach der Insolvenz des Anbieters sollen Daten von mehr als 21 Millionen US-Profilen versteigert werden, ein Gebot über rund 25 Millionen Dollar liegt vor. Ein Gericht in Delaware muss zustimmen, die Mehrheit der US-Bundesstaaten hat Einspruch eingelegt.",
@@ -99,7 +241,6 @@
     "dreh": "Wie viele Jugendliche in NRW nutzen KI-Chatbots als Gesprächspartner? Gespräch mit Schulsozialarbeit und Datenschützern."
    },
    {
-    "motiv": "frieden",
     "region": "Welt",
     "title": "Ukraine: Selenskyj bietet Rücktritt für ein Kriegsende an",
     "summary": "Der ukrainische Präsident Selenskyj hat sich bereit erklärt, zurückzutreten und nicht erneut zu kandidieren, falls das den Krieg beendet. Putin bezeichnet die Regierung in Kiew als illegitim, weil Selenskyjs Amtszeit regulär 2024 ablief. Wahlen sind unter Kriegsrecht verboten, laut Selenskyj bräuchte es dafür eine Waffenruhe von 60 bis 90 Tagen. Für die Feiertage ist eine Feuerpause angekündigt.",
@@ -145,8 +286,7 @@
      }
     ],
     "einordnung": "Aus linker Sicht zeigt sich hier ein Muster: Die Länder handeln, der Bund verzögert. Dobrindts Richtergremium klingt rechtsstaatlich, verschiebt aber die Entscheidung auf unbestimmte Zeit, während eine als gesichert rechtsextrem eingestufte Partei bereits ein Land regiert. Die Frage ist nicht mehr nur juristisch, sondern ob die Demokratie ihre eigenen Instrumente rechtzeitig nutzt.",
-    "dreh": "Was würde ein Verbotsverfahren konkret für Kommunen in NRW bedeuten? Lokale Stimmen einholen: Bündnisse gegen Rechts, Ratsfraktionen, Verfassungsrechtler aus Duisburg-Essen.",
-    "motiv": "demokratie"
+    "dreh": "Was würde ein Verbotsverfahren konkret für Kommunen in NRW bedeuten? Lokale Stimmen einholen: Bündnisse gegen Rechts, Ratsfraktionen, Verfassungsrechtler aus Duisburg-Essen."
    },
    {
     "region": "Deutschland",
@@ -165,8 +305,7 @@
      }
     ],
     "einordnung": "Von links lässt sich das als weiterer Baustein eines Sicherheitsstaats lesen, der anlasslos alle erfasst, um wenige zu finden. Die Begründung mit Kinderpornografie und Cyberbetrug ist emotional schwer angreifbar, die Erfahrung zeigt aber, dass einmal geschaffene Datenbestände später für weitere Zwecke geöffnet werden. Bemerkenswert: Die SPD trägt mit, was sie früher bekämpft hat.",
-    "dreh": "Wen trifft das im Alltag? Ein Erklärstück, was drei Monate IP-Speicherung für Journalisten, Quellenschutz und Aktivistinnen bedeutet.",
-    "motiv": "daten"
+    "dreh": "Wen trifft das im Alltag? Ein Erklärstück, was drei Monate IP-Speicherung für Journalisten, Quellenschutz und Aktivistinnen bedeutet."
    },
    {
     "region": "Wirtschaft",
@@ -185,8 +324,7 @@
      }
     ],
     "einordnung": "Für die Waffenindustrie gibt es plötzlich Staatsbeteiligung, die man der Stahl-, Auto- oder Chemiebranche lange verweigert hat. Eine linke Lesart: Der Staat ist bereit, Industriepolitik zu machen, aber nur dort, wo Aufrüstung das Ziel ist. Gleichzeitig ließe sich fordern, dass öffentliches Eigentum dann auch öffentliche Kontrolle über Exporte und Gewinne bedeutet.",
-    "dreh": "Warum Rüstung ja, Duisburger Stahl nein? Ein Vergleich, welche Industrien der Bund rettet und welche nicht.",
-    "motiv": "ruestung"
+    "dreh": "Warum Rüstung ja, Duisburger Stahl nein? Ein Vergleich, welche Industrien der Bund rettet und welche nicht."
    },
    {
     "region": "Deutschland",
@@ -200,8 +338,7 @@
      }
     ],
     "einordnung": "Der kritische Punkt aus linker Sicht steckt im Kleingedruckten: Höhere Schwellen für Pflegegrade heißen, dass künftig weniger Menschen Leistungen bekommen. Gespart wird damit bei denen, die Pflege brauchen, und bei Angehörigen, meist Frauen, die die Lücke unbezahlt füllen. Rekordkredite gibt es, aber offenbar nicht für die Pflege.",
-    "dreh": "Was bedeuten die neuen Pflegegrad-Schwellen für eine Familie in Moers oder Duisburg? Mit einer Pflegeberatungsstelle durchrechnen.",
-    "motiv": "pflege"
+    "dreh": "Was bedeuten die neuen Pflegegrad-Schwellen für eine Familie in Moers oder Duisburg? Mit einer Pflegeberatungsstelle durchrechnen."
    },
    {
     "region": "Wirtschaft",
@@ -215,8 +352,7 @@
      }
     ],
     "einordnung": "Eine linke Einordnung muss hier zwei Dinge zusammenbringen: Klimaschutz braucht günstige E-Autos, Beschäftigte in der deutschen Autoindustrie brauchen sichere Jobs. Eine Prämie ohne soziale und industriepolitische Bedingungen fördert am Ende vor allem den Kauf, nicht die Arbeit. Dazu passt die Frage, warum gefördert wird, wer sich ohnehin ein Neuwagen leisten kann.",
-    "dreh": "Ex-VW-Beschäftigte werden Busfahrer (tagesschau berichtet): Wie sieht der Strukturwandel bei Zulieferern im Ruhrgebiet aus?",
-    "motiv": "wirtschaft"
+    "dreh": "Ex-VW-Beschäftigte werden Busfahrer (tagesschau berichtet): Wie sieht der Strukturwandel bei Zulieferern im Ruhrgebiet aus?"
    },
    {
     "region": "Deutschland",
@@ -235,8 +371,7 @@
      }
     ],
     "einordnung": "Die Zeit nennt es einen Aufbruch mit dem Altbekannten. Von links betrachtet steht die neue Doppelspitze für Kontinuität statt Kurswechsel: Wer schon vor der Wahl die Koalitionstreue betont, gibt Verhandlungsmacht ab. Spannend wird, ob die Basis eine sozialdemokratische Handschrift bei Pflege, Mieten und Löhnen einfordert.",
-    "dreh": "Was erwarten SPD-Ortsvereine im Ruhrgebiet von der neuen Spitze? Stimmen von der Basis sammeln.",
-    "motiv": "demokratie"
+    "dreh": "Was erwarten SPD-Ortsvereine im Ruhrgebiet von der neuen Spitze? Stimmen von der Basis sammeln."
    },
    {
     "region": "Europa",
@@ -255,8 +390,7 @@
      }
     ],
     "einordnung": "Solche Meldungen sind zur Routine geworden, und genau das ist der Punkt einer linken Kritik: Die Toten sind keine Naturkatastrophe, sondern Folge politischer Entscheidungen, etwa fehlender staatlicher Seenotrettung und fehlender sicherer Fluchtwege. Die Abschottung der EU verschiebt das Sterben an ihre Ränder, wo es weniger sichtbar ist.",
-    "dreh": "Seenotrettung kurz vor Weihnachten: Ein Porträt von Menschen aus der Region, die bei zivilen Rettungsorganisationen mitfahren.",
-    "motiv": "flucht"
+    "dreh": "Seenotrettung kurz vor Weihnachten: Ein Porträt von Menschen aus der Region, die bei zivilen Rettungsorganisationen mitfahren."
    },
    {
     "region": "Nahost",
@@ -270,8 +404,7 @@
      }
     ],
     "einordnung": "Eine linke Lesart kann den Fall als Lehrstück über Rechtspopulismus nach der Abwahl sehen: Wahlergebnis nicht anerkennen, Presse angreifen, Minderheiten zum Feindbild machen. Zugleich lohnt Vorsicht vor zu viel Hoffnung: Ein anderer Ton der neuen Regierung ist noch keine andere Politik gegenüber den Palästinensern, wie die Abriegelungen im Westjordanland zeigen.",
-    "dreh": "Was bedeutet es, dass erstmals arabische Parteien eine israelische Regierung mittragen? Hintergrundstück mit Nahost-Expertinnen.",
-    "motiv": "protest"
+    "dreh": "Was bedeutet es, dass erstmals arabische Parteien eine israelische Regierung mittragen? Hintergrundstück mit Nahost-Expertinnen."
    },
    {
     "region": "Welt",
@@ -285,10 +418,9 @@
      }
     ],
     "einordnung": "Von links lässt sich fragen, wie glaubwürdig Deutschland als Vermittler auftreten kann, wenn der Kanzler militärische Angriffe zuvor ausdrücklich begrüßt hat. Diplomatie wird erst gefordert, wenn die Folgen beim Ölpreis und im Welthandel ankommen. Eine friedenspolitische Position würde konsequent auf Deeskalation setzen, unabhängig davon, wer angreift.",
-    "dreh": "Wie die Krise am Golf über Energiepreise bei Haushalten im Ruhrgebiet ankommt.",
-    "motiv": "welt"
+    "dreh": "Wie die Krise am Golf über Energiepreise bei Haushalten im Ruhrgebiet ankommt."
    }
   ],
-  "note": "Sonderausgabe am Abend: neue Meldungen oben, die vom Nachmittag darunter."
+  "note": "Sonderausgabe mit Pitch-Ideen: die neuen Einträge oben, darunter die Meldungen von heute"
  }
 ]
