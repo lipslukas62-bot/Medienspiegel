@@ -34,77 +34,112 @@ article p{margin:0 0 12px}
 .src{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 14px}
 .src a{color:var(--ink);text-decoration-color:var(--line);text-underline-offset:3px}
 .src span{color:var(--mute)}
-.pic{margin:0 0 14px;border-radius:12px;overflow:hidden;aspect-ratio:16/7;background:var(--chip)}.pic svg{display:block;width:100%;height:100%}
 .take{background:var(--box);border-radius:12px;padding:14px 16px}
 .take h3{font-size:13px;font-weight:700;color:var(--red);margin:0 0 4px}
 .take p:last-child{margin:0}
 .take .dreh{border-top:1px solid color-mix(in srgb,var(--red) 25%,transparent);padding-top:10px;margin-top:10px}
 .empty{padding-block:48px;color:var(--mute);font-size:17px}
 footer{color:var(--mute);font-size:13px;padding-block:24px 40px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.ib{display:inline-flex;align-items:center;gap:8px;min-height:44px;min-width:44px;padding:0 12px;border:1px solid rgba(255,255,255,.45);border-radius:22px;background:transparent;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.ib svg{width:20px;height:20px;flex:none}
+.ib.spin svg{animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ib.spin svg{animation:none}}
+.sec{font-size:13px;font-weight:700;letter-spacing:.02em;opacity:.85;margin:0 0 4px}
+.drawer{position:fixed;inset:0;z-index:20;display:flex}
+.drawer[hidden]{display:none!important}
+.drawer .shade{flex:1;background:rgba(0,0,0,.45)}
+.drawer nav{order:-1;width:min(82vw,320px);background:var(--bg);color:var(--ink);padding:calc(env(safe-area-inset-top,0px) + 20px) 16px 24px calc(env(safe-area-inset-left,0px) + 16px);box-shadow:4px 0 24px rgba(0,0,0,.2);overflow-y:auto}
+.drawer h2{font-family:Fraunces,Georgia,serif;font-size:26px;margin:0 0 16px}
+.drawer button.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:12px;padding:12px 14px;margin:0 0 10px;font:inherit;cursor:pointer}
+.drawer button.opt b{display:block;font-size:17px}
+.drawer button.opt span{display:block;font-size:14px;color:var(--mute)}
+.drawer button.opt[aria-current=true]{border-color:var(--red);background:var(--box)}
+.drawer button.opt[aria-current=true] b{color:var(--red)}
+
 </style>
 <script>
-(function(){var V='2026-12-19-3';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-19-4';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
 
 <header class="band"><div class="in">
+  <div class="bar">
+    <button class="ib" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menü</button>
+    <button class="ib" id="refreshBtn" aria-label="Aktualisieren"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span id="refreshTxt">Aktualisieren</span></button>
+  </div>
+  <p class="sec" id="secName">Pitches</p>
   <h1>Medienspiegel</h1>
-  <p>Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.</p>
+  <p id="secDesc">Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.</p>
 </div></header>
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="Bereiche">
+    <h2>Bereiche</h2>
+    <button class="opt" data-sec="pitch"><b>Pitches</b><span>Studien, Themen und Meldungen für Gastbeiträge in linken Medien</span></button>
+    <button class="opt" data-sec="lokal"><b>Lokal</b><span>Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn bewegt</span></button>
+  </nav>
+  <div class="shade" id="shade"></div>
+</div>
 
 <div class="band"><div class="in">
   <nav class="days" id="days" aria-label="Ausgaben"></nav>
   <p class="meta" id="meta"></p>
   <main id="feed"><p class="empty">Ausgabe wird geladen …</p></main>
-  <footer>Neue Ausgabe jeden Tag gegen 12 Uhr. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen.</footer>
+  <footer id="foot"></footer>
 </div></div>
 
 <script>
 {
-const MOTIVE={
-protest:{t:'Protest',s:`<rect width="320" height="140" fill="#ff7a45"/><circle cx="262" cy="34" r="18" fill="#ffd166"/><g fill="#2b1d3a"><rect x="40" y="30" width="54" height="34" rx="3" fill="#fff"/><rect x="64" y="64" width="4" height="30"/><rect x="190" y="22" width="60" height="36" rx="3" fill="#fff"/><rect x="218" y="58" width="4" height="34"/><circle cx="60" cy="98" r="12"/><circle cx="96" cy="104" r="12"/><circle cx="132" cy="96" r="12"/><circle cx="168" cy="102" r="12"/><circle cx="204" cy="96" r="12"/><circle cx="240" cy="104" r="12"/><circle cx="276" cy="98" r="12"/><path d="M0 140V122q30-14 60-6t60-4 60 2 60-6 80 6V140z"/></g><rect x="48" y="40" width="38" height="5" fill="#c8102e"/><rect x="48" y="50" width="26" height="5" fill="#c8102e"/><rect x="198" y="32" width="44" height="5" fill="#c8102e"/><rect x="198" y="42" width="30" height="5" fill="#c8102e"/>`},
-klima:{t:'Klima',s:`<rect width="320" height="140" fill="#cfe8f7"/><path d="M0 120L70 40l40 36 50-58 60 64 40-30 60 68z" fill="#6f8aa3"/><path d="M110 76l50-58 30 32-18 8-12-10-20 18z" fill="#fff"/><path d="M40 74l30-34 20 18-14 4z" fill="#fff"/><ellipse cx="170" cy="118" rx="80" ry="12" fill="#3a86c8"/><path d="M0 140v-14q80-10 160 0t160 0v14z" fill="#2c4a63"/><g fill="#3a86c8"><path d="M150 70q4 10 0 18q-4-8 0-18z"/><path d="M176 62q4 10 0 18q-4-8 0-18z"/></g>`},
-hitze:{t:'Hitze',s:`<rect width="320" height="140" fill="#ffb03a"/><circle cx="90" cy="56" r="34" fill="#ffe08a"/><g stroke="#ffe08a" stroke-width="5" stroke-linecap="round"><path d="M90 6v8M90 98v8M40 56h8M132 56h8M55 21l6 6M119 85l6 6M55 91l6-6M119 27l6-6"/></g><path d="M0 108h320v32H0z" fill="#b8542a"/><path d="M40 112l14 10-6 12M150 110l-10 14 12 10M250 112l10 12-8 10" stroke="#7a3216" stroke-width="3" fill="none"/><rect x="222" y="18" width="20" height="76" rx="10" fill="#fff"/><circle cx="232" cy="94" r="16" fill="#fff"/><rect x="228" y="36" width="8" height="60" fill="#c8102e"/><circle cx="232" cy="94" r="11" fill="#c8102e"/>`},
-wohnen:{t:'Wohnen',s:`<rect width="320" height="140" fill="#1f6f78"/><g fill="#f4efe6"><path d="M30 140V70l40-30 40 30v70z"/><path d="M120 140V50l50-34 50 34v90z"/><path d="M230 140V78l35-26 35 26v62z"/></g><g fill="#1f6f78"><rect x="50" y="86" width="14" height="14"/><rect x="76" y="86" width="14" height="14"/><rect x="140" y="62" width="14" height="14"/><rect x="186" y="62" width="14" height="14"/><rect x="140" y="92" width="14" height="14"/><rect x="186" y="92" width="14" height="14"/><rect x="250" y="94" width="14" height="14"/><rect x="164" y="114" width="12" height="26"/></g><rect x="270" y="20" width="40" height="22" rx="4" fill="#c8102e"/><path d="M280 31h20M290 25v12" stroke="#fff" stroke-width="3"/>`},
-flucht:{t:'Flucht',s:`<rect width="320" height="140" fill="#14305a"/><circle cx="250" cy="34" r="14" fill="#f4efe6"/><path d="M0 92q40-10 80 0t80 0 80 0 80 0v48H0z" fill="#1f4d8a"/><path d="M0 108q40-10 80 0t80 0 80 0 80 0v32H0z" fill="#0d2240"/><path d="M110 88h96l-14 18h-70z" fill="#ff7a45"/><g fill="#f4efe6"><circle cx="134" cy="80" r="6"/><circle cx="152" cy="78" r="6"/><circle cx="170" cy="80" r="6"/><circle cx="188" cy="78" r="6"/></g>`},
-daten:{t:'Daten',s:`<rect width="320" height="140" fill="#22252b"/><rect x="40" y="26" width="120" height="40" rx="14" fill="#c6f24e"/><path d="M60 66l-6 14 18-14z" fill="#c6f24e"/><rect x="150" y="76" width="120" height="40" rx="14" fill="#f4efe6"/><path d="M250 116l6 14-18-14z" fill="#f4efe6"/><g fill="#22252b"><rect x="56" y="38" width="80" height="5" rx="2"/><rect x="56" y="50" width="50" height="5" rx="2"/><rect x="166" y="88" width="86" height="5" rx="2"/><rect x="166" y="100" width="56" height="5" rx="2"/></g><ellipse cx="250" cy="44" rx="30" ry="18" fill="none" stroke="#ff5a5f" stroke-width="5"/><circle cx="250" cy="44" r="8" fill="#ff5a5f"/>`},
-frieden:{t:'Frieden',s:`<rect width="320" height="140" fill="#bfe0f2"/><path d="M110 78q30-40 80-30 20 4 40-8-6 22-30 30 20 6 30 24-40 4-70-6-30 14-60 6 20-6 10-16z" fill="#fff"/><circle cx="196" cy="56" r="3" fill="#14305a"/><path d="M226 48l18-4-14 10z" fill="#ffb03a"/><path d="M236 58q20 10 40 6" stroke="#3d7a3a" stroke-width="3" fill="none"/><g fill="#5aa35a"><ellipse cx="252" cy="58" rx="7" ry="3"/><ellipse cx="266" cy="66" rx="7" ry="3"/><ellipse cx="260" cy="68" rx="6" ry="3"/></g><path d="M0 140v-16q160-14 320 0v16z" fill="#8cc0de"/>`},
-arbeit:{t:'Arbeit',s:`<rect width="320" height="140" fill="#3b4048"/><path d="M20 140V80l40-20v20l40-20v20l40-20v80z" fill="#5b626c"/><rect x="150" y="30" width="16" height="110" fill="#5b626c"/><path d="M150 24h16v6h-16z" fill="#ff7a45"/><g transform="translate(240 74)"><circle r="34" fill="#ffb03a"/><circle r="12" fill="#3b4048"/><g fill="#ffb03a"><rect x="-7" y="-46" width="14" height="16"/><rect x="-7" y="30" width="14" height="16"/><rect x="-46" y="-7" width="16" height="14"/><rect x="30" y="-7" width="16" height="14"/></g></g><g fill="#ffd166"><rect x="40" y="98" width="10" height="10"/><rect x="80" y="98" width="10" height="10"/><rect x="120" y="98" width="10" height="10"/></g>`},
-demokratie:{t:'Demokratie',s:`<rect width="320" height="140" fill="#e9eaec"/><path d="M110 50a50 30 0 0 1 100 0z" fill="#9fb3c8"/><rect x="156" y="8" width="8" height="12" fill="#c8102e"/><path d="M90 56h140v10H90z" fill="#3b4048"/><g fill="#3b4048"><rect x="98" y="70" width="10" height="48"/><rect x="124" y="70" width="10" height="48"/><rect x="150" y="70" width="10" height="48"/><rect x="176" y="70" width="10" height="48"/><rect x="202" y="70" width="10" height="48"/></g><path d="M80 118h160v8H80zM70 126h180v14H70z" fill="#3b4048"/><path d="M110 50h100" stroke="#3b4048" stroke-width="4"/>`},
-ruestung:{t:'Rüstung',s:`<rect width="320" height="140" fill="#8a8f5e"/><path d="M0 120h320v20H0z" fill="#5c5f3d"/><rect x="80" y="70" width="150" height="34" rx="8" fill="#3e4129"/><path d="M120 70l14-20h56l10 20z" fill="#3e4129"/><rect x="196" y="56" width="90" height="8" fill="#3e4129"/><rect x="70" y="100" width="170" height="20" rx="10" fill="#26281a"/><g fill="#8a8f5e"><circle cx="92" cy="110" r="6"/><circle cx="118" cy="110" r="6"/><circle cx="144" cy="110" r="6"/><circle cx="170" cy="110" r="6"/><circle cx="196" cy="110" r="6"/><circle cx="222" cy="110" r="6"/></g>`},
-pflege:{t:'Pflege',s:`<rect width="320" height="140" fill="#d9efe2"/><path d="M160 112c-40-24-64-44-64-68 0-16 12-28 28-28 16 0 28 10 36 22 8-12 20-22 36-22 16 0 28 12 28 28 0 24-24 44-64 68z" fill="#c8102e"/><path d="M60 140v-28q20-20 60-20h30q10 0 10 10t-10 10h-24" fill="#f2c9a0"/><path d="M260 140v-28q-20-20-60-20h-30q-10 0-10 10t10 10h24" fill="#c89a72"/>`},
-wirtschaft:{t:'Wirtschaft',s:`<rect width="320" height="140" fill="#14305a"/><g fill="#9fb3c8"><rect x="40" y="80" width="26" height="44"/><rect x="80" y="62" width="26" height="62"/><rect x="120" y="70" width="26" height="54"/><rect x="160" y="46" width="26" height="78"/></g><path d="M30 124h180" stroke="#f4efe6" stroke-width="3"/><g transform="translate(250 76)"><circle r="34" fill="#ffd166"/><circle r="26" fill="none" stroke="#e0a82e" stroke-width="3"/><path d="M8-12a14 14 0 1 0 0 24M-16-4h18M-16 4h18" stroke="#14305a" stroke-width="4" fill="none"/></g>`},
-welt:{t:'Welt',s:`<rect width="320" height="140" fill="#0d2240"/><g fill="#f4efe6"><circle cx="40" cy="24" r="1.5"/><circle cx="90" cy="110" r="1.5"/><circle cx="280" cy="20" r="1.5"/><circle cx="300" cy="100" r="1.5"/><circle cx="60" cy="80" r="1.5"/></g><circle cx="160" cy="70" r="56" fill="#3a86c8"/><path d="M128 34q18 6 14 24t16 22-6 30q-24-2-30-24t6-52zM176 22q22 8 28 26-18 2-24 18t-14-8 10-36zM190 90q14-4 20 8-10 14-22 12z" fill="#5aa35a"/><ellipse cx="160" cy="70" rx="56" ry="20" fill="none" stroke="#9fd0f0" stroke-width="2"/><path d="M160 14v112" stroke="#9fd0f0" stroke-width="2"/>`}
-};
-const pic=m=>{const x=MOTIVE[m]||MOTIVE.welt;return `<div class="pic" role="img" aria-label="Illustration: ${x.t}"><svg viewBox="0 0 320 140" preserveAspectRatio="xMidYMid slice">${x.s}</svg></div>`};
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?u:null;
 const $=id=>document.getElementById(id);
-let days=[],sel=null;
-
+const SEC={
+ pitch:{name:'Pitches',desc:'Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.',foot:'Neue Ausgabe jeden Tag gegen 12 Uhr. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen.',empty:'In dieser Ausgabe gibt es keine Pitch-Ideen.'},
+ lokal:{name:'Lokal',desc:'Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn gerade bewegt, mit Ideen für lokale Geschichten.',foot:'Neue Ausgabe jeden Tag gegen 12 Uhr. Grundlage sind öffentlich zugängliche Quellen wie Stadtverwaltungen, Ratsinformationen, Lokalmedien und Bürgerportale. Vor dem Schreiben bitte selbst nachrecherchieren.',empty:'Für diesen Tag gibt es noch keine lokalen Themen. Sie kommen ab der nächsten Ausgabe um 12 Uhr.'}
+};
+let days=[],sel=null,sec='pitch';
+try{const s=localStorage.getItem('ms-sec');if(SEC[s])sec=s}catch(e){}
 const fmt=d=>{const[y,m,t]=String(d).split('-').map(Number);return new Date(y,m-1,t).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'short'})};
-
-function render(){
-  if(!days.length){$('days').innerHTML='';$('meta').textContent='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Die erste kommt heute gegen 12 Uhr.</p>';return}
-  if(!days.some(d=>d.date===sel))sel=days[0].date;
-  $('days').hidden=days.length<2;
-  $('days').innerHTML=days.map(d=>`<button data-d="${esc(d.date)}" aria-pressed="${d.date===sel}">${esc(fmt(d.date))}</button>`).join('');
-  const day=days.find(d=>d.date===sel);const items=Array.isArray(day.items)?day.items:[];
-  $('meta').textContent=(day.note?day.note+' · ':'')+`${items.length} Meldungen`+(day.generatedAt?` · erstellt ${new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})} Uhr`:'');
-  $('feed').innerHTML=items.map(it=>`<article>
-    <span class="tag">${esc([it.typ,it.region].filter(Boolean).join(' · '))}</span>
+const box=(h,t)=>t?`<div class="dreh"><h3>${h}</h3><p>${esc(t)}</p></div>`:'';
+function card(it){
+  const tag=[it.typ,it.region||it.ort].filter(Boolean).join(' · ');
+  let take;
+  if(sec==='lokal'){take=`<div class="take">${it.warum?`<h3>Warum spannend</h3><p>${esc(it.warum)}</p>`:''}${it.warum?box('Story-Idee',it.dreh):(it.dreh?`<h3>Story-Idee</h3><p>${esc(it.dreh)}</p>`:'')}</div>`;}
+  else{take=`<div class="take"><h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${box(it.pitch?'Pitch-Idee':'Möglicher Dreh',it.pitch||it.dreh)}${box('Passt zu',it.redaktion)}</div>`;}
+  return `<article>
+    ${tag?`<span class="tag">${esc(tag)}</span>`:''}
     <h2>${esc(it.title)}</h2>
     <p>${esc(it.summary)}</p>
     <div class="src">${(it.sources||[]).map(s=>{const u=safeUrl(s.url);const n=esc(s.name)+(s.lean?` <span>(${esc(s.lean)})</span>`:'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`:`<b>${n}</b>`}).join('')}</div>
-    <div class="take"><h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${(it.pitch||it.dreh)?`<div class="dreh"><h3>${it.pitch?'Pitch-Idee':'Möglicher Dreh'}</h3><p>${esc(it.pitch||it.dreh)}</p></div>`:''}${it.redaktion?`<div class="dreh"><h3>Passt zu</h3><p>${esc(it.redaktion)}</p></div>`:''}</div>
-  </article>`).join('')||'<p class="empty">Diese Ausgabe ist leer.</p>';
+    ${take}
+  </article>`;
+}
+function render(){
+  const S=SEC[sec];$('secName').textContent=S.name;$('secDesc').textContent=S.desc;$('foot').textContent=S.foot;
+  document.querySelectorAll('.drawer .opt').forEach(b=>b.setAttribute('aria-current',String(b.dataset.sec===sec)));
+  if(!days.length){$('days').innerHTML='';$('days').hidden=true;$('meta').textContent='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Die nächste kommt gegen 12 Uhr.</p>';return}
+  if(!days.some(d=>d.date===sel))sel=days[0].date;
+  $('days').hidden=days.length<2;
+  $('days').innerHTML=days.map(d=>`<button data-d="${esc(d.date)}" aria-pressed="${d.date===sel}">${esc(fmt(d.date))}</button>`).join('');
+  const day=days.find(d=>d.date===sel);
+  const items=sec==='lokal'?(Array.isArray(day.lokal)?day.lokal:[]):(Array.isArray(day.items)?day.items:[]);
+  $('meta').textContent=(sec==='pitch'&&day.note?day.note+' · ':'')+`${items.length} Einträge`+(day.generatedAt?` · erstellt ${new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})} Uhr`:'');
+  $('feed').innerHTML=items.map(card).join('')||`<p class="empty">${esc(S.empty)}</p>`;
 }
 $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.d;render();window.scrollTo({top:0})});
+const openD=o=>{$('drawer').hidden=!o;$('menuBtn').setAttribute('aria-expanded',String(o));if(o)document.querySelector('.drawer .opt[aria-current=true]')?.focus()};
+$('menuBtn').addEventListener('click',()=>openD(true));
+$('shade').addEventListener('click',()=>openD(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')openD(false)});
+$('drawer').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;sec=b.dataset.sec;try{localStorage.setItem('ms-sec',sec)}catch(e){}openD(false);render();window.scrollTo({top:0})});
+const stamp=()=>{const t=new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});$('refreshTxt').textContent='Stand '+t};
+let busy=false;
+$('refreshBtn').addEventListener('click',()=>{if(busy)return;busy=true;$('refreshBtn').classList.add('spin');$('refreshTxt').textContent='Lädt …';Promise.resolve(reload()).finally(()=>{busy=false;$('refreshBtn').classList.remove('spin');stamp()})});
 
-const loadData=()=>fetch('ausgaben.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{days=(Array.isArray(a)?a:[]).filter(d=>d&&d.date).sort((x,y)=>y.date.localeCompare(x.date));render()}).catch(()=>{if(!days.length)$('feed').innerHTML='<p class="empty">Die Ausgaben lassen sich gerade nicht laden. Bitte später nochmal öffnen.</p>'});
-loadData();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadData()});
+const reload=()=>fetch('ausgaben.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{days=(Array.isArray(a)?a:[]).filter(d=>d&&d.date).sort((x,y)=>y.date.localeCompare(x.date));render()}).catch(()=>{if(!days.length)$('feed').innerHTML='<p class="empty">Die Ausgaben lassen sich gerade nicht laden. Bitte später nochmal öffnen.</p>'});
+render();reload().then(stamp);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reload().then(stamp)});
 }
 </script>
 

@@ -421,6 +421,103 @@
     "dreh": "Wie die Krise am Golf über Energiepreise bei Haushalten im Ruhrgebiet ankommt."
    }
   ],
-  "note": "Sonderausgabe mit Pitch-Ideen: die neuen Einträge oben, darunter die Meldungen von heute"
+  "note": "Sonderausgabe mit Pitch-Ideen: die neuen Einträge oben, darunter die Meldungen von heute",
+  "lokal": [
+   {
+    "typ": "Rathaus",
+    "ort": "Moers",
+    "title": "Moers: historisch schlechtester Haushalt, acht Millionen Euro Einsparungen pro Jahr",
+    "summary": "Laut Pressemitteilung der Stadt haben Bürgermeisterin Julia Zupancic und Kämmerer Wolfgang Thoenes den Haushaltsentwurf 2027 vorgestellt, mit einem Fehlbetrag von 67,4 Millionen Euro, dem historisch schlechtesten Ergebnis. Das Haushaltssicherungskonzept sieht jährlich rund acht Millionen Euro Einsparungen vor, unter anderem beim Personal, und den strukturellen Ausgleich bis 2035. Als Gründe nennt die Stadt steigende Umlagen und zu geringe Erstattungen von Bund und Land, etwa bei Integration und Unterbringung Geflüchteter. Beschlossen wird der Haushalt Anfang 2027.",
+    "sources": [
+     {
+      "name": "Stadt Moers",
+      "lean": "Pressemitteilung",
+      "url": "https://www.moers.de/rathaus-politik/aktuelles/presse/zusaetzliche-massnahmen-zum-haushaltssicherungskonzept-fuer-das"
+     }
+    ],
+    "warum": "Acht Millionen weniger pro Jahr spüren die Menschen irgendwo: bei Bädern, Bibliotheken, Jugendzentren, Personal im Bürgerbüro. Das ist bisher abstrakt und lässt sich konkret machen.",
+    "dreh": "„Wo Moers spart“: Welche Angebote stehen auf der Kürzungsliste, und was sagen die Menschen, die sie nutzen? Vor der Haushaltsberatung im Frühjahr."
+   },
+   {
+    "typ": "Rathaus",
+    "ort": "Neukirchen-Vluyn",
+    "title": "Neukirchen-Vluyn erhöht die Grundsteuer B auf 978 Punkte",
+    "summary": "Der Rat hat am 16. Dezember den Haushalt 2027 beschlossen. Die Gewerbesteuer bleibt bei 500 Punkten, der Hebesatz der Grundsteuer B steigt auf 978 Punkte. Begründet wird das mit steigenden Kreisumlagen und rund 5,9 Millionen Euro weniger Landesmitteln als geplant. Trotz Erhöhung bleibt ein Defizit von 5,6 Millionen Euro, das aus Rücklagen gedeckt wird. Eine Arbeitsgruppe soll weitere Einsparungen suchen.",
+    "sources": [
+     {
+      "name": "Stadt Neukirchen-Vluyn",
+      "lean": "Pressemitteilung",
+      "url": "https://www.neukirchen-vluyn.de/pressemeldungen/sitzung-des-stadtrates"
+     }
+    ],
+    "warum": "Die Grundsteuer zahlen Eigentümer direkt und Mieter über die Nebenkosten. Was 978 Punkte für eine typische Wohnung bedeuten, weiß bisher kaum jemand.",
+    "dreh": "„Was die neue Grundsteuer kostet“: Beispielrechnung für ein Einfamilienhaus und eine Mietwohnung, dazu der Vergleich mit Moers, Kamp-Lintfort und Duisburg."
+   },
+   {
+    "typ": "Anliegen",
+    "ort": "Moers",
+    "title": "Schlosspark: Nach Bürgerprotest bleiben elf weitere Bäume stehen",
+    "summary": "Die Umgestaltung des Moerser Schlossparks kann im Frühjahr 2027 beginnen. Nach Widerstand gegen Fällungen für einen geplanten Lindenkreis wurde in Workshops ein Kompromiss gefunden: Von 22 diskutierten Bäumen bleiben elf erhalten. Insgesamt sollen etwa 80 neue Bäume gepflanzt werden, dazu eine neue Brücke, neue Wege und Bänke.",
+    "sources": [
+     {
+      "name": "Stadt Moers",
+      "lean": "Pressemitteilung",
+      "url": "https://www.moers.de/rathaus-politik/aktuelles/presse/schlosspark-umgestaltung-kann-starten-11-weitere-baeume-bleiben"
+     }
+    ],
+    "warum": "Ein Beispiel, wo Bürgerbeteiligung tatsächlich etwas verändert hat. Spannend ist, ob die Menschen, die protestiert haben, mit dem Kompromiss zufrieden sind.",
+    "dreh": "Mit den Engagierten aus den Workshops durch den Park gehen: Welche Bäume sie gerettet haben, welche trotzdem fallen und was sie aus dem Prozess gelernt haben."
+   },
+   {
+    "typ": "Kurioses",
+    "ort": "Moers",
+    "title": "Null-Euro-Knöllchen: Moerser Ordnungsamt drückt vor Weihnachten ein Auge zu",
+    "summary": "Bei kleinen Parkverstößen verteilen die Politessen in Moers vor Weihnachten wieder sogenannte Weihnachtsknöllchen über null Euro, mit einem freundlichen Hinweis statt Verwarngeld. Gefährdendes Parken wird weiterhin geahndet.",
+    "sources": [
+     {
+      "name": "WDR",
+      "lean": "öffentlich-rechtlich",
+      "url": "https://www1.wdr.de/nrw/niederrhein/kreis-wesel/knoellchen-moers-falschparker-politesse-100.html"
+     },
+     {
+      "name": "Stadt Moers",
+      "lean": "Pressemitteilung",
+      "url": "https://www.moers.de/rathaus-politik/aktuelles/presse/kleine-suenden-grosse-nachsicht-politessen-verteilen"
+     }
+    ],
+    "warum": "Leichter Weihnachtsstoff, aber mit Potenzial: Wie reagieren Falschparker, und wie viel Geld entgeht der Stadt, die gleichzeitig acht Millionen im Jahr sparen muss?",
+    "dreh": "Einen Vormittag mit den Politessen unterwegs: Wer freut sich, wer schimpft trotzdem?"
+   },
+   {
+    "typ": "Soziales",
+    "ort": "Kamp-Lintfort",
+    "title": "Malkurs gegen das Alleinsein: neues Angebot im Gestfeld-Treff",
+    "summary": "Der Gestfeld-Treff in Kamp-Lintfort startet am 13. Januar ein Malangebot für Seniorinnen und Senioren, jeden Mittwoch von 14 bis 16 Uhr, ohne Vorkenntnisse und mit gestelltem Material. Es gibt zehn Plätze, Anmeldung ist nötig.",
+    "sources": [
+     {
+      "name": "Stadt Kamp-Lintfort",
+      "lean": "Pressemitteilung",
+      "url": "https://www.kamp-lintfort.de/service-rathaus/pressemeldungen/neues-angebot-fuer-seniorinnen-und-senioren-im-gestfeld-treff"
+     }
+    ],
+    "warum": "Einsamkeit gehört laut Telefonseelsorge zu den häufigsten Themen ihrer Anrufe. Kleine Quartierstreffs sind oft die einzige Anlaufstelle, und darüber wird selten geschrieben.",
+    "dreh": "Erste Kursstunde am 13. Januar besuchen: Wer kommt, warum, und was fehlt älteren Menschen in Kamp-Lintfort sonst?"
+   },
+   {
+    "typ": "Aufruf",
+    "ort": "Neukirchen-Vluyn",
+    "title": "Wahlhelfer für die Landtagswahl 2027 gesucht",
+    "summary": "Die Stadt Neukirchen-Vluyn sucht Wahlhelferinnen und Wahlhelfer für die Landtagswahl am 25. April 2027.",
+    "sources": [
+     {
+      "name": "Stadt Neukirchen-Vluyn",
+      "lean": "Pressemitteilung",
+      "url": "https://www.neukirchen-vluyn.de/"
+     }
+    ],
+    "warum": "Gerade nach der AfD-Regierungsbildung in Sachsen-Anhalt ist das Ehrenamt rund um Wahlen ein Thema: Wer sorgt eigentlich dafür, dass Wahlen funktionieren?",
+    "dreh": "Porträt eines langjährigen Wahlhelfers aus der Region plus Service: Wie wird man Wahlhelfer, was bekommt man dafür?"
+   }
+  ]
  }
 ]
