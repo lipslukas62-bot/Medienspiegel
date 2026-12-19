@@ -86,9 +86,24 @@ article{position:relative}
 .head>div{flex:1;min-width:0}
 .thumb{flex:none;width:108px;height:76px;object-fit:cover;border-radius:10px;background:var(--chip)}
 @media(min-width:600px){.thumb{width:150px;height:100px}}
+article h2{font-size:19px!important;line-height:1.22!important;margin:0!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag{font-size:12px!important;margin-bottom:3px!important}
+.head{gap:12px!important;margin-bottom:8px!important}
+.thumb{width:84px!important;height:62px!important}
+@media(min-width:600px){.thumb{width:120px!important;height:84px!important}}
+article{padding-block:20px!important}
+.acts{float:right;display:flex;gap:6px;margin:0 0 6px 10px}
+.acts .star{float:none;margin:0}
+.red h2{display:block;-webkit-line-clamp:unset}
+.red .take p{margin:0 0 6px}
+[hidden]{display:none!important}
+.acts{float:none!important;margin:14px 0 0!important;justify-content:flex-end}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;flex:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.18))}
+@media(min-width:600px){.logo{width:52px;height:52px}}
 </style>
 <script>
-(function(){var V='2026-12-19-7';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-19-9';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
@@ -99,7 +114,7 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
     <button class="ib" id="refreshBtn" aria-label="Aktualisieren"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span id="refreshTxt">Aktualisieren</span></button>
   </div>
   <p class="sec" id="secName">Pitches</p>
-  <h1>Medienspiegel</h1>
+  <div class="brand"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fff"/><text x="24" y="33" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="28" fill="#c8102e">M</text><rect x="11" y="37" width="26" height="3" rx="1.5" fill="#c8102e"/></svg><h1>Medienspiegel</h1></div>
   <p id="secDesc">Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.</p>
 </div></header>
 <div class="drawer" id="drawer" hidden>
@@ -107,6 +122,7 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
     <h2>Bereiche</h2>
     <button class="opt" data-sec="pitch"><b>Pitches</b><span>Studien, Themen und Meldungen für Gastbeiträge in linken Medien</span></button>
     <button class="opt" data-sec="lokal"><b>Lokal</b><span>Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn bewegt</span></button>
+    <button class="opt" data-sec="red"><b>Redaktionen</b><span>Profile der linken Medien für deine Pitches</span></button>
     <button class="opt" data-sec="merk"><b>Merkliste</b><span>Gemerkte Ideen und dein Pitch-Tracker</span></button>
   </nav>
   <div class="shade" id="shade"></div>
@@ -129,6 +145,7 @@ const $=id=>document.getElementById(id);
 const SEC={
  pitch:{name:'Pitches',desc:'Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.',foot:'Neue Ausgabe jeden Tag gegen 12 Uhr. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen. Themenfotos: Unsplash, sie zeigen nicht das konkrete Ereignis.',empty:'In dieser Ausgabe gibt es keine Pitch-Ideen.'},
  lokal:{name:'Lokal',desc:'Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn gerade bewegt, mit Ideen für lokale Geschichten.',foot:'Neue Ausgabe jeden Tag gegen 12 Uhr. Grundlage sind öffentlich zugängliche Quellen wie Stadtverwaltungen, Ratsinformationen, Lokalmedien und Bürgerportale. Vor dem Schreiben bitte selbst nachrecherchieren. Themenfotos: Unsplash.',empty:'Für diesen Tag gibt es noch keine lokalen Themen. Sie kommen ab der nächsten Ausgabe um 12 Uhr.'},
+ red:{name:'Redaktionen',desc:'Kurzprofile der Medien, an die du pitchen kannst, mit deiner Bilanz aus der Merkliste.',foot:'Kurzprofile als Orientierung. Aktuelle Ansprechpartner, Textlängen und Honorare bitte auf der Website der Redaktion (Kontakt oder Impressum) prüfen.',empty:''},
  merk:{name:'Merkliste',desc:'Deine gemerkten Ideen. Hier hältst du fest, wem du was gepitcht hast und wie es ausging.',foot:'',empty:'Noch nichts gemerkt. Tippe bei einer Idee auf „Merken“, dann landet sie hier und bleibt auch erhalten, wenn die Ausgabe älter wird.'}
 };
 const STATUS=[['idee','Idee'],['gepitcht','Gepitcht'],['zusage','Zusage'],['absage','Absage'],['veroeffentlicht','Veröffentlicht']];
@@ -157,12 +174,12 @@ function card(it,i,date){
   const id=hash(date+'|'+sec+'|'+it.title);const on=merk.has(id);
   const tag=[it.typ,it.region||it.ort].filter(Boolean).join(' · ');
   return `<article>
-    <button class="star" data-i="${i}" aria-pressed="${on}">${STAR.replace('FILL',on?'currentColor':'none')}${on?'Gemerkt':'Merken'}</button>
     <div class="head">${foto(it)}<div>${tag?`<span class="tag">${esc(tag)}</span>`:''}
     <h2>${esc(it.title)}</h2></div></div>
     <p>${esc(it.summary)}</p>
     ${srcs(it)}
     ${take(it,sec)}
+    <div class="acts"><button class="star" data-share="${i}" aria-label="Teilen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button><button class="star" data-i="${i}" aria-pressed="${on}">${STAR.replace('FILL',on?'currentColor':'none')}${on?'Gemerkt':'Merken'}</button></div>
   </article>`;
 }
 function merkCard(e){
@@ -184,6 +201,13 @@ function merkCard(e){
     </div>
   </article>`;
 }
+const REDAK=[["Surplus", "https://www.surplusmagazin.de/", "Linkes Wirtschaftsmagazin für ein junges, kritisches Publikum.", "Wirtschaftspolitik, Verteilung, Löhne, Staatsfinanzen, gern datengestützt mit Grafiken."], ["Jacobin", "https://jacobin.de/", "Sozialistisches Magazin, deutsche Ausgabe der US-Zeitschrift.", "Klassenpolitik, Gewerkschaften, Strategie der Linken, internationale Bewegungen; zugespitzt und meinungsstark."], ["junge Welt", "https://www.jungewelt.de/", "Marxistisch orientierte Tageszeitung.", "Arbeitskämpfe, Antimilitarismus, Imperialismuskritik, Kapitalismuskritik, Internationales."], ["der Freitag", "https://www.freitag.de/", "Linksliberale Wochenzeitung mit starkem Debattenteil.", "Gesellschaftsessays, Debatten, Kultur, Digitales, Ostdeutschland; gern mit eigener These."], ["nd", "https://www.nd-aktuell.de/", "Sozialistische Tageszeitung.", "Soziales, Bewegungen, Arbeit, Klima, Ostdeutschland; nah an aktuellen Anlässen."], ["analyse & kritik", "https://www.akweb.de/", "Zeitung für linke Debatte und Praxis.", "Theorie, Bewegungen, Strategie; eher längere, reflektierte Texte."], ["Blätter", "https://www.blaetter.de/", "Blätter für deutsche und internationale Politik, Monatszeitschrift.", "Lange Analysen zu Politik, Gesellschaft und internationalen Entwicklungen."], ["Le Monde diplomatique", "https://monde-diplomatique.de/", "Monatszeitung für internationale Politik.", "Internationale Hintergründe, Globalisierung, Geopolitik, Reportagen aus aller Welt."]];
+function renderRed(){
+  const st={};[...merk.values()].forEach(e=>{if(!e.an)return;const r=REDAK.find(x=>String(e.an).toLowerCase().includes(x[0].toLowerCase()));if(!r)return;const k=r[0];st[k]=st[k]||{p:0,y:0};if(e.status&&e.status!=='idee')st[k].p++;if(['zusage','veroeffentlicht'].includes(e.status))st[k].y++});
+  const open=days.reduce((n,d)=>n,0);
+  $('meta').textContent='';
+  $('feed').innerHTML=REDAK.map(([n,u,p,t])=>{const c=days[0]?(days[0].items||[]).filter(it=>redsOf(it).includes(n)).length:0;const b=st[n];return `<article class="red"><span class="tag">Redaktion</span><h2>${esc(n)}</h2><div class="take"><h3>Profil</h3><p>${esc(p)}</p><div class="dreh"><h3>Passende Themen</h3><p>${esc(t)}</p></div><div class="dreh"><h3>Deine Bilanz</h3><p>${b?`${b.p} gepitcht, ${b.y} Zusage${b.y===1?'':'n'}`:'Noch nichts gepitcht.'}${c?` · ${c} passende Idee${c===1?'':'n'} in der neuesten Ausgabe`:''}</p></div></div><div class="src"><a href="${esc(u)}" target="_blank" rel="noopener">Website von ${esc(n)}</a></div></article>`}).join('');
+}
 function renderMerk(){
   const all=[...merk.values()].sort((a,b)=>String(b.saved).localeCompare(String(a.saved)));const list=all.filter(e=>!q||hay(e.item||{}).includes(q)||String(e.an||'').toLowerCase().includes(q)||String(e.notiz||'').toLowerCase().includes(q));
   const c=k=>list.filter(e=>(e.status||'idee')===k).length;
@@ -200,6 +224,8 @@ function render(){
   const rs=sec==='pitch'?REDS.filter(r=>days.some(d=>(d.items||[]).some(it=>redsOf(it).includes(r)))):[];
   if(!rs.includes(red))red='';
   $('chips').hidden=!rs.length;$('chips').innerHTML=rs.length?['',...rs].map(r=>`<button data-red="${esc(r)}" aria-pressed="${r===red}">${r?esc(r):'Alle Redaktionen'}</button>`).join(''):'';
+  $('tools').hidden=sec==='red';
+  if(sec==='red'){$('days').hidden=true;renderRed();return}
   if(sec==='merk'){$('days').hidden=true;renderMerk();return}
   if(!days.length){$('days').innerHTML='';$('days').hidden=true;$('meta').textContent='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Die nächste kommt gegen 12 Uhr.</p>';return}
   if(!days.some(d=>d.date===sel))sel=days[0].date;
@@ -221,7 +247,11 @@ $('shade').addEventListener('click',()=>openD(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')openD(false)});
 $('drawer').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;sec=b.dataset.sec;try{localStorage.setItem('ms-sec',sec)}catch(e){}openD(false);render();window.scrollTo({top:0})});
 $('feed').addEventListener('click',e=>{
-  const s=e.target.closest('.star');
+  const sh=e.target.closest('[data-share]');
+  if(sh){const it=cur[+sh.dataset.share];if(!it)return;const src=(it.sources||[]).find(x=>safeUrl(x.url));const text=[it.title,it.pitch||it.dreh||'',src?'Quelle: '+src.url:''].filter(Boolean).join('\n\n');
+    const fb=()=>{try{navigator.clipboard.writeText(text).then(()=>{sh.title='Kopiert';sh.style.borderColor='var(--red)';setTimeout(()=>{sh.style.borderColor=''},1500)},()=>{})}catch(x){}};
+    if(navigator.share){navigator.share({title:it.title,text}).catch(err=>{if(err&&err.name!=='AbortError')fb()})}else fb();return}
+  const s=e.target.closest('.star[data-i]');
   if(s){const it=cur[+s.dataset.i];if(!it)return;const id=hash(sel+'|'+sec+'|'+it.title);
     if(merk.has(id))store.remove(id);else store.save({id,kind:sec,date:sel,item:it,status:'idee',an:'',notiz:'',saved:new Date().toISOString()});return}
   const cp=e.target.closest('[data-copy]');
