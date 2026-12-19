@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medienspiegel links</title>
+<meta name="description" content="Täglicher politischer Medienspiegel mit Quellen aus dem ganzen Spektrum und Einordnung von links.">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Medienspiegel">
+<meta name="theme-color" content="#c8102e">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#141414;--mute:#5c5c5c;--line:#e2e2e2;--red:#c8102e;--box:#fbeef0;--chip:#f1f1f1}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--ink:#f2f2f2;--mute:#a8a8a8;--line:#2c2c2c;--red:#ff5a5f;--box:#2a1517;--chip:#222}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,-apple-system,system-ui,sans-serif;overflow-x:hidden;margin:0}
+.band{padding-left:max(16px,5vw,env(safe-area-inset-left));padding-right:max(16px,5vw,env(safe-area-inset-right))}
+.in{max-width:760px;margin:0 auto}
+header{background:#c8102e;color:#fff;padding-top:calc(env(safe-area-inset-top) + 2rem);padding-bottom:1.6rem}
+header h1{font-size:clamp(36px,8vw,52px);font-weight:800;line-height:1.02;margin:0}
+header p{margin:8px 0 0;font-size:17px;opacity:.92}
+.days{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:14px 0;border-bottom:1px solid var(--line)}
+.days button{flex:none;font:inherit;font-size:15px;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.days button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.meta{color:var(--mute);font-size:14px;margin:14px 0 0}
+article{padding:26px 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px}
+article h2{font-size:24px;line-height:1.15;font-weight:800;margin:0 0 8px}
+article p{margin:0 0 12px}
+.src{display:flex;flex-wrap:wrap;font-size:14px;margin:0 0 14px}
+.src a,.src b{margin:0 14px 6px 0}
+.src a{color:var(--ink);text-decoration-color:var(--line);text-underline-offset:3px}
+.src span{color:var(--mute)}
+.take{background:var(--box);border-radius:12px;padding:14px 16px}
+.take h3{font-size:13px;font-weight:700;color:var(--red);margin:0 0 4px}
+.take p:last-child{margin:0}
+.take .dreh{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.empty{padding:48px 0;color:var(--mute);font-size:17px}
+.reload{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:22px;border:1px solid var(--line);background:var(--chip);color:var(--ink);margin-top:12px}
+footer{color:var(--mute);font-size:13px;padding:24px 0 calc(40px + env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+  <h1>Medienspiegel links</h1>
+  <p>Die Weltlage des Tages, quer durch die Medien gelesen, mit Ideen zur linken Einordnung.</p>
+</div></header>
+
+<div class="band"><div class="in">
+  <nav class="days" id="days" aria-label="Ausgaben"></nav>
+  <p class="meta" id="meta"></p>
+  <main id="feed"><p class="empty">Ausgabe wird geladen …</p></main>
+  <footer>Neue Ausgabe jeden Tag gegen 12 Uhr. Die Einordnungen sind Vorschläge aus linker Sicht, keine Tatsachenbehauptungen. Vor dem Schreiben bitte die verlinkten Quellen selbst prüfen.</footer>
+</div></div>
+
+<script>
+(function(){
+  var MAX=30;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function safeUrl(u){return /^https:\/\//.test(String(u||''))?u:null}
+  function $(id){return document.getElementById(id)}
+  function fmt(d){var p=String(d).split('-');var dt=new Date(+p[0],+p[1]-1,+p[2]);try{return dt.toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'short'})}catch(e){return d}}
+  function getJSON(path){
+    return fetch(path+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()});
+  }
+  var dates=[],cache={},sel=null;
+  try{sel=localStorage.getItem('ms-sel')}catch(e){}
+
+  function renderDays(){
+    $('days').innerHTML=dates.map(function(d){return '<button data-d="'+esc(d)+'" aria-pressed="'+(d===sel)+'">'+esc(fmt(d))+'</button>'}).join('');
+  }
+  function renderDay(day){
+    var items=Array.isArray(day.items)?day.items:[];
+    var when='';
+    if(day.generatedAt){try{when=' · erstellt '+new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})+' Uhr'}catch(e){}}
+    $('meta').textContent=items.length+' Meldungen'+when;
+    $('feed').innerHTML=items.map(function(it){
+      var src=(it.sources||[]).map(function(s){
+        var u=safeUrl(s.url);var n=esc(s.name)+(s.lean?' <span>('+esc(s.lean)+')</span>':'');
+        return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+n+'</a>':'<b>'+n+'</b>';
+      }).join('');
+      return '<article>'+(it.region?'<span class="tag">'+esc(it.region)+'</span>':'')+
+        '<h2>'+esc(it.title)+'</h2><p>'+esc(it.summary)+'</p><div class="src">'+src+'</div>'+
+        '<div class="take"><h3>Einordnung von links</h3><p>'+esc(it.einordnung)+'</p>'+
+        (it.dreh?'<div class="dreh"><h3>Möglicher Dreh</h3><p>'+esc(it.dreh)+'</p></div>':'')+'</div></article>';
+    }).join('')||'<p class="empty">Diese Ausgabe ist leer.</p>';
+  }
+  function fail(msg){
+    $('feed').innerHTML='<p class="empty">'+esc(msg)+'<br><button class="reload" id="again">Neu laden</button></p>';
+    $('again').onclick=function(){location.reload()};
+  }
+  function show(d){
+    sel=d;renderDays();
+    if(cache[d]){renderDay(cache[d]);return}
+    $('meta').textContent='';$('feed').innerHTML='<p class="empty">Ausgabe wird geladen …</p>';
+    getJSON('data/'+d+'.json').then(function(day){cache[d]=day;if(sel===d)renderDay(day)})
+      .catch(function(){if(sel===d)fail('Diese Ausgabe lässt sich gerade nicht laden.')});
+  }
+  $('days').addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    try{localStorage.setItem('ms-sel',b.getAttribute('data-d'))}catch(x){}
+    show(b.getAttribute('data-d'));window.scrollTo(0,0);
+  });
+  function load(){
+    getJSON('data/index.json').then(function(list){
+      dates=(Array.isArray(list)?list:[]).filter(function(d){return /^\d{4}-\d{2}-\d{2}$/.test(d)}).sort().reverse().slice(0,MAX);
+      if(!dates.length){$('days').innerHTML='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Die erste kommt gegen 12 Uhr.</p>';return}
+      show(dates.indexOf(sel)>=0?sel:dates[0]);
+    }).catch(function(){fail('Die Ausgaben lassen sich gerade nicht laden. Bist du online?')});
+  }
+  load();
+  // Beim Zurückkehren zur App (Home-Bildschirm) neue Ausgabe nachladen
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'){cache={};load()}});
+})();
+</script>
+</body>
+</html>
