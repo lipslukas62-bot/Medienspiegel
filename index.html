@@ -218,7 +218,7 @@ button:active,.ib:active,a.sec2:active{transform:scale(.94)}
 @media(prefers-reduced-motion:reduce){.drawer nav,.drawer .shade,.sheet,.modal,.sheet>div,.modal>div,body.reel #ctrl{transition:none!important}.feedin,.rc .rail button.pop span.ic{animation:none}}
 </style>
 <script>
-(function(){var V='2026-12-20-4';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-20-5';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
@@ -292,6 +292,7 @@ const COOL=30*60*1000;
 const lsGet=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,String(v))}catch(e){}};
 const paks=d=>d&&Array.isArray(d.pakete)?d.pakete.filter(p=>p&&(Array.isArray(p.items)||Array.isArray(p.lokal))):[];
+if(lsGet('ms-grant-2026-12-20','')!=='1'){lsSet('ms-rev-2026-12-20','99');lsSet('ms-next','0');lsSet('ms-grant-2026-12-20','1')}
 const revOf=d=>{const p=paks(d);if(!p.length)return 0;if(!days[0]||d.date!==days[0].date)return p.length;return Math.min(p.length,Math.max(1,parseInt(lsGet('ms-rev-'+d.date,'1'),10)||1))};
 const BRANK={neu:0,teilweise:1,berichtet:2};
 const byBer=a=>a.map((it,k)=>[it,k]).sort((x,y)=>((BRANK[(x[0].berichtet||{}).status]??1)-(BRANK[(y[0].berichtet||{}).status]??1))||x[1]-y[1]).map(x=>x[0]);
