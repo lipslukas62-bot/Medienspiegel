@@ -347,6 +347,7 @@ function merkCard(e){
       <div><label for="nt-${esc(e.id)}">Notiz</label><textarea id="nt-${esc(e.id)}" data-f="notiz" placeholder="Ansprechpartner, Datum, Antwort …">${esc(e.notiz||'')}</textarea></div>
       ${srcs(it)}
       ${e.kind!=='lokal'&&it.pitch?'<button class="copy" data-copy="1">Pitch-Mail kopieren</button>':''}
+      <button class="copy" data-claude="1" style="border-color:#d97757;color:#d97757">Mit Claude besprechen</button>
       <button class="del" data-del="1">Von der Merkliste entfernen</button>
     </div>
   </article>`;
@@ -413,6 +414,7 @@ $('feed').addEventListener('click',e=>{
     if(merk.has(id))store.remove(id);else store.save({id,kind:sec,date:sel,item:it,status:'idee',an:'',notiz:'',saved:new Date().toISOString()});return}
   const cp=e.target.closest('[data-copy]');
   if(cp){const art=cp.closest('article');let it;if(art.dataset.id){it=(merk.get(art.dataset.id)||{}).item}else{const st=art.querySelector('.star[data-i]');it=st&&cur[+st.dataset.i]}if(!it)return;showMail(mail(it));return}
+  const cl=e.target.closest('[data-claude]');if(cl){const en=merk.get(cl.closest('article').dataset.id);if(en)showClaude(forClaude(en));return}
   const d=e.target.closest('[data-del]');
   if(d){const id=d.closest('article').dataset.id;store.remove(id)}
 });
@@ -425,7 +427,22 @@ $('feed').addEventListener('change',e=>{
 });
 
 const copyText=t=>new Promise(res=>{const fb=()=>{try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,t.length);const ok=document.execCommand('copy');ta.remove();res(ok)}catch(x){res(false)}};try{if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>res(true),fb);else fb()}catch(x){fb()}});
-function showMail(t){const subj=(t.match(/^Betreff: (.*)/)||[])[1]||'';const body=t.replace(/^Betreff: .*\n\n/,'');$('mText').value=t;$('mMail').href='mailto:?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);$('modal').hidden=false;copyText(t).then(ok=>{$('mNote').textContent=ok?'Der Text ist in deiner Zwischenablage. Du kannst ihn hier auch prüfen oder anpassen.':'Automatisches Kopieren ging nicht. Tippe auf „Kopieren“ oder markiere den Text und kopiere ihn selbst.'})}
+
+const forClaude=e=>{const it=e.item||{};const L=e.kind==='lokal';const out=[`Ich möchte mit dir über diese ${L?'Lokal-Idee':'Pitch-Idee'} aus meinem Medienspiegel sprechen und überlegen, wie ich sie umsetzen kann.`,'',`Titel: ${it.title||''}`];
+ if(it.typ||it.region||it.ort)out.push(`Art: ${[it.typ,it.region||it.ort].filter(Boolean).join(', ')}`);
+ if(it.summary)out.push('',`Worum es geht: ${it.summary}`);
+ if(it.einordnung)out.push('',`Einordnung von links: ${it.einordnung}`);
+ if(it.warum)out.push('',`Warum spannend: ${it.warum}`);
+ if(it.pitch||it.dreh)out.push('',`${it.pitch?'Pitch-Idee':'Story-Idee'}: ${it.pitch||it.dreh}`);
+ if(it.redaktion)out.push('',`Passende Redaktion: ${it.redaktion}`);
+ if(it.berichtet&&it.berichtet.hinweis)out.push('',`Schon berichtet: ${it.berichtet.hinweis}`);
+ const src=(it.sources||[]).filter(x=>x&&x.url);if(src.length)out.push('','Quellen:',...src.map(x=>`- ${x.name}${x.lean?' ('+x.lean+')':''}: ${x.url}`));
+ out.push('',`Mein Stand: ${SL[e.status||'idee']||'Idee'}${e.an?', gepitcht an '+e.an:''}`);if(e.notiz)out.push(`Meine Notizen: ${e.notiz}`);
+ return out.join('\n')};
+function showClaude(t){$('mTitle').textContent='Mit Claude besprechen';$('mText').value=t;$('mMail').textContent='Claude öffnen';$('mMail').href='https://claude.ai/new';$('mMail').target='_blank';$('modal').hidden=false;
+ copyText(t).then(ok=>{$('mNote').textContent=ok?'Der Text ist kopiert. Öffne einen Chat mit Claude und füge ihn ein, oder nutze „Teilen“ und wähle die Claude-App.':'Tippe auf „Kopieren“ und füge den Text in einen Chat mit Claude ein.'});
+ if(!$('mShare')){const b=document.createElement('button');b.id='mShare';b.className='sec2';b.textContent='Teilen';b.onclick=()=>{if(navigator.share)navigator.share({text:$('mText').value}).catch(()=>{});};$('mCopy').after(b)}$('mShare').hidden=!navigator.share}
+function showMail(t){$('mTitle').textContent='Pitch-Mail';$('mMail').textContent='In Mail öffnen';$('mMail').removeAttribute('target');if($('mShare'))$('mShare').hidden=true;const subj=(t.match(/^Betreff: (.*)/)||[])[1]||'';const body=t.replace(/^Betreff: .*\n\n/,'');$('mText').value=t;$('mMail').href='mailto:?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);$('modal').hidden=false;copyText(t).then(ok=>{$('mNote').textContent=ok?'Der Text ist in deiner Zwischenablage. Du kannst ihn hier auch prüfen oder anpassen.':'Automatisches Kopieren ging nicht. Tippe auf „Kopieren“ oder markiere den Text und kopiere ihn selbst.'})}
 $('mCopy').addEventListener('click',()=>{const t=$('mText').value;copyText(t).then(ok=>{if(!ok){$('mText').focus();$('mText').select()}$('mCopy').textContent=ok?'Kopiert ✓':'Bitte selbst markieren';setTimeout(()=>{$('mCopy').textContent='Kopieren'},2000)})});
 $('mClose').addEventListener('click',()=>{$('modal').hidden=true});
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('modal').hidden=true});

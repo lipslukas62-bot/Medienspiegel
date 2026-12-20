@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T10:49:00Z",
+  "generatedAt": "2026-12-20T15:46:00Z",
   "items": [],
   "lokal": [],
   "pakete": [
@@ -959,6 +959,384 @@
       "summary": "Im Oktober 2026 wurden laut Statistischem Bundesamt 13,5 Prozent mehr Wohnungen genehmigt als im Vorjahresmonat (Pressemitteilung Nr. 450 vom 18. Dezember).",
       "title": "Destatis: Baugenehmigungen für Wohnungen im Oktober 13,5 Prozent über Vorjahr",
       "typ": "Studie"
+     }
+    ],
+    "lokal": []
+   },
+   {
+    "at": "2026-12-20T15:46:00Z",
+    "items": [
+     {
+      "einordnung": "Man kann das Gesetz als Versuch lesen, Artikel 15 des Grundgesetzes, der Vergesellschaftung ausdrücklich erlaubt, praktisch stillzulegen, bevor er je angewendet wurde. Die Frage, wem Wohnungen gehören, würde damit aus der demokratischen Entscheidung herausgenommen und zur Frage der Rendite-Sicherheit gemacht.",
+      "motiv": "wohnen",
+      "pitch": "„Artikel 15 auf Eis“ – ein Essay darüber, wie der Bund die einzige Eigentumsalternative im Grundgesetz entschärft, mit einem Blick auf die Geschichte des Artikels und den Stand in Berlin.",
+      "redaktion": "Jacobin: Wohnungsfrage als Klassen- und Strategiefrage nach dem Volksentscheid. Alternative: Blätter für die verfassungsrechtliche Tiefe.",
+      "region": "Wohnen / Eigentum",
+      "sources": [
+       {
+        "lean": "juristisches Fachmedium",
+        "name": "Legal Tribune Online",
+        "url": "https://www.lto.de/recht/hintergruende/h/vergesellschaftung-kabinett-eckpunkte-bundesgesetz-berlin-dobrindt-gesetzentwurf"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "tagesschau.de",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+       }
+      ],
+      "summary": "Das Bundeskabinett hat am 16. Dezember Eckpunkte für ein „Investitionsschutzgesetz“ von Innenminister Dobrindt beschlossen. Es soll Hürden für die Vergesellschaftung großer Wohnungsunternehmen setzen, etwa strenge Verhältnismäßigkeitsprüfungen und Entschädigungen nach Verkehrswert. Berlin will nach dem Volksentscheid von 2021 bis Mitte 2028 ein eigenes Vergesellschaftungsgesetz vorlegen. Juristen bezweifeln, ob der Bund die Landesgesetzgebung so einschränken darf; die Wohnungswirtschaft begrüßt die Pläne.",
+      "title": "Investitionsschutzgesetz: Bundeskabinett will Berliner Vergesellschaftung ausbremsen",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Die Zahlen deuten darauf hin, dass die nächste Teuerungswelle schon in der Pipeline steckt, ausgelöst vor allem durch Energiepreise. Eine linke Lesart würde fragen, wer die Kosten weiterreicht und wer sie am Ende trägt, und daran erinnern, dass Löhne und Sozialleistungen bei der letzten Welle Jahre hinterherliefen.",
+      "motiv": "energie",
+      "pitch": "„Die Inflation, die schon unterwegs ist“ – datengestützter Text, der Erzeugerpreise, Gewinnmargen und die anstehenden Lohn- und Regelsatzrunden zusammenbringt.",
+      "redaktion": "Surplus: genau ihr Feld, Preise und Verteilung mit Daten. Alternative: nd für die soziale Seite.",
+      "region": "Preise / Energie",
+      "sources": [
+       {
+        "lean": "amtliche Statistik",
+        "name": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
+       }
+      ],
+      "summary": "Die Preise gewerblicher Produkte lagen im November 2026 laut Destatis 8,5 Prozent über dem Vorjahresmonat, nach 8,1 Prozent im Oktober und 6,7 Prozent im September. Haupttreiber ist Energie mit einem Plus von 19,5 Prozent, Vorleistungsgüter verteuerten sich um 6,9 Prozent. Erzeugerpreise gelten als Vorlauf für die Verbraucherpreise.",
+      "title": "Erzeugerpreise steigen um 8,5 Prozent – stärkster Anstieg seit Februar 2023",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Wissen über Klimaschäden ist ungleich verteilt wie die Schäden selbst, nur umgekehrt. Das hat Folgen, wenn Gelder aus dem Klimaschäden-Fonds nach Datenlage verteilt werden: Wer nicht erforscht ist, kann schlechter Ansprüche belegen.",
+      "motiv": "klima",
+      "pitch": "„Die unsichtbaren Toten des Klimawandels“ – Analyse, wie die Geografie der Forschung die Verteilung von Schadensgeldern prägt, mit der Studie als Kern.",
+      "redaktion": "Le Monde diplomatique: internationale Ungleichheit und Wissenspolitik. Alternative: analyse & kritik mit Fokus auf Klimagerechtigkeit.",
+      "region": "Klima / Globaler Süden",
+      "sources": [
+       {
+        "lean": "Fachjournal",
+        "name": "Communications Earth & Environment (Nature)",
+        "url": "https://www.nature.com/articles/s43247-026-03949-3"
+       }
+      ],
+      "summary": "Eine in Communications Earth & Environment veröffentlichte Auswertung von 11.176 Studien zu den sozioökonomischen Folgen von Fluten, Hitzewellen und Bränden zeigt eine starke Schieflage. Katastrophen in Ländern mit niedrigem Einkommen müssen etwa elfmal so viele Todesopfer fordern und 200-mal so viele Menschen betreffen, um gleich viel Forschung auszulösen wie in reichen Ländern. Indirekte Folgen wie psychische Belastungen und Kaskadeneffekte sind kaum erforscht.",
+      "title": "Klimaforschung blickt weg: Katastrophen in armen Ländern brauchen elfmal mehr Tote für gleiche Aufmerksamkeit",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Das Subunternehmer-Modell erlaubt es Amazon, die Arbeit zu steuern, ohne Arbeitgeber zu sein. Dass eine Stadt diese Konstruktion angreift, ist ein Testfall dafür, ob kommunale Politik Plattformmacht begrenzen kann, und ein Kontrast zur deutschen Paketbranche mit ihren Subunternehmerketten.",
+      "motiv": "digital",
+      "pitch": "„Arbeitgeber ohne Verantwortung“ – Bericht aus New York mit Vergleich zu deutschen Paketdiensten und der Frage, was Kommunen hier könnten.",
+      "redaktion": "der Freitag: Digitales und Plattformarbeit als Gesellschaftsthema. Alternative: Jacobin für die Strategie von Teamsters und Mamdani.",
+      "region": "Plattformarbeit / USA",
+      "sources": [
+       {
+        "lean": "US-Mainstream",
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/12/17/economy/amazon-delivery-new-york"
+       }
+      ],
+      "summary": "Der New Yorker Stadtrat hat am 17. Dezember mit 41 zu 8 Stimmen den „Delivery Protection Act“ beschlossen. Das Gesetz reguliert, wie Lieferkonzerne wie Amazon Fahrerinnen und Fahrer über formal eigenständige „Delivery Service Partner“ beschäftigen. Bürgermeister Zohran Mamdani unterstützt es, die Teamsters haben dafür geworben. Amazon warnte vor dem Verlust von 5.000 Jobs und höheren Lieferkosten.",
+      "title": "New York beschneidet Amazons Subunternehmer-Modell für Paketfahrer",
+      "typ": "Meldung"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "In WAZ, NRZ und RP nichts gefunden, nur die städtische Meldung und Social-Media-Posts.",
+       "status": "neu",
+       "wo": []
+      },
+      "dreh": "Nachfrage bei der Stadt: Wurden Stunden nur verschoben, wie ist die Personallage, und was sagen Stammnutzer? Dazu ein Besuch am ersten Samstag, 9. Januar.",
+      "motiv": "kultur",
+      "ort": "Neukirchen-Vluyn",
+      "sources": [
+       {
+        "lean": "Pressemeldung",
+        "name": "Stadt Neukirchen-Vluyn",
+        "url": "https://www.neukirchen-vluyn.de/pressemeldungen/stadtbuecherei-oeffnet-ab-januar-auch-samstags-0"
+       }
+      ],
+      "suche": "Stadtbücherei Neukirchen-Vluyn Samstag Öffnungszeiten",
+      "summary": "Die Stadtbücherei im Missionshof 5 öffnet ab Januar 2027 zusätzlich samstags von 10 bis 13 Uhr, der erste Samstag ist der 9. Januar. Die Stadt begründet das mit Familien und Berufstätigen. Laut den neuen Zeiten schließt die Bücherei an Werktagen bereits um 16 Uhr, mittwochs bleibt sie zu. Letzter Öffnungstag 2026 ist der 23. Dezember.",
+      "title": "Stadtbücherei Neukirchen-Vluyn öffnet ab Januar auch samstags",
+      "typ": "Soziales",
+      "warum": "Öffnungszeiten von Büchereien sind ein Gradmesser dafür, wie zugänglich öffentliche Räume für Berufstätige und Familien sind. Ob der Samstag ein echtes Plus ist oder mit kürzeren Werktagszeiten verrechnet wird, interessiert viele Nutzer."
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T15:46:00Z",
+    "items": [
+     {
+      "einordnung": "Die Kapitalrente verlagert ein Stück Alterssicherung vom Umlageverfahren auf die Börse und damit das Risiko auf die Einzelnen. Theoretisch interessant ist, dass Lohnabhängige so zu Kleinaktionären gemacht werden, deren Rente von Renditen abhängt, die wiederum Druck auf Löhne ausüben können.",
+      "motiv": "geld",
+      "pitch": "„Die Rente als Aktie“ – ein Essay über die Finanzialisierung der Alterssicherung, mit Schwedens Erfahrungen und der Bundesbank-Rechnung als Ausgangspunkt, gern mit Bezug zur Geldtheorie.",
+      "redaktion": "Surplus: Rentenökonomie mit Zahlen. Alternative: analyse & kritik für die theoretische Linie zur Finanzialisierung.",
+      "region": "Rente / Finanzmarkt",
+      "sources": [
+       {
+        "lean": "Zentralbank",
+        "name": "Deutsche Bundesbank",
+        "url": "https://publikationen.bundesbank.de/publikationen-de/berichte-studien/monatsberichte/monatsbericht-dezember-2026-1018626?article=eine-kapitalrente-fuer-deutschland-nach-schwedischem-vorbild-zusammenhaenge-und-modellszenarien-1018688"
+       },
+       {
+        "lean": "Mainstream",
+        "name": "t-online",
+        "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101580310/kapitalrente-bis-zu-1000-euro-mehr-rente-fuer-wen-sie-sich-lohnt.html"
+       }
+      ],
+      "summary": "Ein Aufsatz im Bundesbank-Monatsbericht Dezember modelliert eine verpflichtende Kapitalrente nach schwedischem Vorbild, bei der Beschäftigte und Arbeitgeber zusätzlich in individuelle Aktienkonten einzahlen. Nach 47 Beitragsjahren ergeben sich je nach Rendite etwa 610 bis 1.035 Euro Zusatzrente im Monat. Das Ergebnis hängt stark von der Entwicklung der Kapitalmärkte ab; ein Start ist für 2028 bis 2031 im Gespräch.",
+      "title": "Bundesbank rechnet Kapitalrente nach schwedischem Vorbild durch: 600 bis 1.000 Euro nach 47 Jahren",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Die UGTT war 2011 und 2013 ein entscheidender Akteur, hat Saieds Machtübernahme 2021 aber zunächst nicht offen bekämpft. Dass sie jetzt soziale und demokratische Forderungen verbindet, könnte auf eine Neuaufstellung hindeuten, auch mit Blick auf die EU-Migrationsdeals mit Tunis.",
+      "motiv": "protest",
+      "pitch": "„Die Gewerkschaft kehrt zurück“ – Analyse der UGTT zwischen Brotfrage und Demokratiefrage, mit Bezug auf die europäische Migrationspolitik gegenüber Tunesien.",
+      "redaktion": "junge Welt: Arbeitskämpfe und Gewerkschaften im globalen Süden. Alternative: Le Monde diplomatique für die lange Analyse.",
+      "region": "Tunesien / Bewegungen",
+      "sources": [
+       {
+        "lean": "Nachrichtenagentur",
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/media-telecom/thousands-protest-tunisia-pressure-builds-saied-2026-12-17/"
+       }
+      ],
+      "summary": "Am 17. Dezember, dem Jahrestag des Beginns der Revolution von 2010/11, protestierten in Tunis Tausende gegen steigende Preise, sinkende Kaufkraft und Repression unter Präsident Kais Saied. Aufgerufen hatte ein Bündnis zivilgesellschaftlicher Gruppen unter Führung des Gewerkschaftsbunds UGTT. Gerufen wurden Parolen von 2011, gefordert wurde die Freilassung politischer Gefangener. Die Regierung hat Steuern erhöht, und es gibt Sorgen um die Rentenzahlungen 2027.",
+      "title": "Tunesien: Gewerkschaftsbund UGTT führt Tausende gegen Saied auf die Straße",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Der Zuwachs wird fast komplett von der häuslichen Pflege aufgefangen, also überwiegend unbezahlt und meist von Frauen. Das lässt sich als stille Verlagerung von Sorgearbeit in die Familien lesen, während die Pflegeversicherung über Finanzstabilisierung debattiert.",
+      "motiv": "gesundheit",
+      "pitch": "„Das größte Pflegeheim ist die Familie“ – datengestützter Text zur unsichtbaren Pflegearbeit, mit feministisch-ökonomischem Blick auf Reproduktion.",
+      "redaktion": "nd: Soziales und Sorgearbeit. Alternative: Surplus für die Datenanalyse.",
+      "region": "Pflege / Sorgearbeit",
+      "sources": [
+       {
+        "lean": "amtliche Statistik",
+        "name": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+       }
+      ],
+      "summary": "Ende 2025 waren in Deutschland 6,4 Millionen Menschen pflegebedürftig, 13 Prozent mehr als zwei Jahre zuvor, meldet Destatis. 87 Prozent wurden zu Hause versorgt; die Zahl der zu Hause Gepflegten stieg um 15 Prozent, die der Heimbewohner nur um 1 Prozent. Bei ambulanten Diensten gab es kaum Zuwachs.",
+      "title": "6,4 Millionen Pflegebedürftige – 87 Prozent werden zu Hause versorgt",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Die Regel trifft vor allem Menschen aus Osteuropa, die in Logistik, Bau oder Fleischindustrie arbeiten und bei Jobverlust schnell ohne Netz dastehen. Man kann darin eine Arbeitsmarktordnung sehen, die billige Arbeitskraft will, aber keine sozialen Rechte für sie.",
+      "motiv": "flucht",
+      "pitch": "„Willkommen als Arbeitskraft, nicht als Mensch“ – Reportage-Essay über EU-Arbeitsmigranten, die durch die Reform aus dem Sozialstaat fallen, mit Stimmen aus der Wohnungslosenhilfe.",
+      "redaktion": "nd: Sozialpolitik und Wohnungslosigkeit. Alternative: junge Welt mit Blick auf Arbeitsmigration.",
+      "region": "EU-Bürger / Sozialstaat",
+      "sources": [
+       {
+        "lean": "Fachverband",
+        "name": "BAG Wohnungslosenhilfe",
+        "url": "https://www.bagw.de/de/neues/s?tx_netnews_newsview%5Bnews%5D=463&cHash=c803776e3a23ed3aad03dc13ed7aa15c"
+       },
+       {
+        "lean": "Wohlfahrtsverband",
+        "name": "AWO Bundesverband",
+        "url": "https://awo.org/wp-content/uploads/Positions/20261215_AWO-Stellungnahme_Regelbedarfsermittlung.pdf"
+       }
+      ],
+      "summary": "Der Entwurf zum Regelbedarfsermittlungsgesetz sieht vor, die sogenannte Fünfjahresregel für Unionsbürgerinnen und -bürger im SGB II und SGB XII abzuschaffen, nach der bisher nach fünf Jahren Aufenthalt Leistungen möglich waren. Zudem sollen Überbrückungsleistungen auf zwei Wochen verkürzt werden. Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe lehnt das in einer Stellungnahme vom 17. Dezember ab und warnt vor mehr Wohnungslosigkeit, besonders bei prekär Beschäftigten.",
+      "title": "Fünfjahresregel soll fallen: Wohnungslosenhilfe warnt vor Ausschluss von EU-Bürgern",
+      "typ": "Thema"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "Der Extra-Tipp hat über die Ehrung berichtet, Zahlen zu Einsätzen und Übergriffen fehlen bisher.",
+       "status": "teilweise",
+       "wo": [
+        {
+         "datum": "2026-12-15",
+         "name": "Extra-Tipp am Sonntag",
+         "url": "https://www.extra-tipp-am-sonntag.de/moers-niederrhein/dank-an-kamp-lintforter-einsatzkraefte_aid-160078677"
+        }
+       ]
+      },
+      "dreh": "Nachfrage bei Feuerwehr Kamp-Lintfort und Kreispolizei Wesel nach Einsatz- und Übergriffszahlen, dazu ein Gespräch mit einer Einsatzkraft über den Alltag.",
+      "motiv": "rathaus",
+      "ort": "Kamp-Lintfort",
+      "sources": [
+       {
+        "lean": "Pressemeldung",
+        "name": "Stadt Kamp-Lintfort",
+        "url": "https://www.kamp-lintfort.de/service-rathaus/pressemeldungen/starker-zusammenhalt-fuer-die-sicherheit-der-stadt"
+       }
+      ],
+      "suche": "Kamp-Lintfort Feuerwehr Einsatzzahlen Respekt",
+      "summary": "Bürgermeister Christoph Landscheidt hat Mitte Dezember Feuerwehr, Polizei und Rettungsdienst für ihre Arbeit geehrt. Die Stadt verweist dabei auf gestiegene Einsatzzahlen im vergangenen Jahr und auf abnehmenden Respekt der Bevölkerung gegenüber den Einsatzkräften. Konkrete Zahlen nennt die Meldung nicht.",
+      "title": "Mehr Einsätze, weniger Respekt: Was Kamp-Lintforts Einsatzkräfte erleben",
+      "typ": "Anliegen",
+      "warum": "Die Stadt spricht selbst von mehr Einsätzen und weniger Respekt, liefert aber keine Belege. Das lädt zur Nachfrage ein: Wie viele Einsätze, wie viele Behinderungen oder Angriffe?"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T15:46:00Z",
+    "items": [
+     {
+      "einordnung": "Die Zahlen sind ein empirisches Argument gegen die Warnungen vor Jobverlusten durch Mindestlohnerhöhungen. Sie zeigen, dass politisch gesetzte Lohnuntergrenzen Verteilung tatsächlich verschieben können, auch wenn fast die Hälfte der Gastro-Jobs weiter im Niedriglohn liegt.",
+      "motiv": "arbeit",
+      "pitch": "„Der Mindestlohn wirkt“ – kurze Datenanalyse mit Blick auf Branchen, Frauen und die nächste Anpassungsrunde.",
+      "redaktion": "Surplus: Lohnverteilung mit Daten. Alternative: nd für Branchenreportage aus dem Gastgewerbe.",
+      "region": "Löhne / Mindestlohn",
+      "sources": [
+       {
+        "lean": "amtliche Statistik",
+        "name": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_425_623.html"
+       }
+      ],
+      "summary": "Im April 2026 zählten rund 5,1 Millionen Jobs zum Niedriglohnsektor, knapp 13 Prozent aller Jobs nach rund 16 Prozent im Vorjahr, meldet Destatis. Ein wichtiger Grund ist die Anhebung des Mindestlohns von 12,82 auf 13,90 Euro. Die Niedriglohnschwelle lag bei 14,86 Euro; im Gastgewerbe arbeitet fast jeder Zweite darunter. Der Abstand zwischen Gering- und Besserverdienenden verringerte sich leicht.",
+      "title": "Niedriglohnsektor schrumpft auf 13 Prozent – dank höherem Mindestlohn",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Der Krieg im Sudan gilt als größte humanitäre Krise der Welt und bekommt trotzdem wenig Aufmerksamkeit. Eine linke Lesart würde nach Waffenlieferungen und Drohnentechnik fragen und danach, welche regionalen Mächte beide Seiten stützen.",
+      "motiv": "frieden",
+      "pitch": "„Drohnen über Darfur“ – Analyse, woher die Waffen in diesem Krieg kommen und warum Europa schweigt.",
+      "redaktion": "Blätter: lange Analyse zu Krieg und Waffenhandel. Alternative: junge Welt mit antimilitaristischem Fokus.",
+      "region": "Sudan / Krieg",
+      "sources": [
+       {
+        "lean": "UN-Organisation",
+        "name": "UN OCHA",
+        "url": "https://www.unocha.org/publications/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala"
+       },
+       {
+        "lean": "sudanesisches Nachrichtenportal",
+        "name": "Sudan Tribune",
+        "url": "https://sudantribune.com/article/322526"
+       }
+      ],
+      "summary": "Bei Drohnenangriffen auf Nyala, Hauptstadt von Süd-Darfur, wurden am 19. Dezember laut UN-Nothilfebüro OCHA Dutzende Zivilisten getötet und viele verletzt. Laut Sudan Tribune trafen Angriffe einen belebten Nachtmarkt und einen Fußballplatz im Vertriebenenlager Dereig, wo mindestens zehn Menschen starben, darunter vier Kinder. Nyala ist ein Zentrum der RSF-Miliz und wird wiederholt von Drohnen der Armee angegriffen.",
+      "title": "Drohnenangriffe auf Nyala: Dutzende Zivilisten getötet, auch in einem Vertriebenenlager",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Ein Selbstbehalt wirkt wie eine Kopfpauschale beim Arztbesuch: Für Menschen mit wenig Geld ist er eine Hürde, für Gutverdienende kaum spürbar. Man kann fragen, warum die Kommission eher bei den Versicherten ansetzt als bei Einnahmen wie einer Bürgerversicherung.",
+      "motiv": "gesundheit",
+      "pitch": "„Krank sein muss man sich leisten können“ – Kommentar zu Selbstbehalt und Zuzahlungen und zur fehlenden Debatte über die Einnahmeseite.",
+      "redaktion": "nd: Gesundheits- und Sozialpolitik. Alternative: der Freitag als Debattenbeitrag.",
+      "region": "Gesundheit / Krankenversicherung",
+      "sources": [
+       {
+        "lean": "Regierung",
+        "name": "Bundesgesundheitsministerium (Bericht)",
+        "url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/F/FinanzKommission_Gesundheit/20261215_FKG_Bericht_II_Endfassung.pdf"
+       },
+       {
+        "lean": "Fachportal Krankenhaus",
+        "name": "medinfoweb",
+        "url": "https://medinfoweb.de/news/"
+       }
+      ],
+      "summary": "Die von der Bundesregierung eingesetzte FinanzKommission Gesundheit hat Mitte Dezember ihren zweiten Bericht mit 76 Empfehlungen vorgelegt, die die Beitragssätze der gesetzlichen Krankenversicherung bis 2040 stabilisieren sollen. Dazu gehört ein jährlicher Selbstbehalt von 200 bis 400 Euro ab 2035, außerdem Produktivitätsabschläge bei Klinikvergütungen. Gesetz ist davon noch nichts.",
+      "title": "FinanzKommission Gesundheit: Selbstbehalt von 200 bis 400 Euro ab 2035 im Gespräch",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Leerstand mitten in der Wohnungsnot zeigt, dass der Markt nicht für Bedarf baut, sondern für zahlungskräftige Nachfrage. Theoretisch lässt sich das als Gegensatz von Gebrauchswert und Tauschwert erzählen: Die Wohnung existiert, aber nicht für die, die sie brauchen.",
+      "motiv": "wohnen",
+      "pitch": "„Die leere Wohnung als Ware“ – kurzer Essay mit dem Zürcher Fall als Aufhänger, gern mit Marx-Bezug zum Warenfetisch.",
+      "redaktion": "analyse & kritik: Theorie anhand eines konkreten Falls. Alternative: der Freitag als Gesellschaftsessay.",
+      "region": "Wohnen / Schweiz",
+      "sources": [
+       {
+        "lean": "Schweizer Boulevard",
+        "name": "Blick",
+        "url": "https://www.blick.ch/wirtschaft/luxuswohnungen-bleiben-leer-miete-sinkt-um-2000-franken/gy8rmgf"
+       }
+      ],
+      "summary": "In Zürich finden teure Neubauwohnungen trotz Wohnungsnot oft monatelang keine Mieter, berichtet Blick. Manche Objekte stehen bis zu einem halben Jahr leer. In Oerlikon hat die UBS als Eigentümerin die Miete einer Wohnung deshalb um 2.000 Franken gesenkt.",
+      "title": "Zürich: Luxuswohnungen stehen leer, während Wohnungsnot herrscht",
+      "typ": "Meldung"
+     }
+    ],
+    "lokal": []
+   },
+   {
+    "at": "2026-12-20T15:46:00Z",
+    "items": [
+     {
+      "einordnung": "In den schlechtesten Gebäuden wohnen häufig Menschen mit wenig Geld, die hohe Heizkosten am stärksten treffen. „Worst First“ könnte Klimaschutz und Sozialpolitik verbinden, sofern Sanierungskosten nicht über Modernisierungsumlagen auf die Mieter abgewälzt werden.",
+      "motiv": "energie",
+      "pitch": "„Wer zuerst friert, soll zuerst saniert werden“ – Text, der die DIW-Empfehlung mit der Frage nach Modernisierungsumlage und Mieterschutz verbindet.",
+      "redaktion": "Surplus: Energie und Verteilung mit Daten. Alternative: nd für die Mieterperspektive.",
+      "region": "Heizen / Gebäude",
+      "sources": [
+       {
+        "lean": "Wirtschaftsforschung",
+        "name": "DIW Berlin",
+        "url": "https://www.diw.de/de/diw_01.c.1027486.de/waermemonitor_2025__angesichts_weiterhin_hoher_heizkosten_mehr_energetische_gebaeudesanierung_noetig.html"
+       }
+      ],
+      "summary": "Laut Wärmemonitor 2025 des DIW auf Basis von ista-Daten heizten Haushalte 2025 wegen des kälteren Winters rund vier Prozent mehr als 2024. Temperaturbereinigt sank der Bedarf weiter, die Preise für Gas und Fernwärme blieben aber hoch. Das DIW empfiehlt eine „Worst First“-Strategie: Fördermittel sollten auf die energetisch ineffizientesten Gebäude konzentriert werden.",
+      "title": "DIW-Wärmemonitor: Heizkosten bleiben hoch, Förderung soll zuerst an die schlechtesten Gebäude",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Während diplomatisch über Kriegsende und Gebietsfragen verhandelt wird, verschwindet die Lage der Zivilbevölkerung aus dem Blick. Dazu kommt, dass Geflüchtete in Europa zunehmend unter Druck geraten, auch in Deutschland.",
+      "motiv": "frieden",
+      "pitch": "„Die Bilanz der Zivilisten“ – Analyse des Kriegsjahres aus Sicht der Bevölkerung, verbunden mit der Lage ukrainischer Geflüchteter in Deutschland.",
+      "redaktion": "Blätter: internationale Analyse zu Krieg und Frieden. Alternative: der Freitag.",
+      "region": "Ukraine / Krieg",
+      "sources": [
+       {
+        "lean": "humanitäres Monitoring",
+        "name": "PRISM Monitor",
+        "url": "https://www.prismonitor.eu/issues/reports/ukraine-2026/report.pdf"
+       }
+      ],
+      "summary": "Ein Jahresbericht des Monitoringprojekts PRISM zu Schutzrisiken in der Ukraine zeigt, dass Angriffe auf Städte, frontnahe Orte und das Energiesystem 2026 zu den höchsten monatlichen Zahlen ziviler Opfer führten, mit über 290 Getöteten jeweils im Mai und Juni. Der Bericht dokumentiert Inhaftierungen und Folter von Zivilisten in besetzten Gebieten und einen schlechteren humanitären Zugang. Zudem hätten politische Verschiebungen in Aufnahmeländern den Status ukrainischer Geflüchteter verschlechtert.",
+      "title": "Ukraine 2026: Höchste zivile Opferzahlen pro Monat seit Kriegsbeginn",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Der Fall zeigt, wie wenig Milliardeninvestitionen und Tarifverträge gegen Konzernentscheidungen sichern. Er lässt sich als Lehrstück über die Grenzen sozialpartnerschaftlicher Standortpolitik und über Alternativen wie Konversion oder öffentliche Beteiligung lesen.",
+      "motiv": "industrie",
+      "pitch": "„Was nach Ford kommt“ – Reportage aus Köln-Niehl mit der Frage, ob Belegschaft und Stadt Konversion oder Vergesellschaftung des Werks fordern könnten.",
+      "redaktion": "Jacobin: Industriepolitik und Klassenstrategie. Alternative: junge Welt für die Perspektive der Belegschaft.",
+      "region": "Autoindustrie / Arbeit",
+      "sources": [
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "tagesschau.de",
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "WDR",
+        "url": "https://www1.wdr.de/wirtschaft/unternehmen/koeln-ford-auto-produktion-schliessen-stellen-jobs-weg-100.html"
+       }
+      ],
+      "summary": "Ford stellt die Fahrzeugproduktion in Köln-Niehl Mitte 2028 ein, rund 2.300 Stellen fallen weg. Damit endet fast 100 Jahre Ford-Produktion in Deutschland. Das für über zwei Milliarden Dollar auf Elektroautos umgebaute Werk war 2026 laut GlobalData nur zu 22 Prozent ausgelastet. Ende der 2010er-Jahre hatte Ford in Köln noch rund 20.000 Beschäftigte.",
+      "title": "Ford beendet die Autoproduktion in Köln – Tage nach dem Tarifabschluss",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Die TDU-Geschichte zeigt, dass Basisdemokratie in Gewerkschaften ein langer Prozess ist, der Kampfkraft erst möglich macht. Für deutsche Debatten über Organizing und erneuerte Gewerkschaften ist das ein lehrreicher Vergleich.",
+      "motiv": "arbeit",
+      "pitch": "„Der Langstreckenläufer“ – Porträt der TDU als Modell für Gewerkschaftsdemokratie, mit Bezug zu Organizing-Ansätzen in Deutschland.",
+      "redaktion": "Jacobin: Bewegungs- und Gewerkschaftsstrategie. Alternative: analyse & kritik.",
+      "region": "Gewerkschaften / USA",
+      "sources": [
+       {
+        "lean": "gewerkschaftsnah",
+        "name": "Labor Notes",
+        "url": "https://www.labornotes.org/2026/12/ken-paff-1946-2026-long-distance-runner-teamsters-reform-movement"
+       }
+      ],
+      "summary": "Ken Paff, seit der Gründung vor 50 Jahren eine prägende Figur der Reformbewegung Teamsters for a Democratic Union, ist am 11. Dezember mit 80 Jahren gestorben, berichtet Labor Notes. Die TDU hat die Teamsters über Jahrzehnte von innen demokratisiert. Die Gewerkschaft spielt heute etwa im Kampf gegen Amazons Liefermodell in New York eine zentrale Rolle.",
+      "title": "50 Jahre Teamsters for a Democratic Union: Mitgründer Ken Paff gestorben",
+      "typ": "Thema"
      }
     ],
     "lokal": []
