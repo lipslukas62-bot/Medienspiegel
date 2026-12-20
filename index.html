@@ -191,6 +191,7 @@ body.reel #feed>.empty{color:#ccc;padding:calc(env(safe-area-inset-top,0px) + 10
 .bpill{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:11px;margin:0 0 8px;background:#1f7a3a;color:#fff}
 .bpill.teil{background:#b26a00}.bpill.alt{background:#555}.bpill.offen{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.5)}
 .ber{margin:0 0 12px}.ber p{margin:0 0 6px}.ber a{color:inherit;text-underline-offset:3px}
+.frisch{display:block;font-size:12px;opacity:.7;margin-top:4px}
 .ber .chk{display:inline-block;margin-top:4px;font-weight:700}
 .take .ber{background:transparent;padding:0}
 .rc .ber a{color:#fff}
@@ -217,7 +218,7 @@ button:active,.ib:active,a.sec2:active{transform:scale(.94)}
 @media(prefers-reduced-motion:reduce){.drawer nav,.drawer .shade,.sheet,.modal,.sheet>div,.modal>div,body.reel #ctrl{transition:none!important}.feedin,.rc .rail button.pop span.ic{animation:none}}
 </style>
 <script>
-(function(){var V='2026-12-20-3';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-20-4';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
@@ -263,7 +264,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?u:null;
 const $=id=>document.getElementById(id);
 const SEC={
- pitch:{name:'Pitches',desc:'Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.',foot:'Neue Themen kommen um 7, 12 und 17 Uhr. Mit „Aktualisieren“ holst du alle 30 Minuten das nächste Paket. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen. Themenfotos: Unsplash, sie zeigen nicht das konkrete Ereignis.',empty:'In dieser Ausgabe gibt es keine Pitch-Ideen.'},
+ pitch:{name:'Pitches',desc:'Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.',foot:'Neue Themen kommen um 7, 12 und 17 Uhr. Mit „Aktualisieren“ holst du alle 30 Minuten das nächste Paket. Bei jedem Pitch steht, ob und wo schon darüber berichtet wurde und ob sich ein eigener Text noch lohnt; unberichtete Themen stehen oben. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen. Themenfotos: Unsplash, sie zeigen nicht das konkrete Ereignis.',empty:'In dieser Ausgabe gibt es keine Pitch-Ideen.'},
  lokal:{name:'Lokal',desc:'Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn gerade bewegt, mit Ideen für lokale Geschichten.',foot:'Neue Themen kommen um 7, 12 und 17 Uhr. Mit „Aktualisieren“ holst du alle 30 Minuten das nächste Paket. Bei jedem Lokalthema steht, ob schon jemand darüber berichtet hat. Grundlage sind öffentlich zugängliche Quellen wie Stadtverwaltungen, Ratsinformationen, Lokalmedien und Bürgerportale. Vor dem Schreiben bitte selbst nachrecherchieren. Themenfotos: Unsplash.',empty:'Für diesen Tag gibt es noch keine lokalen Themen. Sie kommen mit der nächsten Runde um 7, 12 oder 17 Uhr.'},
  red:{name:'Redaktionen',desc:'Kurzprofile der Medien, an die du pitchen kannst, mit deiner Bilanz aus der Merkliste.',foot:'Kurzprofile als Orientierung. Aktuelle Ansprechpartner, Textlängen und Honorare bitte auf der Website der Redaktion (Kontakt oder Impressum) prüfen.',empty:''},
  merk:{name:'Merkliste',desc:'Deine gemerkten Ideen. Hier hältst du fest, wem du was gepitcht hast und wie es ausging.',foot:'',empty:'Noch nichts gemerkt. Tippe bei einer Idee auf „Merken“, dann landet sie hier und bleibt auch erhalten, wenn die Ausgabe älter wird.'}
@@ -277,6 +278,7 @@ const hay=it=>[it.title,it.summary,it.einordnung,it.pitch,it.dreh,it.warum,it.re
 const match=it=>(!q||hay(it).includes(q))&&(!red||redsOf(it).includes(red));
 const mail=it=>{const t=(String(it.pitch||it.dreh||'').match(/„([^“]+)“/)||[])[1]||it.title;return `Betreff: Angebot Gastbeitrag: ${t}\n\nHallo,\n\nich bin freier Journalist und möchte Ihnen einen Beitrag anbieten.\n\nArbeitstitel: ${t}\n\n${it.pitch||it.dreh||''}\n\nAnlass: ${it.summary||''}\n\nQuellen:\n${(it.sources||[]).map(s=>'- '+s.name+(s.url?': '+s.url:'')).join('\n')}\n\nUmfang und Abgabetermin richte ich gern nach Ihren Wünschen. Über eine kurze Rückmeldung freue ich mich.\n\nViele Grüße`};
 try{const s=localStorage.getItem('ms-sec');if(SEC[s])sec=s}catch(e){}
+const frisch=it=>it.datum?`<span class="frisch">Erschienen ${esc(fmt(it.datum))}</span>`:'';
 const fmt=d=>{const[y,m,t]=String(d).split('-').map(Number);return new Date(y,m-1,t).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'short'})};
 const hash=s=>{let h=5381;for(const c of s)h=(h*33+c.codePointAt(0))>>>0;return 'm'+h.toString(36)};
 const FOTOS={"protest": ["photo-1511898634545-c01af8a54dd5", "Alex Radelich", "Menschen mit Protestschildern"], "klima": ["photo-1523156894592-f27056adc806", "Danting Zhu", "Eisberg im Wasser"], "hitze": ["photo-1593349783603-654a7069d88d", "Mike Erskine", "Ausgetrockneter, rissiger Boden"], "energie": ["photo-1691927458684-8b30380b9412", "Billy Joachim", "Kühltürme eines Kraftwerks"], "wohnen": ["photo-1776702879021-7875264157bf", "Alpha Perspective", "Wohnhaus mit Balkonen"], "geld": ["photo-1773065763350-563c0125127a", "Alehandra", "Münzen"], "arbeit": ["photo-1598299803204-b73796f43289", "Sam Moghadam", "Arbeit an einer Industriemaschine"], "flucht": ["photo-1638562782015-b8e3fc517221", "Tom Jur", "Boot auf dem Meer unter Wolken"], "digital": ["photo-1662974770404-468fd9660389", "kuu akura", "Sprechblasen auf einem Bildschirm"], "frieden": ["photo-1768195355020-751b8f3e6799", "Ahmed Nishaath", "Weiße Taube am Himmel"], "rathaus": ["photo-1774112168630-f27f4ff650c8", "NIR HIMI", "Historischer Stadtplatz"], "park": ["photo-1699289301050-98bdb5da8baa", "Seval Torun", "Parkweg mit Bäumen"], "kultur": ["photo-1499892477393-f675706cbe6e", "Kelli Tungay", "Farben und Pinsel"], "wahl": ["photo-1782998307726-f93ec14eda24", "Jesse Paul", "Wahlkabinen"], "gesundheit": ["photo-1777269749032-d8d458ae594d", "Tasha Kostyuk", "Krankenhausflur"], "welt": ["photo-1524661135-423995f22d0b", "Andrew Stutesman", "Weltkarte"], "verkehr": ["photo-1779819710575-7fa934c34ca7", "Samuel Isaacs", "Auto mit Strafzetteln"], "industrie": ["photo-1662378505745-0f2acb226699", "Untitled Photo", "Industriestadt mit Rauch"]};
@@ -293,23 +295,24 @@ const paks=d=>d&&Array.isArray(d.pakete)?d.pakete.filter(p=>p&&(Array.isArray(p.
 const revOf=d=>{const p=paks(d);if(!p.length)return 0;if(!days[0]||d.date!==days[0].date)return p.length;return Math.min(p.length,Math.max(1,parseInt(lsGet('ms-rev-'+d.date,'1'),10)||1))};
 const BRANK={neu:0,teilweise:1,berichtet:2};
 const byBer=a=>a.map((it,k)=>[it,k]).sort((x,y)=>((BRANK[(x[0].berichtet||{}).status]??1)-(BRANK[(y[0].berichtet||{}).status]??1))||x[1]-y[1]).map(x=>x[0]);
-const listOf=(d,kind)=>{if(!d)return [];const key=kind==='lokal'?'lokal':'items';const base=Array.isArray(d[key])?d[key]:[];const p=paks(d);const out=[];for(let k=revOf(d)-1;k>=0;k--){const a=Array.isArray(p[k][key])?p[k][key]:[];(key==='lokal'?byBer(a):a).forEach(it=>out.push(it))}return out.concat(key==='lokal'?byBer(base):base)};
+const listOf=(d,kind)=>{if(!d)return [];const key=kind==='lokal'?'lokal':'items';const base=Array.isArray(d[key])?d[key]:[];const p=paks(d);const out=[];for(let k=revOf(d)-1;k>=0;k--){const a=Array.isArray(p[k][key])?p[k][key]:[];byBer(a).forEach(it=>out.push(it))}return out.concat(byBer(base))};
 const BER={neu:['neu','Noch nicht berichtet'],teilweise:['teil','Schon berichtet, neuer Dreh möglich'],berichtet:['alt','Schon berichtet']};
 const berOf=it=>{const b=it.berichtet||{};return BER[b.status]||['offen','Nicht geprüft']};
 const gnews=it=>'https://news.google.com/search?q='+encodeURIComponent(it.suche||[it.title,it.ort].filter(Boolean).join(' '))+'&hl=de&gl=DE&ceid=DE:de';
-const pill=it=>it.ort?`<span class="bpill ${berOf(it)[0]}">${esc(berOf(it)[1])}</span>`:'';
+const hasBer=it=>!!(it.ort||it.berichtet);
+const pill=it=>hasBer(it)?`<span class="bpill ${berOf(it)[0]}">${esc(berOf(it)[1])}</span>`:'';
 const berBody=it=>{const b=it.berichtet||{};const wo=Array.isArray(b.wo)?b.wo:[];const [c,l]=berOf(it);
   return `<div class="ber"><p>${pill(it)}</p>${wo.length?`<p>${wo.map(w=>{const u=safeUrl(w.url);const t=esc(w.name||'')+(w.datum?' ('+esc(fmt(w.datum))+')':'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t}).join(' · ')}</p>`:''}${b.hinweis?`<p>${esc(b.hinweis)}</p>`:''}<a class="chk" href="${esc(gnews(it))}" target="_blank" rel="noopener">Selbst prüfen bei Google News</a></div>`};
 function take(it,kind){
   if(kind==='lokal')return `<div class="take">${it.ort?`<h3>Schon berichtet?</h3>${berBody(it)}`:''}${it.warum?`<h3>Warum spannend</h3><p>${esc(it.warum)}</p>`:''}${it.warum?box('Story-Idee',it.dreh):(it.dreh?`<h3>Story-Idee</h3><p>${esc(it.dreh)}</p>`:'')}</div>`;
-  return `<div class="take"><h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${box(it.pitch?'Pitch-Idee':'Möglicher Dreh',it.pitch||it.dreh)}${box('Passt zu',it.redaktion)}${it.pitch?'<button class="copy" data-copy="1">Pitch-Mail kopieren</button>':''}</div>`;
+  return `<div class="take">${it.berichtet?`<h3>Schon berichtet? Lohnt es sich?</h3>${berBody(it)}`:''}<h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${box(it.pitch?'Pitch-Idee':'Möglicher Dreh',it.pitch||it.dreh)}${box('Passt zu',it.redaktion)}${it.pitch?'<button class="copy" data-copy="1">Pitch-Mail kopieren</button>':''}</div>`;
 }
 function card(it,i,date){
   const id=hash(date+'|'+sec+'|'+it.title);const on=merk.has(id);
   const tag=[it.typ,it.region||it.ort].filter(Boolean).join(' · ');
   return `<article>
     <div class="head">${foto(it)}<div>${tag?`<span class="tag">${esc(tag)}</span>`:''}
-    <h2>${esc(it.title)}</h2></div></div>
+    <h2>${esc(it.title)}</h2>${frisch(it)}</div></div>
     <p>${esc(it.summary)}</p>
     ${srcs(it)}
     ${take(it,sec)}
@@ -324,7 +327,7 @@ function reelCard(it,i,date,n){
   const L=sec==='lokal';
   const slides=[];
   slides.push(`<section class="sl"><div class="bg">${fotoBig(it)}</div><div class="shade2"></div>
-      <div class="txt">${tag?`<span class="tag">${esc(tag)}</span>`:''}${L?`<br>${pill(it)}`:''}<h2>${esc(it.title)}</h2><p class="sum">${esc(it.summary)}</p>
+      <div class="txt">${tag?`<span class="tag">${esc(tag)}</span>`:''}${hasBer(it)?`<br>${pill(it)}`:''}<h2>${esc(it.title)}</h2>${frisch(it)}<p class="sum">${esc(it.summary)}</p>
       <span class="swipe">Wischen für ${L?'Story-Idee':'Einordnung'} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></section>`);
   if(L){
     if(it.warum)slides.push(`<section class="sl tx"><h3>Warum spannend</h3><p class="big">${esc(it.warum)}</p></section>`);
@@ -333,7 +336,7 @@ function reelCard(it,i,date,n){
     if(it.einordnung)slides.push(`<section class="sl tx"><h3>Einordnung von links</h3><p class="big">${esc(it.einordnung)}</p></section>`);
     if(it.pitch||it.dreh)slides.push(`<section class="sl tx"><h3>${it.pitch?'Pitch-Idee':'Möglicher Dreh'}</h3><p class="big">${esc(it.pitch||it.dreh)}</p>${it.redaktion?`<h3>Passt zu</h3><p>${esc(it.redaktion)}</p>`:''}${it.pitch?`<button class="copy" data-ci="${i}">Pitch-Mail erstellen</button>`:''}</section>`);
   }
-  slides.push(`<section class="sl tx"><h3>Zusammenfassung</h3><p>${esc(it.summary)}</p><h3>Quellen</h3>${srcs(it)}${L&&it.ort?`<h3>Schon berichtet?</h3>${berBody(it)}`:''}</section>`);
+  slides.push(`<section class="sl tx"><h3>Zusammenfassung</h3><p>${esc(it.summary)}</p><h3>Quellen</h3>${srcs(it)}${hasBer(it)?`<h3>Schon berichtet?</h3>${berBody(it)}`:''}</section>`);
   return `<article class="rc">
     <div class="hs">${slides.join('')}</div>
     <div class="dots">${slides.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>
