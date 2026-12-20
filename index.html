@@ -218,7 +218,7 @@ button:active,.ib:active,a.sec2:active{transform:scale(.94)}
 @media(prefers-reduced-motion:reduce){.drawer nav,.drawer .shade,.sheet,.modal,.sheet>div,.modal>div,body.reel #ctrl{transition:none!important}.feedin,.rc .rail button.pop span.ic{animation:none}}
 </style>
 <script>
-(function(){var V='2026-12-20-5';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-20-6';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
@@ -320,7 +320,7 @@ function card(it,i,date){
     <div class="acts"><button class="star" data-share="${i}" aria-label="Teilen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button><button class="star" data-i="${i}" aria-pressed="${on}">${STAR.replace('FILL',on?'currentColor':'none')}${on?'Gemerkt':'Merken'}</button></div>
   </article>`;
 }
-const fotoBig=it=>{const f=FOTOS[motivOf(it)];return `<img src="https://images.unsplash.com/${f[0]}?w=900&h=1200&fit=crop&auto=format&q=70" alt="${esc(f[2])}" title="Foto: ${esc(f[1])} / Unsplash" loading="lazy" onerror="this.remove()">`};
+const fotoBig=it=>{const f=FOTOS[motivOf(it)];return `<img data-src="https://images.unsplash.com/${f[0]}?w=600&h=800&fit=crop&auto=format&q=60" alt="${esc(f[2])}" title="Foto: ${esc(f[1])} / Unsplash" loading="lazy" onerror="this.remove()">`};
 const IC={share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',more:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>'};
 function reelCard(it,i,date,n){
   const id=hash(date+'|'+sec+'|'+it.title);const on=merk.has(id);
@@ -414,7 +414,11 @@ function render(){const _st=$('feed').scrollTop;requestAnimationFrame(()=>{if(do
   const shown=cur.map((it,i)=>[it,i]).filter(([it])=>match(it));
   if(q||red)$('meta').textContent=`${shown.length} von ${cur.length} Einträgen`;
   $('feed').innerHTML=shown.map(([it,i],k)=>reelCard(it,i,day.date,shown.length)).join('')||`<p class="empty">${esc((q||red)?'Keine Treffer. Andere Suche oder Filter ausprobieren.':S.empty)}</p>`;
+  watchImgs();
 }
+let _io=null;
+function watchImgs(){const imgs=$('feed').querySelectorAll('img[data-src]');if(!('IntersectionObserver' in window)){imgs.forEach((im,k)=>{if(k<3)im.src=im.dataset.src});return}
+ if(_io)_io.disconnect();_io=new IntersectionObserver(es=>es.forEach(e=>{const im=e.target;if(e.isIntersecting){if(im.getAttribute('src')!==im.dataset.src)im.src=im.dataset.src}else if(im.hasAttribute('src'))im.removeAttribute('src')}),{root:null,rootMargin:'150% 0px 150% 0px'});imgs.forEach(im=>_io.observe(im))}
 $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.d;render();flashFeed();$('feed').scrollTop=0;window.scrollTo({top:0})});
 let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim().toLowerCase();const p=e.target.selectionStart;render();$('q').focus();try{$('q').setSelectionRange(p,p)}catch(x){}},200)});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;red=b.dataset.red;render()});
