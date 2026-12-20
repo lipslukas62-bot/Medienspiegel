@@ -140,7 +140,7 @@ body.reel #feed>.empty{color:#ccc;padding:calc(env(safe-area-inset-top,0px) + 10
 .rc .more{min-height:44px;padding:0 16px;border-radius:22px;border:0;background:#fff;color:#111;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
 .rc .rail{position:absolute;right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 30px);display:flex;flex-direction:column;gap:16px;align-items:center}
 .rc .rail button{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer;min-width:56px}
-.rc .rail button span.ic{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center}
+.rc .rail button span.ic{width:50px;height:50px;border-radius:50%;background:rgba(0,0,0,.38);display:flex;align-items:center;justify-content:center}
 .rc .rail button span.ic svg{width:24px;height:24px}
 .rc .rail button[aria-pressed=true] span.ic{background:#c8102e}
 .rc .count{position:absolute;right:16px;top:calc(env(safe-area-inset-top,0px) + 70px);font-size:13px;font-weight:700;background:rgba(0,0,0,.4);padding:3px 10px;border-radius:12px}
@@ -151,6 +151,7 @@ body.reel #feed>.empty{color:#ccc;padding:calc(env(safe-area-inset-top,0px) + 10
 .sheet .x{float:right;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
 @media(prefers-reduced-motion:reduce){body.reel #feed{scroll-behavior:auto}}
 
+.rc.far>*{display:none!important}
 .rc .hs{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .rc .hs::-webkit-scrollbar{display:none}
 .rc .sl{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;min-width:0}
@@ -218,7 +219,7 @@ button:active,.ib:active,a.sec2:active{transform:scale(.94)}
 @media(prefers-reduced-motion:reduce){.drawer nav,.drawer .shade,.sheet,.modal,.sheet>div,.modal>div,body.reel #ctrl{transition:none!important}.feedin,.rc .rail button.pop span.ic{animation:none}}
 </style>
 <script>
-(function(){var V='2026-12-20-6';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-20-7';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
@@ -338,7 +339,7 @@ function reelCard(it,i,date,n){
     if(it.pitch||it.dreh)slides.push(`<section class="sl tx"><h3>${it.pitch?'Pitch-Idee':'Möglicher Dreh'}</h3><p class="big">${esc(it.pitch||it.dreh)}</p>${it.redaktion?`<h3>Passt zu</h3><p>${esc(it.redaktion)}</p>`:''}${it.pitch?`<button class="copy" data-ci="${i}">Pitch-Mail erstellen</button>`:''}</section>`);
   }
   slides.push(`<section class="sl tx"><h3>Zusammenfassung</h3><p>${esc(it.summary)}</p><h3>Quellen</h3>${srcs(it)}${hasBer(it)?`<h3>Schon berichtet?</h3>${berBody(it)}`:''}</section>`);
-  return `<article class="rc">
+  return `<article class="rc far">
     <div class="hs">${slides.join('')}</div>
     <div class="dots">${slides.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>
     <div class="count">${i+1} / ${n}</div>
@@ -414,8 +415,11 @@ function render(){const _st=$('feed').scrollTop;requestAnimationFrame(()=>{if(do
   const shown=cur.map((it,i)=>[it,i]).filter(([it])=>match(it));
   if(q||red)$('meta').textContent=`${shown.length} von ${cur.length} Einträgen`;
   $('feed').innerHTML=shown.map(([it,i],k)=>reelCard(it,i,day.date,shown.length)).join('')||`<p class="empty">${esc((q||red)?'Keine Treffer. Andere Suche oder Filter ausprobieren.':S.empty)}</p>`;
-  watchImgs();
+  watchCards();watchImgs();
 }
+let _cio=null;
+function watchCards(){const cs=$('feed').querySelectorAll('.rc');if(!('IntersectionObserver' in window)){cs.forEach(c=>c.classList.remove('far'));return}
+ if(_cio)_cio.disconnect();_cio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('far',!e.isIntersecting)),{root:$('feed'),rootMargin:'150% 0px 150% 0px'});cs.forEach(c=>_cio.observe(c))}
 let _io=null;
 function watchImgs(){const imgs=$('feed').querySelectorAll('img[data-src]');if(!('IntersectionObserver' in window)){imgs.forEach((im,k)=>{if(k<3)im.src=im.dataset.src});return}
  if(_io)_io.disconnect();_io=new IntersectionObserver(es=>es.forEach(e=>{const im=e.target;if(e.isIntersecting){if(im.getAttribute('src')!==im.dataset.src)im.src=im.dataset.src}else if(im.hasAttribute('src'))im.removeAttribute('src')}),{root:null,rootMargin:'150% 0px 150% 0px'});imgs.forEach(im=>_io.observe(im))}
