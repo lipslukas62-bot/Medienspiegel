@@ -183,9 +183,20 @@ body.reel #feed>.empty{color:#ccc;padding:calc(env(safe-area-inset-top,0px) + 10
 @keyframes spIn{from{transform:scale(.4) rotate(-8deg);opacity:0}to{transform:none;opacity:1}}
 @keyframes spTx{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){#splash,#splash svg,#splash b{animation:none;transition:opacity .3s}#splash.out{transform:none;opacity:0}}
+
+.ib.lock{opacity:.8;font-variant-numeric:tabular-nums}
+.ib.lock svg{opacity:.55}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#141414;color:#fff;padding:12px 18px;border-radius:22px;font-size:15px;font-weight:600;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:calc(100% - 40px);text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.bpill{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:11px;margin:0 0 8px;background:#1f7a3a;color:#fff}
+.bpill.teil{background:#b26a00}.bpill.alt{background:#555}.bpill.offen{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.5)}
+.ber{margin:0 0 12px}.ber p{margin:0 0 6px}.ber a{color:inherit;text-underline-offset:3px}
+.ber .chk{display:inline-block;margin-top:4px;font-weight:700}
+.take .ber{background:transparent;padding:0}
+.rc .ber a{color:#fff}
 </style>
 <script>
-(function(){var V='2026-12-20-1';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-20-2';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
@@ -231,8 +242,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?u:null;
 const $=id=>document.getElementById(id);
 const SEC={
- pitch:{name:'Pitches',desc:'Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.',foot:'Neue Ausgabe jeden Tag gegen 12 Uhr. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen. Themenfotos: Unsplash, sie zeigen nicht das konkrete Ereignis.',empty:'In dieser Ausgabe gibt es keine Pitch-Ideen.'},
- lokal:{name:'Lokal',desc:'Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn gerade bewegt, mit Ideen für lokale Geschichten.',foot:'Neue Ausgabe jeden Tag gegen 12 Uhr. Grundlage sind öffentlich zugängliche Quellen wie Stadtverwaltungen, Ratsinformationen, Lokalmedien und Bürgerportale. Vor dem Schreiben bitte selbst nachrecherchieren. Themenfotos: Unsplash.',empty:'Für diesen Tag gibt es noch keine lokalen Themen. Sie kommen ab der nächsten Ausgabe um 12 Uhr.'},
+ pitch:{name:'Pitches',desc:'Themen, Studien und Meldungen des Tages, mit Pitch-Ideen für Gastbeiträge in linken Medien.',foot:'Neue Themen kommen um 7, 12 und 17 Uhr. Mit „Aktualisieren“ holst du alle 30 Minuten das nächste Paket. Einordnungen und Pitch-Ideen sind Vorschläge, keine Tatsachenbehauptungen. Redaktionsprofile können sich ändern: vor dem Pitchen die aktuellen Hinweise der Redaktion prüfen, ebenso die verlinkten Quellen. Themenfotos: Unsplash, sie zeigen nicht das konkrete Ereignis.',empty:'In dieser Ausgabe gibt es keine Pitch-Ideen.'},
+ lokal:{name:'Lokal',desc:'Was Menschen in Duisburg, Moers, Kamp-Lintfort und Neukirchen-Vluyn gerade bewegt, mit Ideen für lokale Geschichten.',foot:'Neue Themen kommen um 7, 12 und 17 Uhr. Mit „Aktualisieren“ holst du alle 30 Minuten das nächste Paket. Bei jedem Lokalthema steht, ob schon jemand darüber berichtet hat. Grundlage sind öffentlich zugängliche Quellen wie Stadtverwaltungen, Ratsinformationen, Lokalmedien und Bürgerportale. Vor dem Schreiben bitte selbst nachrecherchieren. Themenfotos: Unsplash.',empty:'Für diesen Tag gibt es noch keine lokalen Themen. Sie kommen mit der nächsten Runde um 7, 12 oder 17 Uhr.'},
  red:{name:'Redaktionen',desc:'Kurzprofile der Medien, an die du pitchen kannst, mit deiner Bilanz aus der Merkliste.',foot:'Kurzprofile als Orientierung. Aktuelle Ansprechpartner, Textlängen und Honorare bitte auf der Website der Redaktion (Kontakt oder Impressum) prüfen.',empty:''},
  merk:{name:'Merkliste',desc:'Deine gemerkten Ideen. Hier hältst du fest, wem du was gepitcht hast und wie es ausging.',foot:'',empty:'Noch nichts gemerkt. Tippe bei einer Idee auf „Merken“, dann landet sie hier und bleibt auch erhalten, wenn die Ausgabe älter wird.'}
 };
@@ -254,8 +265,22 @@ const foto=it=>{const f=FOTOS[motivOf(it)];return `<img class="thumb" src="https
 const box=(h,t)=>t?`<div class="dreh"><h3>${h}</h3><p>${esc(t)}</p></div>`:'';
 const STAR='<svg viewBox="0 0 24 24" fill="FILL" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>';
 const srcs=it=>`<div class="src">${(it.sources||[]).map(s=>{const u=safeUrl(s.url);const n=esc(s.name)+(s.lean?` <span>(${esc(s.lean)})</span>`:'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`:`<b>${n}</b>`}).join('')}</div>`;
+const COOL=30*60*1000;
+const lsGet=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,String(v))}catch(e){}};
+const paks=d=>d&&Array.isArray(d.pakete)?d.pakete.filter(p=>p&&(Array.isArray(p.items)||Array.isArray(p.lokal))):[];
+const revOf=d=>{const p=paks(d);if(!p.length)return 0;if(!days[0]||d.date!==days[0].date)return p.length;return Math.min(p.length,Math.max(1,parseInt(lsGet('ms-rev-'+d.date,'1'),10)||1))};
+const BRANK={neu:0,teilweise:1,berichtet:2};
+const byBer=a=>a.map((it,k)=>[it,k]).sort((x,y)=>((BRANK[(x[0].berichtet||{}).status]??1)-(BRANK[(y[0].berichtet||{}).status]??1))||x[1]-y[1]).map(x=>x[0]);
+const listOf=(d,kind)=>{if(!d)return [];const key=kind==='lokal'?'lokal':'items';const base=Array.isArray(d[key])?d[key]:[];const p=paks(d);const out=[];for(let k=revOf(d)-1;k>=0;k--){const a=Array.isArray(p[k][key])?p[k][key]:[];(key==='lokal'?byBer(a):a).forEach(it=>out.push(it))}return out.concat(key==='lokal'?byBer(base):base)};
+const BER={neu:['neu','Noch nicht berichtet'],teilweise:['teil','Schon berichtet, neuer Dreh möglich'],berichtet:['alt','Schon berichtet']};
+const berOf=it=>{const b=it.berichtet||{};return BER[b.status]||['offen','Nicht geprüft']};
+const gnews=it=>'https://news.google.com/search?q='+encodeURIComponent(it.suche||[it.title,it.ort].filter(Boolean).join(' '))+'&hl=de&gl=DE&ceid=DE:de';
+const pill=it=>it.ort?`<span class="bpill ${berOf(it)[0]}">${esc(berOf(it)[1])}</span>`:'';
+const berBody=it=>{const b=it.berichtet||{};const wo=Array.isArray(b.wo)?b.wo:[];const [c,l]=berOf(it);
+  return `<div class="ber"><p>${pill(it)}</p>${wo.length?`<p>${wo.map(w=>{const u=safeUrl(w.url);const t=esc(w.name||'')+(w.datum?' ('+esc(fmt(w.datum))+')':'');return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t}).join(' · ')}</p>`:''}${b.hinweis?`<p>${esc(b.hinweis)}</p>`:''}<a class="chk" href="${esc(gnews(it))}" target="_blank" rel="noopener">Selbst prüfen bei Google News</a></div>`};
 function take(it,kind){
-  if(kind==='lokal')return `<div class="take">${it.warum?`<h3>Warum spannend</h3><p>${esc(it.warum)}</p>`:''}${it.warum?box('Story-Idee',it.dreh):(it.dreh?`<h3>Story-Idee</h3><p>${esc(it.dreh)}</p>`:'')}</div>`;
+  if(kind==='lokal')return `<div class="take">${it.ort?`<h3>Schon berichtet?</h3>${berBody(it)}`:''}${it.warum?`<h3>Warum spannend</h3><p>${esc(it.warum)}</p>`:''}${it.warum?box('Story-Idee',it.dreh):(it.dreh?`<h3>Story-Idee</h3><p>${esc(it.dreh)}</p>`:'')}</div>`;
   return `<div class="take"><h3>Einordnung von links</h3><p>${esc(it.einordnung)}</p>${box(it.pitch?'Pitch-Idee':'Möglicher Dreh',it.pitch||it.dreh)}${box('Passt zu',it.redaktion)}${it.pitch?'<button class="copy" data-copy="1">Pitch-Mail kopieren</button>':''}</div>`;
 }
 function card(it,i,date){
@@ -278,7 +303,7 @@ function reelCard(it,i,date,n){
   const L=sec==='lokal';
   const slides=[];
   slides.push(`<section class="sl"><div class="bg">${fotoBig(it)}</div><div class="shade2"></div>
-      <div class="txt">${tag?`<span class="tag">${esc(tag)}</span>`:''}<h2>${esc(it.title)}</h2><p class="sum">${esc(it.summary)}</p>
+      <div class="txt">${tag?`<span class="tag">${esc(tag)}</span>`:''}${L?`<br>${pill(it)}`:''}<h2>${esc(it.title)}</h2><p class="sum">${esc(it.summary)}</p>
       <span class="swipe">Wischen für ${L?'Story-Idee':'Einordnung'} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></section>`);
   if(L){
     if(it.warum)slides.push(`<section class="sl tx"><h3>Warum spannend</h3><p class="big">${esc(it.warum)}</p></section>`);
@@ -287,7 +312,7 @@ function reelCard(it,i,date,n){
     if(it.einordnung)slides.push(`<section class="sl tx"><h3>Einordnung von links</h3><p class="big">${esc(it.einordnung)}</p></section>`);
     if(it.pitch||it.dreh)slides.push(`<section class="sl tx"><h3>${it.pitch?'Pitch-Idee':'Möglicher Dreh'}</h3><p class="big">${esc(it.pitch||it.dreh)}</p>${it.redaktion?`<h3>Passt zu</h3><p>${esc(it.redaktion)}</p>`:''}${it.pitch?`<button class="copy" data-ci="${i}">Pitch-Mail erstellen</button>`:''}</section>`);
   }
-  slides.push(`<section class="sl tx"><h3>Zusammenfassung</h3><p>${esc(it.summary)}</p><h3>Quellen</h3>${srcs(it)}</section>`);
+  slides.push(`<section class="sl tx"><h3>Zusammenfassung</h3><p>${esc(it.summary)}</p><h3>Quellen</h3>${srcs(it)}${L&&it.ort?`<h3>Schon berichtet?</h3>${berBody(it)}`:''}</section>`);
   return `<article class="rc">
     <div class="hs">${slides.join('')}</div>
     <div class="dots">${slides.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>
@@ -331,7 +356,7 @@ function renderRed(){
   const st={};[...merk.values()].forEach(e=>{if(!e.an)return;const r=REDAK.find(x=>String(e.an).toLowerCase().includes(x[0].toLowerCase()));if(!r)return;const k=r[0];st[k]=st[k]||{p:0,y:0};if(e.status&&e.status!=='idee')st[k].p++;if(['zusage','veroeffentlicht'].includes(e.status))st[k].y++});
   const open=days.reduce((n,d)=>n,0);
   $('meta').textContent='';
-  $('feed').innerHTML=REDAK.map(([n,u,p,t])=>{const c=days[0]?(days[0].items||[]).filter(it=>redsOf(it).includes(n)).length:0;const b=st[n];return `<article class="red"><span class="tag">Redaktion</span><h2>${esc(n)}</h2><div class="take"><h3>Profil</h3><p>${esc(p)}</p><div class="dreh"><h3>Passende Themen</h3><p>${esc(t)}</p></div><div class="dreh"><h3>Deine Bilanz</h3><p>${b?`${b.p} gepitcht, ${b.y} Zusage${b.y===1?'':'n'}`:'Noch nichts gepitcht.'}${c?` · ${c} passende Idee${c===1?'':'n'} in der neuesten Ausgabe`:''}</p></div></div><div class="src"><a href="${esc(u)}" target="_blank" rel="noopener">Website von ${esc(n)}</a></div></article>`}).join('');
+  $('feed').innerHTML=REDAK.map(([n,u,p,t])=>{const c=days[0]?listOf(days[0],'pitch').filter(it=>redsOf(it).includes(n)).length:0;const b=st[n];return `<article class="red"><span class="tag">Redaktion</span><h2>${esc(n)}</h2><div class="take"><h3>Profil</h3><p>${esc(p)}</p><div class="dreh"><h3>Passende Themen</h3><p>${esc(t)}</p></div><div class="dreh"><h3>Deine Bilanz</h3><p>${b?`${b.p} gepitcht, ${b.y} Zusage${b.y===1?'':'n'}`:'Noch nichts gepitcht.'}${c?` · ${c} passende Idee${c===1?'':'n'} in der neuesten Ausgabe`:''}</p></div></div><div class="src"><a href="${esc(u)}" target="_blank" rel="noopener">Website von ${esc(n)}</a></div></article>`}).join('');
 }
 function renderMerk(){
   const all=[...merk.values()].sort((a,b)=>String(b.saved).localeCompare(String(a.saved)));const list=all.filter(e=>!q||hay(e.item||{}).includes(q)||String(e.an||'').toLowerCase().includes(q)||String(e.notiz||'').toLowerCase().includes(q));
@@ -346,20 +371,20 @@ function render(){const _st=$('feed').scrollTop;requestAnimationFrame(()=>{if(do
   const S=SEC[sec];$('secName').textContent=S.name;$('secDesc').textContent=S.desc;$('foot').textContent=S.foot;
   document.querySelectorAll('.drawer .opt').forEach(b=>b.setAttribute('aria-current',String(b.dataset.sec===sec)));
   $('q').value=q;
-  const rs=sec==='pitch'?REDS.filter(r=>days.some(d=>(d.items||[]).some(it=>redsOf(it).includes(r)))):[];
+  const rs=sec==='pitch'?REDS.filter(r=>days.some(d=>listOf(d,'pitch').some(it=>redsOf(it).includes(r)))):[];
   if(!rs.includes(red))red='';
   $('chips').hidden=!rs.length;$('chips').innerHTML=rs.length?['',...rs].map(r=>`<button data-red="${esc(r)}" aria-pressed="${r===red}">${r?esc(r):'Alle Redaktionen'}</button>`).join(''):'';
   const reel=sec==='pitch'||sec==='lokal';document.body.classList.toggle('reel',reel);if(!reel)document.body.classList.remove('showctrl');
   $('tools').hidden=sec==='red';
   if(sec==='red'){$('days').hidden=true;renderRed();return}
   if(sec==='merk'){$('days').hidden=true;renderMerk();return}
-  if(!days.length){$('days').innerHTML='';$('days').hidden=true;$('meta').textContent='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Die nächste kommt gegen 12 Uhr.</p>';return}
+  if(!days.length){$('days').innerHTML='';$('days').hidden=true;$('meta').textContent='';$('feed').innerHTML='<p class="empty">Noch keine Ausgabe da. Neue Themen kommen um 7, 12 und 17 Uhr.</p>';return}
   if(!days.some(d=>d.date===sel))sel=days[0].date;
   $('days').hidden=days.length<2;
   $('days').innerHTML=days.map(d=>`<button data-d="${esc(d.date)}" aria-pressed="${d.date===sel}">${esc(fmt(d.date))}</button>`).join('');
   const day=days.find(d=>d.date===sel);
-  cur=sec==='lokal'?(Array.isArray(day.lokal)?day.lokal:[]):(Array.isArray(day.items)?day.items:[]);
-  $('meta').textContent=(sec==='pitch'&&day.note?day.note+' · ':'')+`${cur.length} Einträge`+(day.generatedAt?` · erstellt ${new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})} Uhr`:'');
+  cur=listOf(day,sec);const _pk=paks(day);
+  $('meta').textContent=(sec==='pitch'&&day.note?day.note+' · ':'')+`${cur.length} Einträge`+(_pk.length&&day===days[0]?` · Paket ${revOf(day)} von ${_pk.length}`:'')+(day.generatedAt?` · erstellt ${new Date(day.generatedAt).toLocaleString('de-DE',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})} Uhr`:'');
   const shown=cur.map((it,i)=>[it,i]).filter(([it])=>match(it));
   if(q||red)$('meta').textContent=`${shown.length} von ${cur.length} Einträgen`;
   $('feed').innerHTML=shown.map(([it,i],k)=>reelCard(it,i,day.date,shown.length)).join('')||`<p class="empty">${esc((q||red)?'Keine Treffer. Andere Suche oder Filter ausprobieren.':S.empty)}</p>`;
@@ -406,9 +431,23 @@ $('mClose').addEventListener('click',()=>{$('modal').hidden=true});
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('modal').hidden=true});
 
 {const sp=document.getElementById('splash');if(sp){const go=()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),700)};setTimeout(go,1300);sp.addEventListener('click',go)}}
-const stamp=()=>{const t=new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});$('refreshTxt').textContent='Stand '+t};
-let busy=false;
-$('refreshBtn').addEventListener('click',()=>{if(busy)return;busy=true;$('refreshBtn').classList.add('spin');$('refreshTxt').textContent='Lädt …';Promise.resolve(reload()).finally(()=>{busy=false;$('refreshBtn').classList.remove('spin');stamp()})});
+const toast=t=>{let el=$('toast');if(!el){el=document.createElement('div');el.id='toast';el.setAttribute('role','status');el.setAttribute('aria-live','polite');document.body.appendChild(el)}el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),3500)};
+const nextAt=()=>parseInt(lsGet('ms-next','0'),10)||0;
+const nextRun=()=>{const h=new Date().getHours();const r=[7,12,17].find(x=>x>h);return r?`gegen ${r} Uhr`:'morgen gegen 7 Uhr'};
+let tick=null,busy=false;
+const stamp=()=>{if(busy)return;const left=nextAt()-Date.now();const b=$('refreshBtn');
+  if(left>0){const m=Math.floor(left/60000),s=Math.floor(left%60000/1000);$('refreshTxt').textContent=`${m}:${String(s).padStart(2,'0')}`;b.classList.add('lock');b.setAttribute('aria-label',`Neue Themen in ${m+1} Minuten`);if(!tick)tick=setInterval(stamp,1000)}
+  else{if(tick){clearInterval(tick);tick=null}b.classList.remove('lock');b.setAttribute('aria-label','Neue Themen holen');const d=days[0];const p=paks(d);$('refreshTxt').textContent=d&&p.length&&revOf(d)<p.length?'Neue Themen':'Aktualisieren'}};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')stamp()});
+$('refreshBtn').addEventListener('click',()=>{if(busy)return;const left=nextAt()-Date.now();
+  if(left>0){toast(`Neue Themen gibt es in ${Math.ceil(left/60000)} Min.`);return}
+  busy=true;$('refreshBtn').classList.add('spin');$('refreshTxt').textContent='Lädt …';
+  Promise.resolve(reload()).finally(()=>{busy=false;$('refreshBtn').classList.remove('spin');
+    const d=days[0];const p=paks(d);
+    if(d&&p.length&&revOf(d)<p.length){const r=revOf(d)+1;lsSet('ms-rev-'+d.date,r);lsSet('ms-next',Date.now()+COOL);sel=d.date;render();$('feed').scrollTop=0;window.scrollTo({top:0});
+      const pk=p[r-1];toast(`Neu: ${(pk.items||[]).length} Pitches, ${(pk.lokal||[]).length} Lokalthemen`)}
+    else toast(`Gerade keine neuen Themen. Nachschub kommt ${nextRun()}.`);
+    stamp()})});
 
 const LS='ms-merkliste';
 const persist=()=>{try{localStorage.setItem(LS,JSON.stringify([...merk.values()]))}catch(e){}};
