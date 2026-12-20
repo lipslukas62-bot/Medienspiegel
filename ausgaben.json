@@ -1,5 +1,971 @@
 [
  {
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:49:00Z",
+  "items": [],
+  "lokal": [],
+  "pakete": [
+   {
+    "at": "2026-12-20T05:47:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Der Versuch, ein bundesweites Vorbild für Personalbemessung per Kündigung und Einzelverträgen auszuhebeln, ist an der Organisierung der Belegschaft gescheitert. Der Konflikt zeigt, wie Spardruck im Gesundheitswesen direkt auf Arbeitsbedingungen durchschlägt und dass Entlastung nur durch Streikfähigkeit gesichert wird.",
+      "motiv": "arbeit",
+      "pitch": "„Einzelverträge gegen Kollektivmacht – und verloren“: Analyse des Charité-Konflikts als Lehrstück, wie Beschäftigte einen gekündigten Tarifvertrag verteidigen; mit Blick darauf, was das für Kliniken bundesweit bedeutet.",
+      "redaktion": "Jacobin: Klassenpolitik und Organizing-Strategie im Krankenhaus; Alternative junge Welt (Arbeitskampf-Bilanz).",
+      "region": "Arbeit / Gesundheit",
+      "sources": [
+       {
+        "lean": "neutral",
+        "name": "Volksstimme / dpa",
+        "url": "https://www.volksstimme.de/panorama/tarifeinigung-fur-charite-mitarbeiter-4376917"
+       },
+       {
+        "lean": "neutral",
+        "name": "ms-aktuell",
+        "url": "https://ms-aktuell.de/welt/charite-tarifeinigung-verdi-19-12-2026/"
+       },
+       {
+        "lean": "gewerkschaftlich",
+        "name": "DGB Tarifmeldung",
+        "url": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/charite-vorstand-blockiert-verhandlungen-verdi-setzt-den-streik-fort/"
+       }
+      ],
+      "summary": "Nach monatelangen Streiks und einem zwischenzeitlichen Abbruch der Gespräche haben Charité und Verdi am 19. Dezember eine vorläufige Einigung auf einen neuen Tarifvertrag Entlastung erzielt. Betroffen sind rund 6.000 Beschäftigte; im Kern geht es um Mindestbesetzungen und Regeln, die Belastung messen und Personalmangel teurer machen. Die Neufassung soll am 1. Januar 2027 in Kraft treten, die Gremien müssen noch zustimmen. Die Charité hatte den alten Vertrag mit Verweis auf veränderte Finanzierung durch die Gesundheitsreform gekündigt und zwischenzeitlich Einzelverträge angeboten.",
+      "title": "Charité: Pflegekräfte erkämpfen neuen Entlastungstarifvertrag",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Dass die EU den Menschen als letzte Entscheidungsinstanz festschreiben muss, zeigt, wie weit digitale Kontrolle über Arbeit schon reicht. Die Regel schützt vor der Maschine, aber nicht vor dem Management dahinter – die Machtfrage im Betrieb bleibt offen.",
+      "motiv": "digital",
+      "pitch": "„Der Chef bleibt ein Mensch – reicht das?“: Essay über algorithmisches Management als neue Form betrieblicher Herrschaft und die Grenzen eines rein prozeduralen Schutzes; mit Beispielen aus Logistik und Plattformarbeit.",
+      "redaktion": "der Freitag: Digitales und Arbeitswelt als Debattenstück; Alternative analyse & kritik (Theorie digitaler Kontrolle).",
+      "region": "Technik / Arbeit",
+      "sources": [
+       {
+        "lean": "offiziell",
+        "name": "EU-Kommission",
+        "url": "https://commission.europa.eu/news-and-media/news/job-improving-peoples-working-conditions-2026-12-15_en"
+       },
+       {
+        "lean": "liberal",
+        "name": "EUobserver",
+        "url": "https://euobserver.com/259717/eu-commission-unveils-new-rules-to-improve-work-conditions-but-meps-and-unions-say-they-fall-short-on-ambition/"
+       },
+       {
+        "lean": "neutral",
+        "name": "Eunews",
+        "url": "https://www.eunews.it/en/2026/12/15/algorithm-management-climate-change-and-subcontracting-the-eu-reforms-the-labour-market-with-the-quality-jobs-act/"
+       }
+      ],
+      "summary": "Die EU-Kommission hat am 15. Dezember den Entwurf eines Quality Jobs Act vorgelegt. Danach dürfen Kündigungen und schwere Disziplinarmaßnahmen nicht von algorithmischen Managementsystemen getroffen werden, sondern nur von Menschen; Beschäftigte sollen Erklärungen und menschliche Überprüfung verlangen können, die Auswertung von Hirndaten wird untersagt. Nach Kommissionsangaben arbeiten rund 48 Millionen Menschen in der EU unter intensivem algorithmischem Management. Der Europäische Gewerkschaftsbund nannte den Entwurf eine Enttäuschung, Arbeitgeberverbände warnen vor Bürokratie.",
+      "title": "EU-Kommission will Kündigungen durch Algorithmen verbieten",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die Studie widerlegt das Versprechen, KI ersetze nur Routinearbeit – es trifft gerade die akademische Mittelschicht. Wer die Produktivitätsgewinne bekommt und wer das Risiko trägt, ist eine Verteilungsfrage, die politisch gestellt werden muss, etwa über Arbeitszeitverkürzung.",
+      "motiv": "digital",
+      "pitch": "„Die Proletarisierung der Wissensarbeit“: Datengestützter Essay, warum KI zuerst Hochqualifizierte unter Druck setzt und was das für Klassenbewusstsein und Gewerkschaften im Büro bedeutet.",
+      "redaktion": "Surplus: datengetriebene linke Ökonomie; Alternative der Freitag (Gesellschaftsessay).",
+      "region": "Technik / Arbeit",
+      "sources": [
+       {
+        "lean": "Fachmedium",
+        "name": "Netzwoche",
+        "url": "https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "SRF",
+        "url": "https://srf.ch/news/wirtschaft/studie-der-kof-ki-verursacht-zusaetzlich-20-000-arbeitslose-in-der-schweiz"
+       },
+       {
+        "lean": "wirtschaftsliberal",
+        "name": "cash.ch",
+        "url": "https://www.cash.ch/news/studie-ki-treibt-arbeitslosigkeit-in-der-schweiz-hoch-992962"
+       }
+      ],
+      "summary": "Laut einer Studie der ETH-Konjunkturforschungsstelle KOF und der Universität Zürich ist generative KI für 54 Prozent des Anstiegs der Arbeitslosigkeit seit Herbst 2022 in den untersuchten Branchen der Privatwirtschaft verantwortlich, rund 0,8 Prozentpunkte. In stark KI-exponierten Berufen stieg die Zahl der Arbeitslosen um 72 Prozent, in wenig betroffenen um 18 Prozent; bei Hochschulabsolventen hat sie sich mehr als verdoppelt. Grundlage sind Registerdaten der Arbeitslosenversicherung bis Oktober 2026.",
+      "title": "KOF-Studie: Generative KI erklärt gut die Hälfte des Anstiegs der Arbeitslosigkeit in der Schweiz",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Wenn Bahnhöfe für Geduldete zu Angsträumen werden, verschiebt sich Migrationspolitik von der Verwaltung zur Polizei. Die Zahlen zeigen, dass die neue Befugnis vor allem Haft produziert, kaum Rückführungen – die Wirkung ist Abschreckung im Alltag.",
+      "motiv": "flucht",
+      "pitch": "„Angstraum Bahnhof“: Reportage-Essay über die neue Rolle der Bundespolizei, mit den Regierungszahlen, Stimmen aus Beratungsstellen und dem Vergleich zu US-amerikanischer Abschiebepraxis.",
+      "redaktion": "nd: Soziales, Flucht und Bewegungen; Alternative junge Welt (Repression, Innenpolitik).",
+      "region": "Flucht / Migration",
+      "sources": [
+       {
+        "lean": "links-liberal",
+        "name": "taz",
+        "url": "https://taz.de/Reform-des-Polizeigesetzes/!6239663/"
+       },
+       {
+        "lean": "Fachdienst",
+        "name": "Mediendienst Integration",
+        "url": "https://mediendienst-integration.de/news/jahresrueckblick-2026"
+       }
+      ],
+      "summary": "Seit Ende Oktober darf die Bundespolizei Menschen mit bestimmten Duldungen festnehmen, Abschiebehaft beantragen und Heimreisedokumente beschaffen; Kontrollen an Bahnhöfen und in Zügen wurden erleichtert. Laut Antwort der Bundesregierung auf eine Kleine Anfrage der Linken gab es vom 28. Oktober bis 2. Dezember 277 Fälle, 74 Haftanträge und 57 Haftbeschlüsse. Pro Asyl und Flüchtlingsräte sprechen von einer faktischen Abschaffung des Asylrechts und raten Betroffenen, Bahnhöfe zu meiden.",
+      "title": "Bundespolizei schiebt jetzt selbst ab: 277 Fälle in fünf Wochen",
+      "typ": "Thema"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "In NRZ, RP und Radio K.W. keine Berichte zur Gebührensatzung oder zu „Fehlbelegern“ in den letzten vier Wochen gefunden.",
+       "status": "neu",
+       "wo": []
+      },
+      "dreh": "Nachfrage bei Stadt und Flüchtlingshilfe: Wie viele „Fehlbeleger“ gibt es, wie lange warten sie, was kostet das Jobcenter? Dazu ein Besuch am Drehmannshof und Gespräche mit Bewohnern (anonymisiert).",
+      "motiv": "flucht",
+      "ort": "Kamp-Lintfort",
+      "sources": [
+       {
+        "lean": "Primärquelle",
+        "name": "Stadt Kamp-Lintfort, Ratsvorlage 250-XVII",
+        "url": "https://ris.kamp-lintfort.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZesnpuR2R570cdlVkjOM-Z1pevkeElWPpxZBXe2koExC/Verwaltungsvorlage_250-XVII.pdf"
+       }
+      ],
+      "suche": "Kamp-Lintfort Unterkunft Drehmannshof Gebühren",
+      "summary": "Laut Ratsvorlage 250-XVII (Rat am 8. Dezember) müssen Geflüchtete, die vom Asylbewerberleistungsgesetz ins Bürgergeld wechseln, mangels angemessener Wohnungen als sogenannte „Fehlbeleger“ in den städtischen Unterkünften bleiben – rechtlich gelten sie als wohnungslos. Die Benutzungsgebühr sinkt 2027 auf 229,25 Euro pro Person und Monat (2026: 289,83 Euro, 2025: 327,43 Euro); aktuell gibt es 124 Zahlungspflichtige. Die Stadt hat 2026 alle 76 angemieteten Wohnungen für Ukrainer aufgegeben, die meisten Bewohner bekamen eigene Mietverträge; die neue Unterkunft am Drehmannshof mit 180 Plätzen ist seit Oktober mit zunächst 50 Personen belegt.",
+      "title": "„Fehlbeleger“: Anerkannte Geflüchtete stecken in Kamp-Lintforter Unterkünften fest",
+      "typ": "Rathaus",
+      "warum": "Hinter einer trockenen Gebührensatzung steckt ein Wohnungsmarktproblem: Menschen mit Bleiberecht finden keine Wohnung und bleiben im Heim. Gleichzeitig steht eine neue Großunterkunft größtenteils leer."
+     },
+     {
+      "berichtet": {
+       "hinweis": "Die RP hat die Aktion angekündigt, die NRZ über den Umzug der Notunterkunft berichtet; eine Reportage vom Termin und eine Verknüpfung beider Themen fehlen.",
+       "status": "teilweise",
+       "wo": [
+        {
+         "datum": "2026-12-14",
+         "name": "RP",
+         "url": "https://rp-online.de/nrw/staedte/moers/moers-kantine-im-rathaus-verteilt-kostenlos-kartoffelsuppe_aid-159889907"
+        },
+        {
+         "datum": "2026-12-03",
+         "name": "NRZ",
+         "url": "https://www.nrz.de/lokales/moers-und-umland/article413848982/die-tage-sind-gezaehlt-moerser-notunterkunft-soll-umziehen-der-neue-standort.html"
+        }
+       ]
+      },
+      "dreh": "Reportage vom Termin: Wer kommt, was erzählen die Gäste, was sagen Caritas-Tagesaufenthalt und Streetwork über die Lage im Winter und den Umzug der Notunterkunft?",
+      "motiv": "rathaus",
+      "ort": "Moers",
+      "sources": [
+       {
+        "lean": "Primärquelle",
+        "name": "Stadt Moers",
+        "url": "https://www.moers.de/rathaus-politik/aktuelles/presse/rathaus-kantinenbetreiber-laedt-erneut-beduerftige-zu-warmer"
+       }
+      ],
+      "suche": "Moers Rathaus Suppe Wohnungslose Caritas",
+      "summary": "Der Betreiber der Moerser Rathauskantine verteilt am Montag, 21. Dezember, von 12 bis 14 Uhr gemeinsam mit Bürgermeisterin Julia Zupancic kostenlos Kartoffelsuppe an Bedürftige, Würstchen spendet ein örtlicher Metzger. Wer mitessen will, zahlt eine Spende; die Einnahmen gehen an den Tagesaufenthalt für Wohnungslose der Caritas Moers-Xanten. Auch das Projekt „Streetwork in Moers“ ist dabei.",
+      "title": "Kartoffelsuppe im Rathaus: Kantine lädt Bedürftige am 21. Dezember ein",
+      "typ": "Soziales",
+      "warum": "Die Aktion ist ein Anlass, über Wohnungslosigkeit in Moers zu sprechen – zumal die städtische Notunterkunft laut NRZ umziehen soll."
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T05:47:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Der „psychologische Vertrag“ zwischen Kapital und Arbeit ist brüchig – und das macht krank. Dass Bezahlung und Respekt zusammen genannt werden, zeigt, dass Anerkennung nicht von Lohn zu trennen ist.",
+      "motiv": "arbeit",
+      "pitch": "„Der gebrochene Vertrag“: Essay über die stille Kündigung des Anerkennungsversprechens in der Arbeitswelt, mit den WSI-Daten und einer Brücke zu Honneths Anerkennungstheorie.",
+      "redaktion": "der Freitag: Gesellschaftsessay mit Theoriebezug; Alternative Surplus (Datenstück).",
+      "region": "Arbeit / Löhne",
+      "sources": [
+       {
+        "lean": "gewerkschaftsnah",
+        "name": "Hans-Böckler-Stiftung / WSI",
+        "url": "https://www.boeckler.de/de/pressemitteilungen-2675-erwartungen-vieler-beschaeftigter-werden-enttaeuscht-81305.htm"
+       }
+      ],
+      "summary": "Der WSI-Report 119 („Der unsichtbare Vertrag“) wertet die Erwerbspersonenbefragung mit fast 4.800 Befragten aus. Rund neun von zehn nennen angemessene Bezahlung und wertschätzenden Umgang als wichtigste Erwartungen; erfüllt sehen sie nur 39 bzw. 45 Prozent. Ein „relevanter Bruch“ dieser Erwartungen geht mit einer um 15 bis 23 Prozentpunkte geringeren Wahrscheinlichkeit einher, die eigene Gesundheit als gut einzuschätzen. Das WSI empfiehlt mehr Tarifbindung und Verzicht auf Return-to-Office-Zwang.",
+      "title": "WSI: Nur 39 Prozent sehen ihre Erwartungen an faire Bezahlung erfüllt",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die Rückkehr der Forderung nach Lohnindexierung zeigt, dass Inflation wieder als Verteilungskampf begriffen wird. Die Streikwelle ist zugleich ein Test, ob Basisgewerkschaften und große Verbände gemeinsam Druck gegen die Regierung Meloni aufbauen.",
+      "motiv": "protest",
+      "pitch": "„Die Rückkehr der scala mobile“: Hintergrund zur Geschichte der italienischen Lohnindexierung (abgeschafft 1992) und warum sie heute wieder auf die Straße kommt – und was deutsche Gewerkschaften daraus lernen könnten.",
+      "redaktion": "junge Welt: Arbeitskämpfe international; Alternative Jacobin (Strategie).",
+      "region": "Internationale Bewegungen",
+      "sources": [
+       {
+        "lean": "marxistisch-leninistisch",
+        "name": "Rote Fahne News",
+        "url": "https://www.rf-news.de/2026/kw50/italien-dritter-generalstreik-in-folge"
+       },
+       {
+        "lean": "offiziell",
+        "name": "Agentur für Passagier- und Fahrgastrechte (AT)",
+        "url": "https://www.apf.gv.at/news-detail/generalstreik-in-italien-bahn-und-fl%C3%BCge-stark-beeintr%C3%A4chtigt"
+       }
+      ],
+      "summary": "Nach Generalstreiks am 30. Oktober und Mitte November riefen italienische Basisgewerkschaften (u. a. CUB, SGB, Si Cobas) am 4. Dezember erneut zu einem 24-stündigen Generalstreik auf, der Bahn, Flug- und Nahverkehr sowie Autobahndienste traf. Zentrale Forderung ist die Wiedereinführung der „scala mobile“, also der automatischen Anpassung von Löhnen, Renten und Stipendien an die Inflation; dazu kamen Proteste gegen Sozialabbau und Aufrüstung.",
+      "title": "Italien: Dritter Generalstreik in Folge – Basisgewerkschaften fordern die „scala mobile“ zurück",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Der Finanzplatz exportiert seinen Klimafußabdruck – die eigentliche Klimapolitik der Schweiz findet in Bankbilanzen statt. Wer das Klima schützen will, muss über Kapitalströme reden, nicht nur über Heizungen.",
+      "motiv": "klima",
+      "pitch": "„Das Klima liegt im Depot“: Analyse, wie Finanzplätze Emissionen auslagern, am Beispiel der FINMA-Zahlen, mit Vergleich zu deutschen Banken und Forderungen nach verbindlichen Finanzierungsgrenzen.",
+      "redaktion": "Surplus: linke Ökonomie und Finanzmarkt-Daten; Alternative Le Monde diplomatique (internationale Analyse).",
+      "region": "Klima / Finanzen",
+      "sources": [
+       {
+        "lean": "offiziell",
+        "name": "FINMA",
+        "url": "https://www.finma.ch/de/news/2026/12/20261215-mm-klimarisikobericht"
+       },
+       {
+        "lean": "offiziell",
+        "name": "FINMA-Bericht (PDF, frz.)",
+        "url": "https://cdbf.ch/wp-content/uploads/2026/12/20261215-klimarisikobericht-2026.pdf"
+       }
+      ],
+      "summary": "Der Klimarisikobericht 2026 der Schweizer Finanzmarktaufsicht FINMA vom 15. Dezember beziffert die von Banken finanzierten Emissionen auf rund 136 Millionen Tonnen CO₂-Äquivalente (Scope 1 und 2) – laut Medienberichten etwa das Dreifache der Inlandsemissionen der Schweiz. Die Erwärmung in der Schweiz liegt laut Bericht bereits bei 3 Grad über vorindustriellem Niveau. Viele Institute erfassen klimabezogene Finanzrisiken noch nicht systematisch.",
+      "title": "FINMA: Schweizer Banken finanzieren 136 Millionen Tonnen CO₂",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die Beitragsstabilität wird von Kranken bezahlt – Zuzahlungen treffen vor allem Menschen mit wenig Einkommen und chronischen Erkrankungen. Statt Lasten auf Patienten zu verschieben, ließe sich die Basis verbreitern, etwa durch eine Bürgerversicherung.",
+      "motiv": "gesundheit",
+      "pitch": "„Krankheit als Kostenfaktor des Einzelnen“: Kommentar mit Rechenbeispielen für Chronikerinnen und Rentner, warum Zuzahlungen eine verdeckte Kopfpauschale sind.",
+      "redaktion": "nd: Soziales und Gesundheitspolitik; Alternative der Freitag (Kommentar).",
+      "region": "Gesundheit",
+      "sources": [
+       {
+        "lean": "neutral",
+        "name": "Apotheken Umschau / dpa",
+        "url": "https://www.apotheken-umschau.de/news/medikamente-zahnersatz-klinik-wo-es-2027-teurer-wird-1640433.html"
+       },
+       {
+        "lean": "offiziell",
+        "name": "Bundesgesundheitsministerium",
+        "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html"
+       }
+      ],
+      "summary": "Der durchschnittliche Zusatzbeitrag bleibt 2027 bei 2,9 Prozent, dafür steigen die Zuzahlungen: Medikamente kosten mindestens 7,50 und höchstens 15 Euro Zuzahlung, Krankenhaustage 15 statt 10 Euro, Heilmittel 15 statt 10 Euro pro Verordnung. Der Festzuschuss für Zahnersatz sinkt ohne Bonusheft von 60 auf 50 Prozent. Hintergrund ist ein Milliarden-Sparpaket der Koalition; das IMK nennt höhere Zuzahlungen als einen Inflationstreiber.",
+      "title": "Stabile Kassenbeiträge, höhere Zuzahlungen: Was Kranke 2027 mehr zahlen",
+      "typ": "Meldung"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "Die RP hat die Pressemitteilung aufgegriffen; konkrete Rechenbeispiele und Elternstimmen fehlen.",
+       "status": "teilweise",
+       "wo": [
+        {
+         "datum": "2026-12-10",
+         "name": "RP",
+         "url": "https://rp-online.de/nrw/staedte/kamp-lintfort/kamp-lintfort-land-kuendigt-drittes-beitragsfreies-kita-jahr-an_aid-159820985"
+        }
+       ]
+      },
+      "dreh": "Service mit Rechenbeispielen aus der neuen Tabelle für drei Familien (geringes, mittleres, hohes Einkommen) plus Einordnung durch Elternbeirat: Was bleibt nach dem dritten beitragsfreien Jahr übrig?",
+      "motiv": "rathaus",
+      "ort": "Kamp-Lintfort",
+      "sources": [
+       {
+        "lean": "Primärquelle",
+        "name": "Stadt Kamp-Lintfort",
+        "url": "https://www.kamp-lintfort.de/service-rathaus/pressemeldungen/elternbeitraege-ab-dem-kita-jahr-202728"
+       },
+       {
+        "lean": "Primärquelle",
+        "name": "Ratsinformationssystem Kamp-Lintfort (Vorlage 248-XVII)",
+        "url": "https://ris.kamp-lintfort.de/vorlagen"
+       }
+      ],
+      "suche": "Kamp-Lintfort Kita Elternbeiträge 2027",
+      "summary": "Der Rat hat am 8. Dezember eine neue Beitragstabelle für Kitas ab dem Kita-Jahr 2027/28 beschlossen, weil das neue Kinderbildungsgesetz abweichende Betreuungszeiten erlaubt. Laut Stadt steigen die Beiträge für Familien mit überdurchschnittlichem Einkommen, für geringe und mittlere Einkommen gibt es Entlastungen oder keine Erhöhungen. Zugleich will das Land ab 1. August 2027 ein drittes beitragsfreies Kita-Jahr einführen.",
+      "title": "Neue Kita-Beiträge in Kamp-Lintfort: Gutverdiener zahlen mehr",
+      "typ": "Rathaus",
+      "warum": "Kita-Gebühren betreffen viele Familien direkt; wie stark die Erhöhung oben ausfällt und wer genau profitiert, ist bisher kaum öffentlich durchgerechnet."
+     },
+     {
+      "berichtet": {
+       "hinweis": "In WAZ, RP, NRZ, WDR und Lokalkompass keine Berichte zum Ausstellungsende in den letzten vier Wochen gefunden.",
+       "status": "neu",
+       "wo": []
+      },
+      "dreh": "Bilanz-Geschichte mit dem Kuratorinnenteam und ein Rundgang zu kolonialen Spuren in der Innenstadt (Straßennamen, Hafenhandel) als Service vor Ausstellungsende.",
+      "motiv": "kultur",
+      "ort": "Duisburg",
+      "sources": [
+       {
+        "lean": "Primärquelle",
+        "name": "Stadt Duisburg",
+        "url": "https://www.duisburg.de/pressemitteilungen/pm/2026/dezember/stadtmuseum-ausstellung-zur-kolonialen-spurensuche-endet"
+       }
+      ],
+      "suche": "Duisburg Stadtmuseum koloniale Spuren Ausstellung",
+      "summary": "Die Ausstellung „ÜBERSEeHEN – Auf (post)kolonialer Spurensuche in Duisburg“ im Kultur- und Stadthistorischen Museum in der Innenstadt endet am 3. Januar 2027. Zur Finissage lädt das Zentrum für Erinnerungskultur zu einer Führung mit Rückblick und Ausblick ein; Workshops für Schulklassen und Stadtrundgänge zu kolonialen Spuren sollen weiterlaufen. Die Ausstellung lief seit Dezember 2024.",
+      "title": "Koloniale Spurensuche: Duisburger Ausstellung „ÜBERSEeHEN“ endet am 3. Januar",
+      "typ": "Termin",
+      "warum": "Nach zwei Jahren Laufzeit lohnt eine Bilanz: Welche kolonialen Bezüge hat Duisburg, was hat die Ausstellung bewirkt, was bleibt im Stadtbild?"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T05:47:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Der Staat belohnt Großzügigkeit nach Einkommen, nicht nach Opfer – die Steuerlogik subventioniert die Philanthropie der Reichen. Zugleich zeigt sich: Solidarität ist unten nicht kleiner als oben, nur weniger sichtbar.",
+      "motiv": "geld",
+      "pitch": "„Die Mildtätigkeit der Armen“: Kommentar über Steuerprivilegien für Spenden, die Ideologie der Philanthropie und warum Umverteilung nicht dem guten Willen überlassen werden sollte.",
+      "redaktion": "Surplus: Steuer- und Verteilungsdaten; Alternative nd (Soziales).",
+      "region": "Ungleichheit / Steuern",
+      "sources": [
+       {
+        "lean": "wirtschaftsnah, keynesianisch",
+        "name": "DIW Berlin",
+        "url": "https://www.diw.de/de/diw_01.c.1029320.de/aermere_spenden_gemessen_am_einkommen_aehnlich_viel_wie_wohlhabende.html"
+       }
+      ],
+      "summary": "Erwachsene in Deutschland spendeten 2025 laut Hochrechnung rund 19 Milliarden Euro, fast jede zweite Person spendet. Gemessen am Einkommen liegen alle sozialen Lagen eng beieinander (Median 0,52 bis 0,65 Prozent), die Gruppe in Prekarität spendet anteilig sogar am meisten. Weil Spenden das zu versteuernde Einkommen mindern, profitieren Besserverdienende stärker; das DIW schlägt vor, gemeinnützige Spenden wie Parteispenden direkt von der Steuerschuld abzuziehen (DIW-Wochenbericht 51/2026).",
+      "title": "DIW: Ärmere spenden anteilig so viel wie Reiche – profitieren steuerlich aber kaum",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Ausgerechnet das „Rote Wien“ spart bei Kultur und Sozialem – ein Beispiel dafür, wie Austerität auch sozialdemokratische Kommunen erfasst. Bemerkenswert ist das Bündnis von freier Szene und Sozialbereich, das Kulturarbeit als Teil sozialer Infrastruktur versteht.",
+      "motiv": "kultur",
+      "pitch": "„Wenn das Rote Wien kürzt“: Reportage-Analyse über den Protest gegen Kultur- und Sozialkürzungen und die Frage, wie linke Kommunalpolitik unter Schuldenbremsen überleben kann.",
+      "redaktion": "analyse & kritik: Bewegungslinke und kommunale Kämpfe; Alternative der Freitag (Kulturdebatte).",
+      "region": "Internationale Bewegungen / Kultur",
+      "sources": [
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "ORF Wien",
+        "url": "https://wien.orf.at/stories/3382402/"
+       },
+       {
+        "lean": "neutral",
+        "name": "Vienna.at / APA",
+        "url": "https://www.vienna.at/cultural-work-is-democratic-work-protest-against-cuts-in-vienna/11674046"
+       },
+       {
+        "lean": "liberal",
+        "name": "News.at",
+        "url": "https://www.news.at/politik/wien-kultur-kuerzungen-umfrage"
+       }
+      ],
+      "summary": "Die Stadt Wien will im Kulturressort 2027 rund 31 Millionen Euro einsparen; viele Institutionen wurden erst im November mit einem Monat Vorlauf über teils existenzbedrohende Kürzungen informiert. Am 15. Dezember demonstrierten Kulturschaffende gemeinsam mit Initiativen aus Bildung, Sozialem und Gesundheit unter dem Bündnis „SoWi_So“ über die Ringstraße. Gefordert wird u. a. eine zweckgebundene Tourismusabgabe für Kultur; das Kultur- und Wissenschaftsbudget soll 2027 nur noch rund 1,5 Prozent des Stadtbudgets ausmachen.",
+      "title": "Wien: Kulturszene und Sozialbereich protestieren gegen Kürzungen der Stadt",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Aufrüstung ist ein Akkumulationsmodell – öffentliche Haushalte garantieren privaten Konzernen Rekordumsätze. Der Einstieg von KI-Firmen zeigt, wie Tech-Kapital und Militär zusammenwachsen.",
+      "motiv": "frieden",
+      "pitch": "„Die Kriegsdividende“: Analyse, wer an der europäischen Aufrüstung verdient, mit SIPRI-Zahlen, Rheinmetall-Auftragsbestand und dem Aufstieg von Palantir/Anduril.",
+      "redaktion": "junge Welt: Antimilitarismus und Rüstungsindustrie; Alternative Blätter (lange Analyse).",
+      "region": "Krieg und Frieden",
+      "sources": [
+       {
+        "lean": "neutral",
+        "name": "ms-aktuell",
+        "url": "https://ms-aktuell.de/welt/sipri-ruestungsindustrie-07-12-2026/"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "ORF",
+        "url": "https://orf.at/stories/3450304/"
+       },
+       {
+        "lean": "bürgerlich",
+        "name": "Stuttgarter Zeitung",
+        "url": "https://www.stuttgarter-zeitung.de/politik/sipri-analysiert-waffenumsaetze-766-milliarden-dollar-im-jahr-ruestungsfirmen-erzielen-rekordumsatz-79823328.html"
+       }
+      ],
+      "summary": "Die 100 größten Rüstungsunternehmen setzten 2025 laut SIPRI (veröffentlicht am 7. Dezember) inflationsbereinigt 7,7 Prozent mehr um, insgesamt 766 Milliarden US-Dollar – der höchste je erfasste Wert. Alle 27 europäischen Konzerne in der Liste legten zu, zusammen um 13 Prozent auf 182 Milliarden Dollar; Rheinmetall steigerte seinen Rüstungsumsatz um 28 Prozent. Mit Anduril und Palantir sind erstmals zwei auf KI spezialisierte Firmen unter den Top 100.",
+      "title": "SIPRI: Rüstungskonzerne mit Rekordumsatz von 766 Milliarden Dollar",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die entscheidende Frage ist nicht mehr, ob die AfD regiert, sondern was sie mit der Macht macht – in Verwaltung, Sozialpolitik und Kultur. Sinnvoll ist eine nüchterne Beobachtung der Regierungspraxis statt nur moralischer Empörung.",
+      "motiv": "wahl",
+      "pitch": "„Regieren von rechts – die ersten Wochen“: Beobachtungsstück zu ersten Entscheidungen der Landesregierung in Sozial-, Kultur- und Migrationspolitik, mit Stimmen von Trägern vor Ort.",
+      "redaktion": "nd: Ostdeutschland und Soziales; Alternative der Freitag (Debatte).",
+      "region": "Politik",
+      "sources": [
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "ZDFheute",
+        "url": "https://zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+       },
+       {
+        "lean": "Fachdienst",
+        "name": "Mediendienst Integration",
+        "url": "https://mediendienst-integration.de/news/jahresrueckblick-2026"
+       }
+      ],
+      "summary": "Am 8. Dezember wurde Ulrich Siegmund (AfD) im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt; die AfD gilt dort als gesichert rechtsextremistisch. Er erhielt mehrere Stimmen aus anderen Fraktionen und ernannte noch am selben Tag sein Kabinett. Laut Mediendienst Integration kündigte Siegmund mehr Abschiebungen und Änderungen in der Migrationspolitik an, die teils rechtlich nicht zulässig seien.",
+      "title": "Erster AfD-Ministerpräsident: Was Sachsen-Anhalt nach zwei Wochen erlebt",
+      "typ": "Meldung"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "In RP, NRZ, WAZ, Lokalkompass und Radio K.W. keine Berichte zur Wärmeplanung in den letzten vier Wochen gefunden.",
+       "status": "neu",
+       "wo": []
+      },
+      "dreh": "Service-Vorbericht: Was steht im Plan (ab 8. Januar einsehbar), welche Gebiete sind für Wärmenetze vorgesehen, und was heißt das für Eigentümer und Mieter? Dazu Fragen an ENNI zu Kosten.",
+      "motiv": "energie",
+      "ort": "Neukirchen-Vluyn",
+      "sources": [
+       {
+        "lean": "Primärquelle",
+        "name": "Stadt Neukirchen-Vluyn",
+        "url": "https://www.neukirchen-vluyn.de/pressemeldungen/kommunale-waermeplanung-neukirchen-vluyn"
+       }
+      ],
+      "suche": "Neukirchen-Vluyn Wärmeplanung Fernwärme ENNI",
+      "summary": "Der vorläufige kommunale Wärmeplan der Stadt Neukirchen-Vluyn ist fertig und wird am 20. Januar 2027 um 18 Uhr in der Kulturhalle Vluyn vorgestellt; Verbraucherzentrale NRW und Energieversorger ENNI beantworten Fragen. Ab 8. Januar ist der Plan 30 Tage lang online einsehbar, Bürger können Stellungnahmen abgeben. Anmeldung bis 17. Januar.",
+      "title": "Wärmeplan für Neukirchen-Vluyn: Ergebnisse werden am 20. Januar vorgestellt",
+      "typ": "Termin",
+      "warum": "Der Wärmeplan entscheidet mit, ob Straßen Fernwärme bekommen oder Hausbesitzer auf Wärmepumpen setzen müssen – für viele eine Investitionsfrage von Zehntausenden Euro."
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T05:47:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Der Aufschwung ist ein Rüstungskeynesianismus ohne Beschäftigungseffekt – das BIP wächst, aber Jobs und Konsum nicht. Die Frage ist, warum staatliche Nachfrage in Panzer statt in Pflege und Wohnungen fließt.",
+      "motiv": "geld",
+      "pitch": "„Aufschwung ohne Arbeit“: Analyse der IMK-Zahlen als Beleg für militärischen Keynesianismus, mit Gegenrechnung, was dieselben Mittel in sozialer Infrastruktur bewirken könnten.",
+      "redaktion": "Surplus: makroökonomische Datenanalyse; Alternative junge Welt (Militarisierung).",
+      "region": "Konjunktur / Rüstung",
+      "sources": [
+       {
+        "lean": "gewerkschaftsnah",
+        "name": "Hans-Böckler-Stiftung / IMK",
+        "url": "https://www.boeckler.de/de/pressemitteilungen-2675-imk-prognostiziert-je-1-3-prozent-wirtschaftswachstum-2026-und-2027-81155.htm"
+       }
+      ],
+      "summary": "Das IMK erwartet für 2026 und 2027 je 1,3 Prozent Wachstum, getragen von öffentlichen Investitionen in Infrastruktur und Verteidigung; der Staatskonsum wächst u. a. wegen Bundeswehr und Munition um rund 2 Prozent. Gleichzeitig sinkt die Erwerbstätigkeit (minus 0,5 bzw. 0,3 Prozent), die Arbeitslosenquote liegt bei 6,4 Prozent, der private Konsum wächst nur um 0,4 bzw. 0,8 Prozent. Die Inflation steigt auf 2,6 bzw. 2,7 Prozent, auch wegen höherer Gesundheits-Zuzahlungen.",
+      "title": "IMK-Prognose: Wachstum durch Staat und Rüstung, aber weniger Jobs",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Dass die Lücke unten fast verschwindet, liegt auch am Mindestlohn, der alle nach unten nivelliert – Gleichheit im Niedriglohn ist kein Fortschritt. Oben zeigt sich, dass Karriere- und Sorgearbeit weiterhin geschlechtlich verteilt sind.",
+      "motiv": "geld",
+      "pitch": "„Gleich arm, ungleich reich“: Datenstück über die Verteilung des Gender Pay Gap entlang der Lohnskala und warum Mindestlohn und Sorgearbeit mehr erklären als „Verhandlungsgeschick“.",
+      "redaktion": "Surplus: Lohn- und Verteilungsdaten; Alternative analyse & kritik (feministische Ökonomie).",
+      "region": "Ungleichheit / Gender",
+      "sources": [
+       {
+        "lean": "amtlich",
+        "name": "Destatis",
+        "url": "https://destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html"
+       },
+       {
+        "lean": "gewerkschaftlich",
+        "name": "GEW",
+        "url": "https://www.gew.de/presse/pressemitteilungen/detailseite/fatales-signal-an-die-haelfte-der-bevoelkerung"
+       }
+      ],
+      "summary": "Frauen verdienten 2026 laut Destatis pro Stunde durchschnittlich 15 Prozent weniger als Männer (23,80 gegenüber 27,92 Euro), ein Prozentpunkt weniger als im Vorjahr. An der Schwelle zum Niedriglohn liegt der Abstand bei rund null, an der Grenze zu den Besserverdienenden bei 21 Prozent. Der bereinigte Gap bleibt bei 6 Prozent; im Westen ist die Lücke mit 16 Prozent deutlich größer als im Osten mit 6 Prozent.",
+      "title": "Gender Pay Gap sinkt auf 15 Prozent – unten fast null, oben 21 Prozent",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die gute Nachricht „mehr Länder werden gleicher“ verdeckt, dass die Mehrheit der Menschen in ungleicher werdenden Gesellschaften lebt. Wie Ungleichheit gemessen wird, ist selbst eine politische Entscheidung.",
+      "motiv": "welt",
+      "pitch": "„Die Statistik der Mehrheit“: Analyse, warum Länderzählung und Bevölkerungsgewichtung zu entgegengesetzten Befunden führen, und was das für die globale Ungleichheitsdebatte heißt.",
+      "redaktion": "Le Monde diplomatique: internationale Ungleichheitsanalyse; Alternative Blätter.",
+      "region": "Ungleichheit global",
+      "sources": [
+       {
+        "lean": "offiziell",
+        "name": "UN DESA",
+        "url": "https://desapublications.un.org/policy-briefs/un-desa-policy-brief-no-197-monitoring-income-inequality-why-levels-and-trends"
+       }
+      ],
+      "summary": "Laut UN DESA Policy Brief 197 vom 14. Dezember stieg die Einkommensungleichheit seit den 1990er-Jahren in 37 von 114 Ländern mit ausreichenden Daten und sank in 63. Die Länder mit steigender Ungleichheit, darunter China und Indien, beherbergen jedoch knapp zwei Drittel der Weltbevölkerung. Afrika hat die höchste Ungleichheit (Gini in 27 von 39 Ländern über 50), Europa die niedrigste; der Brief warnt, dass Ergebnisse stark von Messkonzepten abhängen.",
+      "title": "UN: Ungleichheit steigt in Ländern mit zwei Dritteln der Weltbevölkerung",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Der Streik als Mittel macht sichtbar, auf welcher Arbeit Bau, Reinigung und Gastronomie beruhen – Migration wird als Klassenfrage gestellt, nicht als Sicherheitsfrage. Das Format könnte auch in Deutschland Anknüpfungspunkte finden.",
+      "motiv": "flucht",
+      "pitch": "„Ohne uns steht das Land still“: Bericht über die französische „Journée sans nous“, ihre Geschichte seit 2010 und die Frage, warum es in Deutschland keinen vergleichbaren migrantischen Streiktag gibt.",
+      "redaktion": "analyse & kritik: Bewegungen und Migration; Alternative nd.",
+      "region": "Flucht / Bewegungen",
+      "sources": [
+       {
+        "lean": "neutral",
+        "name": "Sortiraparis",
+        "url": "https://www.sortiraparis.com/en/news/in-paris/articles/361516-december-18-demonstration-in-paris-details-of-the-march-of-solidarity"
+       },
+       {
+        "lean": "gewerkschaftlich",
+        "name": "Solidaires (Aufruf 2025)",
+        "url": "https://nouveau.solidaires.org/documents/11116/appel-greve-18-decembre.pdf"
+       }
+      ],
+      "summary": "Zum Internationalen Tag der Migranten am 18. Dezember rief die Marche des Solidarités erneut zu einer „Journée sans nous“ auf, mit einer Demonstration ab der Place de la République in Paris. Kollektive von Sans-Papiers, migrantischen Beschäftigten und unbegleiteten Minderjährigen fordern Regularisierung, gleiche Rechte und die Schließung der Abschiebezentren; die Gewerkschaft Solidaires unterstützte die Mobilisierung bereits im Vorjahr mit einem Streikaufruf.",
+      "title": "„Ein Tag ohne uns“: Migrantischer Streik- und Protesttag in Frankreich",
+      "typ": "Thema"
+     }
+    ],
+    "lokal": []
+   },
+   {
+    "at": "2026-12-20T10:49:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Zwei Jahre nach dem Krisenpakt von 2024 zeigt sich, dass Verzicht keine Sicherheit kauft, sondern die nächste Forderung vorbereitet. Längere Arbeitszeit ohne Ausgleich ist eine Lohnsenkung pro Stunde und verschiebt die Krisenkosten der Branche auf die Beschäftigten.",
+      "motiv": "industrie",
+      "pitch": "„Mehr arbeiten für weniger Geld: Was der VW-Konflikt über das Ende der Sozialpartnerschaft verrät“ – Analyse des Konflikts als Lehrstück: vom Verzichtsvertrag 2024 zur 40-Stunden-Forderung, mit Blick auf Mobilisierungsfähigkeit in den Werken.",
+      "redaktion": "Jacobin: Klassenpolitik und Strategie der Gewerkschaften; Alternative junge Welt (Arbeitskampf-Berichterstattung, ab 1. Januar aktuell).",
+      "region": "Arbeit/Industrie",
+      "sources": [
+       {
+        "lean": "Nachrichtenportal",
+        "name": "Nacionale News",
+        "url": "https://www.nacionale.com/de/articles/streikt-vw-ab-januar-warnstreiks-ig-metall-tarifkommission-21-dezember-40-stunden-woche"
+       },
+       {
+        "lean": "Gewerkschaft",
+        "name": "IG Metall",
+        "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026"
+       },
+       {
+        "lean": "Wirtschaftsnachrichten",
+        "name": "ad-hoc-news",
+        "url": "https://www.ad-hoc-news.de/politik/vw-tarifstreit-ig-metall-droht-mit-warnstreiks-ab-januar/70675223"
+       }
+      ],
+      "summary": "Die zweite Verhandlungsrunde zwischen Volkswagen und IG Metall endete am 15. Dezember in Zwickau nach rund drei Stunden ohne Ergebnis. VW verlangt Nullrunden und eine 40-Stunden-Woche ohne Lohnausgleich; nach Rechnung der Gewerkschaft könnten die Entgelte in manchen Gruppen um mehr als 20 Prozent sinken. Die Tarifkommission berät am Mittag des 21. Dezember, ob ab dem 1. Januar, nach Ende der Friedenspflicht, Warnstreiks folgen.",
+      "title": "VW-Tarifrunde: IG Metall entscheidet am 21. Dezember über Warnstreiks ab Januar",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Vorschlag einer linken Lesart: Im Jahr eines Ölpreisschocks, der weltweit Proteste gegen Lebenshaltungskosten auslöste, wuchs das Spitzenvermögen so schnell wie selten. Dass ausgerechnet eine Bank diese Zahlen liefert, zeigt, dass Konzentration von Vermögen ein Geschäftsfeld ist und kein Betriebsunfall.",
+      "motiv": "geld",
+      "pitch": "„Das Krisenjahr der Milliardäre“ – Datenstück, das die UBS-Zahlen neben Reallöhne und Energiepreise 2026 stellt; theoretisch angereichert mit der Frage, warum Vermögen in Krisen schneller wächst als Einkommen.",
+      "redaktion": "Surplus: linke Ökonomie mit Daten; Alternative Blätter für eine längere Analyse zur Vermögenskonzentration.",
+      "region": "Ungleichheit/Vermögen",
+      "sources": [
+       {
+        "lean": "Vermögensverwalter/Bank",
+        "name": "UBS (Pressemitteilung)",
+        "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html"
+       },
+       {
+        "lean": "Finanznachrichten",
+        "name": "Yahoo Finance / Proactive",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-billionaire-ambitions-report-puts-133000961.html"
+       }
+      ],
+      "summary": "Laut dem 12. Billionaire Ambitions Report der UBS (3. Dezember) wuchs das Vermögen der Milliardäre 2026 um fast 25 Prozent auf den Rekordwert von 19,7 Billionen US-Dollar. Die Zahl der Milliardäre stieg um 13 Prozent auf 3.302 und lag erstmals über 3.000. Seit 2017 hat sich das Milliardärsvermögen laut UBS von 8,9 Billionen Dollar mehr als verdoppelt (+120 Prozent).",
+      "title": "UBS-Bericht: Milliardärsvermögen steigt 2026 um fast 25 Prozent auf 19,7 Billionen Dollar",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die Zahlen zeigen eine Generation, die zwischen Pflichtfragebogen und Verweigerung gespalten ist. Interessant ist weniger der Rekord als die Frage, wer verweigert und wer sich bewirbt, also ob soziale Lage und Ausbildungschancen darüber mitentscheiden, wer am Ende dient.",
+      "motiv": "frieden",
+      "pitch": "„Verweigern oder anheuern? Die neue Wehrpflicht und die soziale Frage“ – Essay mit Daten zu KDV-Anträgen und Bewerbungen, dazu Stimmen aus Beratungsstellen; Ausblick auf die Pflichtmusterung ab Juli 2027.",
+      "redaktion": "junge Welt: Antimilitarismus ist Kernthema; Alternative nd (Bewegungen, Beratungspraxis).",
+      "region": "Krieg und Frieden",
+      "sources": [
+       {
+        "lean": "Regionalzeitung, linksliberal-heterodox",
+        "name": "Berliner Zeitung",
+        "url": "https://www.berliner-zeitung.de/article/kriegsdienstverweigerung-antraege-hoechststand-2026-10681804"
+       },
+       {
+        "lean": "Online-Magazin, kritisch",
+        "name": "Telepolis",
+        "url": "https://www.telepolis.de/article/Kriegsdienstverweigerung-18-189-Antraege-warum-der-Rekord-truegt-11564126.html"
+       },
+       {
+        "lean": "links-liberal",
+        "name": "der Freitag",
+        "url": "https://www.freitag.de/autoren/der-freitag/kriegsdienst-verweigern-cornelia-mannewitz-erklaert-wie-der-antrag-gelingt"
+       }
+      ],
+      "summary": "Beim Bundesamt für Familie und zivilgesellschaftliche Aufgaben gingen 2026 bis zum 30. November 18.189 Anträge auf Kriegsdienstverweigerung ein, 14.463 davon wurden bereits anerkannt. Im ganzen Vorjahr waren es 3.879 Anträge. Telepolis weist darauf hin, dass der Anstieg kleiner sei als gemeldet, und dass sich zugleich so viele Menschen bei der Bundeswehr bewerben wie seit 2014 nicht; ab Juli 2027 wird die Musterung für junge Männer verpflichtend.",
+      "title": "Kriegsdienstverweigerung: 18.189 Anträge bis Ende November, fast fünfmal so viele wie 2025",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Mögliche linke Lesart: Der KI-Boom wird als immaterielle Wissensökonomie verkauft, hängt aber an Gasturbinen und Stromnetzen. Ob KI Emissionen senkt oder erhöht, entscheidet laut Studie die Politik, also die Frage, wer über Infrastruktur bestimmt.",
+      "motiv": "digital",
+      "pitch": "„Die Gasturbine hinter dem Chatbot“ – materialistische Analyse der KI-Infrastruktur: wer baut, wer zahlt die Netzkosten, wer trägt die Emissionen; mit Szenarien aus der neuen Studie.",
+      "redaktion": "der Freitag: Digitales und Gesellschaft; Alternative Surplus (Investitionen, Energiepreise, Daten).",
+      "region": "Technik/KI und Klima",
+      "sources": [
+       {
+        "lean": "Klimajournalismus",
+        "name": "Yale Climate Connections",
+        "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/"
+       }
+      ],
+      "summary": "Eine neue Studie in Nature Climate Change berechnet Szenarien, nach denen die kumulierten CO₂-Emissionen bis 2040 wegen KI um bis zu 11 Prozent höher oder um 1,4 Prozent niedriger liegen könnten, je nach Politik und Einsatz. Yale Climate Connections fasst weitere Befunde zusammen: Netzunabhängige Gaskraftwerke für Rechenzentren verursachen mindestens 50 Prozent mehr Klimaverschmutzung als der Netzstrom; Rechenzentren könnten die US-Emissionen um rund 200 Millionen Tonnen CO₂ pro Jahr erhöhen, etwa so viel wie Spanien ausstößt.",
+      "title": "Nature Climate Change: KI könnte die CO₂-Emissionen bis 2040 um bis zu 11 Prozent erhöhen",
+      "typ": "Studie"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "Keine Medienberichte zur Delegiertenversammlung oder zur WHO-Idee gefunden, nur die Mitteilung der Stadt.",
+       "status": "neu",
+       "wo": []
+      },
+      "dreh": "Nachfrage plus Service: Wie seniorenfreundlich ist Moers wirklich? Mit älteren Menschen aus zwei Stadtteilen den Alltag prüfen (Bus, Bordsteine, Arzt, Treffpunkte) und beim Beirat nachfragen, ob eine Befragung oder ein WHO-Beitritt geplant ist.",
+      "motiv": "rathaus",
+      "ort": "Moers",
+      "sources": [
+       {
+        "lean": "Stadtverwaltung",
+        "name": "Stadt Moers (Pressemitteilung)",
+        "url": "https://www.moers.de/rathaus-politik/aktuelles/presse/moers-soll-noch-seniorenfreundlicher-werden"
+       }
+      ],
+      "suche": "Moers Senioren Beirat altersfreundlich",
+      "summary": "Bei der Delegiertenversammlung des Beirats für ältere Menschen am 3. Dezember im Moerser Ratssaal ging es um die Frage, wie Moers seniorenfreundlicher werden kann. Ein Gast aus Radevormwald berichtete, wie seine Stadt 2016 als erste deutsche Kommune dem WHO-Netzwerk altersfreundlicher Städte beitrat; Grundlage war eine Befragung von 3.000 älteren Menschen zu Wohnen, Barrierefreiheit, Pflege und Versorgung, an der sich rund 40 Prozent beteiligten. In Moers hatte der damalige Seniorenbeirat den Weg vor 20 Jahren angestoßen; der Beirat plant nun einen Newsletter.",
+      "title": "Moers will seniorenfreundlicher werden – Vorbild ist eine WHO-Netzwerk-Stadt",
+      "typ": "Soziales",
+      "warum": "Die Bevölkerung altert, und ob eine Stadt barrierefrei, gut versorgt und erreichbar ist, entscheidet über Alltag und Einsamkeit vieler Menschen. Eine Befragung nach Radevormwalder Vorbild gibt es in Moers bisher offenbar nicht."
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T10:49:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Der eigene Haushalt ist für Junge kein selbstverständlicher Schritt ins Erwachsenenleben mehr, sondern eine Frage von Herkunft und elterlicher Unterstützung. Wohnungsmarkt und Erbschaft ersetzen damit Stück für Stück den Sozialstaat als Startbedingung.",
+      "motiv": "wohnen",
+      "pitch": "„Hotel Mama als Zwang: Wie der Mietmarkt eine Generation festhält“ – Neuer Dreh zum bereits gebrachten Wohnarmuts-Thema: Fokus auf Unter-25-Jährige, mit Reportage-Elementen aus WGs, Azubi-Wohnheimen und Elternhäusern.",
+      "redaktion": "nd: Soziales und junge Lebenslagen; Alternative der Freitag (Gesellschaftsessay über Generationen und Erbe).",
+      "region": "Wohnen/Generationen",
+      "sources": [
+       {
+        "lean": "Wohlfahrtsverband",
+        "name": "Der Paritätische",
+        "url": "https://www.der-paritaetische.de/alle-meldungen/wohnarmut-generationen-unter-druck/"
+       }
+      ],
+      "summary": "Der Paritätische Gesamtverband hat am 14. Dezember seinen Bericht „Wohnarmut: Generationen unter Druck“ veröffentlicht. Rechnet man die Wohnkosten ein, sind demnach rund 18 Millionen Menschen in Deutschland arm, etwa 22 Prozent der Bevölkerung. Besonders hoch ist der Anteil bei jungen Menschen: 65,5 Prozent der Alleinlebenden unter 25 sind von Wohnarmut betroffen, viele bleiben deshalb bei den Eltern wohnen.",
+      "title": "Wohnarmut trifft die Jungen: 65,5 Prozent der Alleinlebenden unter 25 betroffen",
+      "typ": "Studie"
+     },
+     {
+      "einordnung": "Mögliche linke Lesart: Der Krieg am Golf wird an der Zapfsäule bezahlt, und zwar von denen, die am wenigsten Einfluss auf ihn hatten. Die Proteste sind ein globaler Klassenkonflikt um die Frage, wer die Kosten von Krieg und Inflation trägt.",
+      "motiv": "protest",
+      "pitch": "„Die Zapfsäule als Barrikade: Eine Weltkarte der Preisproteste 2026“ – Jahresrückblick über Kontinente hinweg, mit der Frage, warum sich die Bewegungen kaum verbinden.",
+      "redaktion": "Le Monde diplomatique: lange internationale Analyse; Alternative Jacobin (Strategie, Bewegungen).",
+      "region": "Internationale Bewegungen",
+      "sources": [
+       {
+        "lean": "US-Thinktank, liberal-international",
+        "name": "Carnegie Endowment for International Peace",
+        "url": "https://carnegieendowment.org/emissary/2026/12/rising-prices-global-protest-2026"
+       },
+       {
+        "lean": "trotzkistisch",
+        "name": "WSWS",
+        "url": "https://www.wsws.org/en/articles/2026/12/16/ptee-d16.html"
+       }
+      ],
+      "summary": "Laut einer Auswertung des Global Protest Tracker der Carnegie Endowment (17. Dezember) waren steigende Kraftstoffpreise und hohe Lebenshaltungskosten 2026 die wichtigsten Auslöser von Protesten. Nach Beginn des Iran-Kriegs im Februar stiegen die Treibstoffpreise und lösten Straßenproteste in Dutzenden Ländern aus, etwa in Chile, Pakistan und Tunesien. In Kroatien, Libyen und Venezuela forderten Beschäftigte höhere Löhne und Renten; Steuersenkungen und Preisstopps der Regierungen konnten den Unmut kaum dämpfen.",
+      "title": "Carnegie-Bilanz: Steigende Preise waren 2026 der stärkste Protestauslöser weltweit",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Dass ausgerechnet Leistungsbeziehende zuerst geprüft werden sollen, verbindet Asylrecht mit Sozialpolitik. Schutz wird damit an Verwertbarkeit gekoppelt, obwohl sich die Lage im Herkunftsland laut Menschenrechtsorganisationen nicht grundlegend verbessert hat.",
+      "motiv": "flucht",
+      "pitch": "„Schutz auf Widerruf“ – Recherche, wie die Verfahren in der Praxis ablaufen und was sie für Arbeit, Ausbildung und Familien bedeuten; Gespräche mit Beratungsstellen.",
+      "redaktion": "nd: Flucht und Soziales; Alternative analyse & kritik (Migrationsregime, Bewegungslinke).",
+      "region": "Flucht/Asyl",
+      "sources": [
+       {
+        "lean": "Menschenrechtsorganisation",
+        "name": "Flüchtlingsrat Niedersachsen / PRO ASYL",
+        "url": "https://www.nds-fluerat.org/66352/aktuelles/pro-asyl-kritisiert-massenwiderrufsverfahren-fuer-syrische-gefluechtete/"
+       }
+      ],
+      "summary": "Nach Angaben von PRO ASYL weitet das Bundesamt für Migration und Flüchtlinge anlasslose Widerrufsverfahren auf alle sunnitisch-arabischen Geflüchteten aus Syrien aus, auch auf Frauen und Familien; beginnen soll es bei Menschen, die Sozialleistungen beziehen. Die Organisation fordert einen sofortigen Stopp und verweist auf Berichte internationaler Organisationen über anhaltende Gewalt, Menschenrechtsverletzungen und fehlende Sicherheit für Rückkehrende in Syrien.",
+      "title": "PRO ASYL: BAMF weitet anlasslose Widerrufsprüfungen auf syrische Frauen und Familien aus",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Vorschlag einer linken Lesart: Korallenriffe ernähren und schützen Millionen Menschen im globalen Süden. Ihr Verlust ist ein Beispiel dafür, wie die Kosten fossiler Profite räumlich und sozial weit entfernt von ihren Verursachern anfallen.",
+      "motiv": "klima",
+      "pitch": "„Bevor das Riff stirbt“ – Erklärstück zur ersten Bleiche-Vorhersage dieser Art, mit dem Fokus auf Fischerei-Gemeinden und Klimagerechtigkeit.",
+      "redaktion": "Blätter: internationale Klima-Analyse; Alternative nd (Klimabewegung).",
+      "region": "Klima",
+      "sources": [
+       {
+        "lean": "Klimajournalismus",
+        "name": "Carbon Brief",
+        "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
+       },
+       {
+        "lean": "Forschung",
+        "name": "Climate Risk Lab (Bericht)",
+        "url": "https://www.climaterisklab.com/reports/coral-bleaching-forecast-2026-27"
+       }
+      ],
+      "summary": "Ein neuer Bleiche-Prognosebericht, über den Carbon Brief am 16. Dezember berichtete, sagt für Dezember 2026 bis Mai 2027 eine weltweite Massenbleiche voraus. Im Great Barrier Reef seien bis Februar 2027 neunmal so viele Riffe gefährdet wie in einer Welt ohne Klimawandel; in Teilen des Riffs und des westlichen Korallendreiecks könnten über 50 Prozent der Korallen betroffen sein. Für 89 Prozent der gefährdeten Riffe sei der menschengemachte Klimawandel für den Großteil des Risikos verantwortlich; der Bericht ist noch nicht begutachtet.",
+      "title": "Prognose: Korallenriffe droht bis Mai 2027 eine „katastrophale“ Massenbleiche",
+      "typ": "Studie"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "Die NRZ hat die Kürzungspläne im November gebracht; offen ist der Stand nach der Vertagung und die Perspektive der Jugendlichen.",
+       "status": "teilweise",
+       "wo": [
+        {
+         "datum": "2026-11-25",
+         "name": "NRZ",
+         "url": "https://www.nrz.de/lokales/kamp-lintfort/article413756555/kaliber-spricht-ueber-zuschusskuerzungen-und-ob-es-so-eine-zukunft-fuer-das-jugend-und-kulturzentrum-geben-kann.html"
+        }
+       ]
+      },
+      "dreh": "Folgegeschichte: Was ist seit November passiert, wann entscheidet die Politik, und was sagen die Jugendlichen selbst, die das ka-Liber nutzen? Dazu der Vergleich, wie stark andere Bereiche der Jugendarbeit kürzen müssen.",
+      "motiv": "kultur",
+      "ort": "Kamp-Lintfort",
+      "sources": [
+       {
+        "lean": "Regionalzeitung",
+        "name": "NRZ",
+        "url": "https://www.nrz.de/lokales/kamp-lintfort/article413756555/kaliber-spricht-ueber-zuschusskuerzungen-und-ob-es-so-eine-zukunft-fuer-das-jugend-und-kulturzentrum-geben-kann.html"
+       },
+       {
+        "lean": "Verein",
+        "name": "ka-Liber e.V. (Instagram)",
+        "url": "https://www.instagram.com/p/DhGvu7rBYuY/"
+       }
+      ],
+      "suche": "ka-Liber Kamp-Lintfort Zuschuss Jugendarbeit",
+      "summary": "Nach einem Vorschlag der Kamp-Lintforter Verwaltung soll der Jugendkulturverein ka-Liber ab 2028 statt gut 94.500 Euro nur noch 30.000 Euro jährlich erhalten. Hintergrund ist, dass in der offenen Kinder- und Jugendarbeit ab 2028 insgesamt rund 100.000 Euro eingespart werden sollen. Die NRZ berichtete im November, der Verein könne die Argumente nicht nachvollziehen.",
+      "title": "Jugendkulturverein ka-Liber: Zuschuss soll ab 2028 um fast zwei Drittel sinken",
+      "typ": "Rathaus",
+      "warum": "Wenn ein Jugendzentrum zwei Drittel seiner Förderung verliert, fehlen Jugendlichen Orte und Angebote, gerade in einer Stadt mit knappen Kassen. Die Entscheidung über den Haushalt 2027/28 steht noch aus."
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T10:49:00Z",
+    "items": [
+     {
+      "einordnung": "Mögliche linke Lesart: Eine ausgesetzte Anpassung ist bei steigenden Mieten eine reale Kürzung, die kaum jemand bemerkt. Gespart wird bei Haushalten knapp über der Grundsicherung, also genau dort, wo Wohnkosten am stärksten in die Armut drücken.",
+      "motiv": "wohnen",
+      "pitch": "„Die leise Kürzung“ – Rechenstück: Was die Nullrunde für typische Haushalte in Großstädten bedeutet, verbunden mit den neuen Wohnarmuts-Zahlen.",
+      "redaktion": "Surplus: Daten und Haushaltspolitik; Alternative nd (Soziales).",
+      "region": "Wohnen/Sozialstaat",
+      "sources": [
+       {
+        "lean": "Fachportal Immobilien",
+        "name": "Haufe",
+        "url": "https://www.haufe.de/immobilien/wirtschaft-politik/wohngeld-bundesregierung-denkt-ueber-erhoehungen-nach_84342_417752.html"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "tagesschau",
+        "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/wohngeld-reform-bundestag-beschluss-100.html"
+       }
+      ],
+      "summary": "Der Bundestag hat am 11. Dezember beschlossen, die alle zwei Jahre fällige Anpassung des Wohngelds an Mieten und Preise für 2027 einmalig auszusetzen. Union und SPD strichen sie im Bauausschuss per Änderungsantrag; der Kabinettsentwurf vom Juli sollte im kommenden Jahr 1,5 Milliarden und ab 2028 zwei Milliarden Euro pro Jahr einsparen. Mehr als eine Million Haushalte beziehen Wohngeld; die Opposition stimmte dagegen.",
+      "title": "Nullrunde beim Wohngeld: Die Anpassung an Mieten und Preise fällt 2027 aus",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die Reform wurde als Härte inszeniert, wirkt aber vor allem über Drohung. Die Debatte über Sanktionen lenkt davon ab, dass der Regelsatz real an Wert verliert, und zeigt, wie Disziplinierung als Sozialpolitik funktioniert.",
+      "motiv": "geld",
+      "pitch": "„Die Drohung wirkt, das Geld schrumpft“ – Analyse, was die ersten Zahlen über die Logik der neuen Grundsicherung sagen; mit Stimmen aus Erwerbslosenberatungen.",
+      "redaktion": "nd: Erwerbslosigkeit und Sozialpolitik; Alternative analyse & kritik (Theorie der Disziplinierung, Foucault-Bezug möglich).",
+      "region": "Armut/Grundsicherung",
+      "sources": [
+       {
+        "lean": "konservativ",
+        "name": "WELT",
+        "url": "https://www.welt.de/wirtschaft/article6b23d1ea551c32674851f27c/jobcenter-verhaengen-nach-buergergeld-reform-deutlich-weniger-sanktionen.html"
+       },
+       {
+        "lean": "Ratgeberportal",
+        "name": "buerger-geld.org",
+        "url": "https://www.buerger-geld.org/news/buergergeld/neue-grundsicherung-2027-was-sich-fuer-aufstocker-und-aeltere-ab-63-aendert/"
+       }
+      ],
+      "summary": "Im August verhängten die Jobcenter rund 30.400 Sanktionen, 28,4 Prozent weniger als im Juli. Grund ist laut Bundesagentur für Arbeit, dass der erste versäumte Meldetermin seit der Reform zum 1. Juli folgenlos bleibt; beim zweiten wird der Regelbedarf dann aber um 30 Prozent gekürzt. Aussagekräftige Daten zur Wirkung erwartet die BA erst in einigen Monaten; der Regelbedarf bleibt 2027 bei 563 Euro.",
+      "title": "Grundsicherung: Weniger Sanktionen nach der Reform – und keine Erhöhung bis Mitte 2028",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Mögliche linke Lesart: Mega-Events privatisieren Gewinne und vergesellschaften Kosten wie Mieten und Polizeieinsätze. Die Gewerkschaften in L.A. nutzen die feste Deadline der Spiele als Druckmittel, eine Strategie, die auch für Olympia-Bewerbungen in Deutschland interessant ist.",
+      "motiv": "arbeit",
+      "pitch": "„Streik als olympische Disziplin“ – Reportage-Essay über die Kampagne in L.A., mit Bezug auf deutsche Olympia-Bewerbungen (Rhein-Ruhr) und die Frage, was Beschäftigte hier fordern könnten.",
+      "redaktion": "Jacobin: Gewerkschaftsstrategie und Bewegungen; Alternative der Freitag.",
+      "region": "Arbeit/Internationale Bewegungen",
+      "sources": [
+       {
+        "lean": "liberal",
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/california/story/2026-12-14/ioc-refuses-to-meet-la-workers-as-2028-olympics-strike-threat-grows"
+       }
+      ],
+      "summary": "Das Internationale Olympische Komitee lehnte es am 14. Dezember ab, eine Delegation von Gewerkschaften aus Los Angeles in der Schweiz zu empfangen, und verwies auf die Zuständigkeit von US- und kalifornischen Behörden. Gewerkschaftsvertreter warnten vor Streiks in Hotels, Flughäfen und Sportstätten während der Spiele 2028. Sie fordern höhere Löhne, Unterstützung für bezahlbares Wohnen und das Ende der Olympia-Partnerschaft mit Airbnb; auf Schildern stand auch „ICE out of the Olympics“.",
+      "title": "Olympia 2028: IOC lehnt Treffen mit Beschäftigten aus Los Angeles ab – Streiks drohen",
+      "typ": "Thema"
+     },
+     {
+      "einordnung": "Vorschlag einer linken Lesart: Gesparte Arbeitszeit ist keine freie Zeit, solange niemand verhandelt, wem sie gehört. Die Frage ist, ob Produktivitätsgewinne als kürzere Arbeitszeit, höherer Lohn oder als mehr Arbeit pro Kopf ankommen.",
+      "motiv": "digital",
+      "pitch": "„Wem gehört die gesparte Stunde?“ – Essay zur Arbeitszeitfrage im KI-Zeitalter, mit Bezug auf Marx' relativen Mehrwert und aktuelle Tarifforderungen.",
+      "redaktion": "analyse & kritik: theoretisch anschlussfähig (Mehrwert, Arbeitszeit); Alternative Surplus (Produktivitätsdaten).",
+      "region": "Technik/KI und Arbeit",
+      "sources": [
+       {
+        "lean": "bürgerlich-liberal",
+        "name": "FAZ",
+        "url": "https://www.faz.net/premium/digitalwirtschaft/zukunft-der-arbeit/ezb-studie-ki-spart-arbeitszeit-doch-fast-die-haelfte-der-beschaeftigten-profitiert-nicht-accg-201774035.html"
+       }
+      ],
+      "summary": "Laut einer Studie der Europäischen Zentralbank, über die die FAZ berichtet, nutzt gut die Hälfte der Erwerbstätigen im Euroraum KI. Der mittlere Nutzer spart damit 7,7 Prozent seiner Arbeitszeit, fast die Hälfte der Beschäftigten profitiert jedoch nicht.",
+      "title": "EZB-Studie: KI spart Arbeitszeit, doch fast die Hälfte der Beschäftigten profitiert nicht",
+      "typ": "Studie"
+     }
+    ],
+    "lokal": [
+     {
+      "berichtet": {
+       "hinweis": "WDR und weitere Lokalmedien haben über die Pläne und die Kritik berichtet; offen ist der Stand der Beteiligung kurz vor Fristende.",
+       "status": "teilweise",
+       "wo": [
+        {
+         "datum": "2026-12-10",
+         "name": "WDR",
+         "url": "https://www1.wdr.de/nrw/niederrhein/kreis-wesel/vandervalk-hotel-moers-neubau-100.html"
+        }
+       ]
+      },
+      "dreh": "Service und Nachfrage vor Fristende: Wie und wo kann man sich bis 15. Januar beteiligen, wie viele Stellungnahmen gibt es inzwischen, und was passiert mit ihnen? Dazu ein Rundgang mit Nachbarn am Bettenkamper Meer.",
+      "motiv": "rathaus",
+      "ort": "Moers",
+      "sources": [
+       {
+        "lean": "Stadtverwaltung",
+        "name": "Stadt Moers (Pressemitteilung)",
+        "url": "https://www.moers.de/rathaus-politik/aktuelles/presse/hotelneubau-viele-informationen-und-fragen-bei-buergerinformation"
+       },
+       {
+        "lean": "öffentlich-rechtlich",
+        "name": "WDR",
+        "url": "https://www1.wdr.de/nrw/niederrhein/kreis-wesel/vandervalk-hotel-moers-neubau-100.html"
+       }
+      ],
+      "suche": "Van der Valk Moers Hotel Türme",
+      "summary": "Das Hotel Van der Valk an der Krefelder Straße in Moers soll durch einen Neubau mit zwei Türmen von bis zu 17 Geschossen ersetzt werden, mit Hotelzimmern, Long-Stay-Apartments, Gastronomie, Konferenzräumen und Wellness. Bei einer Bürgerinformation am 10. Dezember ging es laut Stadt vor allem um Architektur, Umwelt, Verkehr und die Höhe der Türme. Die frühzeitige Beteiligung zum Bebauungsplan läuft bis 15. Januar 2027; ein Satzungsbeschluss ist für Ende 2028 vorgesehen.",
+      "title": "Van-der-Valk-Neubau: Beteiligung zu den 63-Meter-Türmen läuft bis 15. Januar",
+      "typ": "Anliegen",
+      "warum": "Ein 63-Meter-Bau am Rand des Freizeitparks und des Bettenkamper Meers verändert das Stadtbild, und die Anwohner können jetzt noch Einwände einbringen."
+     }
+    ]
+   },
+   {
+    "at": "2026-12-20T10:49:00Z",
+    "items": [
+     {
+      "einordnung": "Eine linke Lesart: Bolivien zeigt im Kleinen, wie der Ölpreisschock des Golfkriegs über Subventionsabbau an Fahrer, Bauern und Kleinproduzenten weitergereicht wird. Die Einigung senkt den Preis, nicht aber das Prinzip, nach dem Krisenkosten nach unten verteilt werden.",
+      "motiv": "protest",
+      "pitch": "„Diesel, Dekret, Blockade“ – Länderreportage über die Proteste in Bolivien als Teil der lateinamerikanischen Streikwelle 2026.",
+      "redaktion": "junge Welt: Lateinamerika und Arbeitskämpfe; Alternative Le Monde diplomatique.",
+      "region": "Lateinamerika/Bewegungen",
+      "sources": [
+       {
+        "lean": "trotzkistisch",
+        "name": "WSWS",
+        "url": "https://www.wsws.org/en/articles/2026/12/16/ptee-d16.html"
+       },
+       {
+        "lean": "Wirtschaftsnachrichten Lateinamerika",
+        "name": "The Rio Times",
+        "url": "https://www.riotimesonline.com/bolivia-fuel-supply-recovers-after-blockades/"
+       }
+      ],
+      "summary": "In Bolivien hatte ein Dekret der Regierung von Präsident Rodrigo Paz den Dieselpreis im September über Nacht um 83 Prozent erhöht; am 30. November begann ein unbefristeter landesweiter Transportstreik. Am 9. Dezember unterzeichnete der Fahrerverband in Cochabamba eine Einigung, die den Dieselpreis auf 17,90 Bolivianos pro Liter senkte, das Dekret aber bestehen ließ. Inzwischen meldet die Regierung eine normale Treibstoffversorgung; Gruppen in San Julián bleiben im Ausnahmezustand.",
+      "title": "Bolivien: Transportstreik gegen Dieselpreis-Erhöhung um 83 Prozent",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Mögliche linke Lesart: Streiks kurz vor Weihnachten im Krankenhaus zeigen, wie stark Pflegekräfte ihre Arbeitsbedingungen mit der Versorgungsqualität verknüpfen. Parallel zum Berliner Entlastungstarif ergibt sich ein transatlantischer Vergleich.",
+      "motiv": "gesundheit",
+      "pitch": "„Von der Charité nach Sacramento“ – Vergleich zweier Pflegekämpfe im Dezember 2026: Was deutsche und US-Pflegegewerkschaften voneinander lernen können.",
+      "redaktion": "nd: Gesundheit und Arbeitskämpfe; Alternative Jacobin.",
+      "region": "Gesundheit/Arbeit",
+      "sources": [
+       {
+        "lean": "Gewerkschaft",
+        "name": "National Nurses United",
+        "url": "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22"
+       }
+      ],
+      "summary": "Pflegekräfte und Beschäftigte im Gesundheitswesen an 15 Einrichtungen von Sutter Health in Nordkalifornien wollen am Dienstag, 22. Dezember, einen Tag lang streiken. Die Gewerkschaft National Nurses United protestiert damit gegen die Haltung des Klinikbetreibers in den Verhandlungen.",
+      "title": "Kalifornien: Pflegekräfte an 15 Sutter-Kliniken streiken am 22. Dezember",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Eine linke Lesart: Die Berichterstattung fragt meist nur, ob der Urlaub ausfällt. Die interessantere Frage ist, warum gerade die Beschäftigten an Flughäfen, oft ausgelagert und prekär, ihre Verhandlungsmacht in der Reisezeit nutzen.",
+      "motiv": "verkehr",
+      "pitch": "„Die Macht der Nadelöhre“ – Kurzanalyse zu logistischen Engpässen als Hebel für Beschäftigte, mit Beispielen aus Frankreich, Belgien und Spanien.",
+      "redaktion": "junge Welt: Arbeitskämpfe in Europa; Alternative analyse & kritik (Theorie der strategischen Macht).",
+      "region": "Arbeit/Europa",
+      "sources": [
+       {
+        "lean": "Universitätsnachrichten",
+        "name": "Northeastern Global News",
+        "url": "https://news.northeastern.edu/2026/12/16/europe-airport-strikes-holiday-travel/"
+       }
+      ],
+      "summary": "An Flughäfen in mehreren europäischen Ländern drohen über die Feiertage Streiks: Sicherheitspersonal, Bodenpersonal und Fluglotsen in Frankreich, Belgien und Spanien haben Arbeitskämpfe angekündigt, wie Northeastern University News am 16. Dezember zusammenfasste.",
+      "title": "Streiks an Europas Flughäfen über die Feiertage",
+      "typ": "Meldung"
+     },
+     {
+      "einordnung": "Vorschlag einer linken Lesart: Mehr Genehmigungen sind noch keine bezahlbaren Wohnungen. Entscheidend ist, was gebaut wird und für wen, während zugleich das Wohngeld eingefroren wird und Wohnarmut wächst.",
+      "motiv": "wohnen",
+      "pitch": "„Mehr Bau, mehr Armut?“ – Datenkommentar, der die Baugenehmigungen mit Sozialwohnungs-Bestand, Wohngeld-Nullrunde und Wohnarmut zusammen liest.",
+      "redaktion": "Surplus: Daten-Kommentar; Alternative nd.",
+      "region": "Wohnen",
+      "sources": [
+       {
+        "lean": "amtliche Statistik",
+        "name": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html"
+       }
+      ],
+      "summary": "Im Oktober 2026 wurden laut Statistischem Bundesamt 13,5 Prozent mehr Wohnungen genehmigt als im Vorjahresmonat (Pressemitteilung Nr. 450 vom 18. Dezember).",
+      "title": "Destatis: Baugenehmigungen für Wohnungen im Oktober 13,5 Prozent über Vorjahr",
+      "typ": "Studie"
+     }
+    ],
+    "lokal": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "generatedAt": "2026-12-19T22:40:00Z",
   "items": [
