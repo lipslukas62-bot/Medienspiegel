@@ -174,13 +174,23 @@ body.reel #feed>.empty{color:#ccc;padding:calc(env(safe-area-inset-top,0px) + 10
 .drawer button.opt span{color:#a8a8b0!important}
 .drawer button.opt[aria-current=true]{background:#3a0a14!important;border-color:#c8102e!important}
 .drawer button.opt[aria-current=true] b{color:#ff6b80!important}
+
+#splash{position:fixed;inset:0;z-index:100;background:#c8102e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#fff;transition:transform .6s cubic-bezier(.7,0,.3,1),opacity .6s ease}
+#splash svg{width:112px;height:112px;filter:drop-shadow(0 8px 24px rgba(0,0,0,.25));animation:spIn .7s cubic-bezier(.2,1.4,.4,1) both}
+#splash b{font-family:Fraunces,Georgia,serif;font-size:34px;font-weight:700;letter-spacing:-.01em;animation:spTx .6s .25s ease both}
+#splash.out{transform:translateY(-100%)}
+#splash.out svg{transform:scale(.85)}
+@keyframes spIn{from{transform:scale(.4) rotate(-8deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes spTx{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){#splash,#splash svg,#splash b{animation:none;transition:opacity .3s}#splash.out{transform:none;opacity:0}}
 </style>
 <script>
-(function(){var V='2026-12-19-14';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
+(function(){var V='2026-12-20-1';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V){var k='ms-reload-'+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(t))}}).catch(function(){});
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();if(t&&t!==V)location.replace(location.pathname+'?v='+encodeURIComponent(t))}).catch(function(){})});})();
 </script>
 </head><body>
 
+<div id="splash" aria-hidden="true"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#fff"/><text x="24" y="33" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="28" fill="#c8102e">M</text><rect x="11" y="37" width="26" height="3" rx="1.5" fill="#c8102e"/></svg><b>Medienspiegel</b></div>
 <header class="band"><div class="in">
   <div class="bar">
     <button class="ib" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menü</button>
@@ -394,6 +404,8 @@ function showMail(t){const subj=(t.match(/^Betreff: (.*)/)||[])[1]||'';const bod
 $('mCopy').addEventListener('click',()=>{const t=$('mText').value;copyText(t).then(ok=>{if(!ok){$('mText').focus();$('mText').select()}$('mCopy').textContent=ok?'Kopiert ✓':'Bitte selbst markieren';setTimeout(()=>{$('mCopy').textContent='Kopieren'},2000)})});
 $('mClose').addEventListener('click',()=>{$('modal').hidden=true});
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('modal').hidden=true});
+
+{const sp=document.getElementById('splash');if(sp){const go=()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),700)};setTimeout(go,1300);sp.addEventListener('click',go)}}
 const stamp=()=>{const t=new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});$('refreshTxt').textContent='Stand '+t};
 let busy=false;
 $('refreshBtn').addEventListener('click',()=>{if(busy)return;busy=true;$('refreshBtn').classList.add('spin');$('refreshTxt').textContent='Lädt …';Promise.resolve(reload()).finally(()=>{busy=false;$('refreshBtn').classList.remove('spin');stamp()})});
