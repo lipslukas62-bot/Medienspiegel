@@ -1,5 +1,5 @@
 // Medienspiegel: App-Hülle offline verfügbar, Ausgaben immer frisch aus dem Netz (mit Rückfall auf den letzten Stand).
-const V='ms-v2-2026-12-21';
+const V='ms-v3-2026-12-30-1';
 const SHELL=['./','index.html','manifest.webmanifest','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
@@ -8,7 +8,8 @@ self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET')return;
   if(u.origin===location.origin){
     // Netz zuerst, damit Updates sofort ankommen; offline aus dem Speicher.
-    e.respondWith(fetch(e.request).then(r=>{if(r.ok&&!u.pathname.endsWith('ausgaben.json')){const c=r.clone();caches.open(V).then(x=>x.put(e.request,c))}return r}).catch(()=>caches.match(e.request,{ignoreSearch:true})));
+    const key=u.origin+u.pathname; // ohne ?t=…, sonst sammeln sich Kopien an
+    e.respondWith(fetch(e.request).then(r=>{if(r.ok){const c=r.clone();caches.open(V).then(x=>x.put(key,c))}return r}).catch(()=>caches.match(key)));
     return;
   }
   if(u.host==='images.unsplash.com'){
