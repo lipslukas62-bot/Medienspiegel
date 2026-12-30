@@ -1,5 +1,5 @@
 // Medienspiegel: App-Hülle offline verfügbar, Ausgaben immer frisch aus dem Netz (mit Rückfall auf den letzten Stand).
-const V='ms-v3-2026-12-30-1';
+const V='ms-v4-2026-12-30';
 const SHELL=['./','index.html','manifest.webmanifest','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
